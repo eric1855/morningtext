@@ -1,14 +1,14 @@
 {
- "fetched_at_utc": "2026-12-01T00:01:55+00:00",
+ "fetched_at_utc": "2026-12-01T02:01:45+00:00",
  "errors": [
-  "metals: gold 3645.57 vs PAXG 3610.665 diverge >0.75% - web-verify before publishing",
+  "metals: gold 3617.95 vs PAXG 3582.99 diverge >0.75% - web-verify before publishing",
   "fred_dgs10: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)"
  ],
  "spot": {
-  "btc": 59553,
-  "btc_24h_pct": -0.63,
-  "eth": 1663.95,
-  "eth_24h_pct": 0.7,
+  "btc": 59356,
+  "btc_24h_pct": -0.89,
+  "eth": 1657.72,
+  "eth_24h_pct": 0.28,
   "source": "coingecko"
  },
  "fear_greed": {
@@ -17,32 +17,32 @@
   "yesterday": 19
  },
  "network": {
-  "hashrate_ehs": 969.4,
+  "hashrate_ehs": 967.7,
   "difficulty": 145088938867954.3
  },
  "metals": {
   "gold": {
-   "usd": 3645.57,
-   "paxg_crosscheck": 3610.66
+   "usd": 3617.95,
+   "paxg_crosscheck": 3582.99
   },
   "silver": {
-   "usd": 43.14
+   "usd": 42.89
   }
  },
  "futures_basis": [
   {
    "instrument": "BTC-11DEC26",
    "days": 9,
-   "ann_basis_pct": -7.5
+   "ann_basis_pct": -1.67
   },
   {
    "instrument": "BTC-18DEC26",
    "days": 16,
-   "ann_basis_pct": -2.83
+   "ann_basis_pct": 0.37
   }
  ],
  "us10y": null,
- "etf_flows_raw": "bles = {\"locale\":\"en_US\"}; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"2162b8b805\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,\"wpEmojiSettingsSupports\"),o=[\"flag\",\"emoji\"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if(\"object\"==typeof e&&\"number\"==typeof e.timestamp&&(new Date).valueOf() {i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],\"flag\"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a62dd2b7e9294696',t:'MTc5NjA4MzM0Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62dd2b7e9294696',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
+ "etf_flows_raw": "bles = {\"locale\":\"en_US\"}; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"2162b8b805\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,\"wpEmojiSettingsSupports\"),o=[\"flag\",\"emoji\"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if(\"object\"==typeof e&&\"number\"==typeof e.timestamp&&(new Date).valueOf() {i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],\"flag\"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a62e824269183243',t:'MTc5NjA5MDUzNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62e824269183243',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
  "news_window_start_et": "2026-11-29T08:00-05:00",
  "headlines": [
   {
@@ -221,6 +221,12 @@
   },
   {
    "source": "BitcoinMagazine",
+   "title": "Coinbase CEO Brian Armstrong Says Bitcoin Has Probably Bottomed",
+   "link": "https://bitcoinmagazine.com/markets/brian-armstrong-bitcoin-bottomed",
+   "published": "2026-12-01T02:01+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
    "title": "$472 Billion AUM Standard Chartered\u2019s Kendrick: The Case for a Bitcoin Bottom",
    "link": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
    "published": "2026-11-30T21:30+00:00"
@@ -262,10 +268,10 @@
    "published": "2026-11-30T14:49+00:00"
   },
   {
-   "source": "BitcoinMagazine",
-   "title": "Strive (ASST) Adds 48 Bitcoin for $3 Million as Holdings Reach 43,452 BTC",
-   "link": "https://bitcoinmagazine.com/news/strive-asst-adds-48-bitcoin-for-3-million",
-   "published": "2026-11-30T14:23+00:00"
+   "source": "CNBC",
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "published": "2026-12-01T01:12+00:00"
   },
   {
    "source": "CNBC",
@@ -310,10 +316,10 @@
    "published": "2026-11-30T20:58+00:00"
   },
   {
-   "source": "CNBC",
-   "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-   "link": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
-   "published": "2026-11-30T20:53+00:00"
+   "source": "CNBC-Econ",
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "published": "2026-12-01T01:12+00:00"
   },
   {
    "source": "CNBC-Econ",
@@ -377,51 +383,75 @@
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Binance Transfers 7,500 Bitcoin (BTC) from Emergency Reserve in $500 Million USDC Exchange - Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2REVjE0TzVDV0h4RlJGRVhGd2tPelhEX0Rkd3pNQ2VOV3B4bUw0UjAzOS11cU9BREwwOWhjUFVSUWd3NmxzTkFjcGctNUoxdnhUM1pmdWNuY0JUaTUzVUZFT2J1M2V6VzA2Sk1GSTlPT1h0dmhlLUo3ckUybWVxa0hRTHA3U0c0THFPNGNfTXh2S2pBWm5lLWkyWGVsRlAyUTMzTFJsUGdONklodmxBUVBSTnc0bzBVUGt2cnE3UVlUWGswZERjcThvcFpuNGZC?oc=5",
-   "published": "2026-11-30T23:51+00:00"
+   "title": "Bitcoin, XRP Slip, While Ethereum, Dogecoin Gain Amid 'Extremely Bearish' Institutional Sentiment: Analys - Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSm1MRlJoMG0tNTFjZ0lBUkVzRzBQOU9wU1gtVHJ6ZlhyaWJjZk9ZaEdrR09VQTFOXzVzZ09yTGJ5Z1dxNHZfT0s4YUJsbTl4UVg5c2FDOUpkWlY5OGY5MmlDRVAwTE1xUVBnTlMxcUx1UXlYVExPX3U5NlR2TnBUM1JubHhlWDJSLVhsUVdibktNeHlUNzhVa0JLd2NtaUliVWNzNk5PbGlPWW8?oc=5",
+   "published": "2026-12-01T01:49+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Trump Media Borrows Against Bitcoin to Retire 2028 Notes - The Defiant",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnpwblFXazBVUmxCZjVYLW5Ea1dFZ1FHQnhYVWFHcHNBWFBsRFFheWg5S2pjRFdmOGVvT3pCM3N4bGxnNFNNdmRQZnRLSTZGa21LS2xHbXFycm1fa216Mlp1bnl6SG4xYmpQNHpLMVVwajZEVXRmYUw0ZXhhTUtQTFhUaUNDdnhkemdtbDFMSHNnNlFUVWdUS3VkeXNCSzZsa1FxNU1NNFVkUQ?oc=5",
-   "published": "2026-11-30T23:47+00:00"
+   "title": "Bitcoin Slips to $58,366 as Tech Rallies Without It; Strategy Adds 1,195 BTC - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVHdTOHEtWXJCbkRMTW52VEpES2pIUmpPT2RZalBreXZ6NXN3d0xqWGd0N3cwRVEyRkZSSm5CYVZBSktXLXhmZDYtZWxSeW54bmEyS3FYZ0JnenptRmxGSl8zSFVzMHJLeEJ0UmE5X3lQcnRTQ3c?oc=5",
+   "published": "2026-12-01T01:45+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Bitcoin\u2019s December recovery in doubt as losses extend to eight weeks \u2014 Bitfinex - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUkNDRXVYY2xOUkVzTTJPdzRZVkJWazlqYjdFREpvRE5xTkl1bGhCS3YxVjk4OUN6LUxxZnQ5ZXhLSGVBMmRSMXNhRHNfTVEyc20xOWZHTTNvQXl5aDlFWHNBTVhRcmNWYXhLUWFoNnBvX1k5c080Mm5JTzFwb3FWaV9mM2RPa2hTallVMV9RQTNoUUkxT3pmenozQWthc1gyRGlJeGtmRzJoOFhJMm1FYTBJdWRDT0xKYUhLNi1nSElYSXZSMlVBcFFaX214NnRDSlQ2RVhtRFowdTg?oc=5",
-   "published": "2026-11-30T23:42+00:00"
+   "title": "Trump Media Fully Repays Roughly \u00a5140 Billion Convertible Notes Using Bitcoin-Collateralized Financing - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OVU5kXzA3R1FWTTRxU0dSRXF2NUxWZ0hhS29UblJ3b2hyMm1IVnNmU0Y4MUF0SF9HbXc3ekZnWVlTNmpwSTlyc0VpTTdiS1BPQmJ0cXR6c3Uyb3NFbEk1VzNRalVIMFMxSXZBTy1MZVIzTzJYVEE?oc=5",
+   "published": "2026-12-01T01:06+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "What's behind Bitcoin's worst month in four years? - Marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGNBeVVYRVptV0xiaGlUUlRldTNlWW9feU5rUmNuMlVzWXNoTzlDb3V2aDNETDlYNmVZWS0xQ3NPY2NldXpvcGhwSlVtUFUwc0NzRkJiX1N4WHFPMWg1bjh1TWNWM242RC14Y0lOZkdPd2piNVJTX3NRTEFkbGRCYVd3ZEhpVjNHeml5ZkR0aw?oc=5",
-   "published": "2026-11-30T23:40+00:00"
+   "title": "Anthropic AI research: Are Bitcoin and Ethereum at risk? - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUFc0Z28zMTVrOEVYa1hoY041V1p2NVZ6d2x4TlpSc3Q2MktjbURtWWVDM2laR2gwREJSN0Q5dlZzSEwyRnZIWHBJUHBFQlU2bXJzSG1fbkFzRURRTG9VVVRhMFBNRGpXSGJRVHRsME5pVVJjdlZDT1l2U2c1RGVoeExxMTNoNDNZdVVzV0NmclA2enBDU2lKUll3Z3B3Q2N2djFoTGJ2MmRUVGdkR1FWVzliRkNXcjVNaGZuN3d3Qmp2TFE1Sjg4?oc=5",
+   "published": "2026-12-01T01:01+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features - Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM3BZOHhiaGFOclZHUkhjekp3cVBsaVJGcWIzakdHX2R6a0ZSYXl4RlVWdXhUZEtnVnJIMlJMcG9wMXREZkNObXdoUmJmVmlPcWJHd3FtbUpPMEh1SnJsNnBXdUNXRWI5ZE50cjJTUGRlUUJVblVlWnNpT2JBejRyVHotT2xqcU84SHc?oc=5",
-   "published": "2026-11-30T23:26+00:00"
+   "title": "Bitcoin Loses $350 Billion in Market Value in November, Posting Worst Monthly Drop Since June 2022 - Businesskorea",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QbWZZODNWaUJXRTg0MmE1XzNOSDR4VTZUem93Qk1INDg0dmYzZFYxS2g5WEd4QjlnemJ4cTFCb016RmZrRi1WSUU1U0xHY0Iwc0YtelBnNFlEcG1PMndtNmptdTkwWW9wZl8zeEV1emU0MjU1?oc=5",
+   "published": "2026-12-01T00:40+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Bitcoin Ends Worst Month in Four Years -- WSJ - Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa1l4Znc3OVo1UjIzdG5yQUlGSS1GQkJiRl9DZjVzNzBaWkw3RUNqYUg0ZEdYRmRZMGRtYkFtbmNMekE0eG5VWGdYS3ZDcXR4ZW5FaDdqQ21WWHo2UnRBRmFCeWgtUkd2Q1BqVl8yMTlNUlZmZE8tYWVGcVRhSElISHVJcVAycGRXVHU1ckR2aw?oc=5",
-   "published": "2026-11-30T23:15+00:00"
+   "title": "Bitcoin Plunges 24% in November; $5.8 Billion Flees ETFs as $350 Billion in Market Value Evaporates - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGTnl1QUhUVWRzMFNNUWtqZGc0SXJxVVVhM3NmTHFITWV6MHpIaUN0WGpWZGVqYmVpQ2NXWTRMLVV0MXJscjBHWDV6YzAwZUtYSUppeWxna0FYa1JSZnJkaC1GQmpaSmVHd0NSNXFIRTYwYWxrd1E?oc=5",
+   "published": "2026-12-01T00:35+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends - Daily Camera",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56SkVmMFVxUUdpNTdRU0M4dW1iN3N4a3hjVXhBWjdjaW5HS0NhbDZUVXNIV3RDUkNHMHBaUXhoMTY0ejVNTGxQeHpXbnZNZG9haVN2c000bkZUMHJNSlllNGxCeVRUZw?oc=5",
-   "published": "2026-11-30T23:15+00:00"
+   "title": "Bitcoin Crashes 24% in November, Losing $59,000 Level in Worst Month Since June 2022 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IMlZJcEJjbHVOVVVCRm1EV1NESE1YUUlzOHAySDhyUlZXVFZLUUZGSTRHXzBjUUtKSlZxUk9RSmVoX1VSUlZjNzVFRW1wMXNYaEFWaHEyRXpqRUt5UkNYeWhydzhyRDdDX3JOZEY3Q3pYTFBzYUE?oc=5",
+   "published": "2026-12-01T00:25+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM29hYTRhMDNEMVpIRjA0ekZTSmNKUE5Sd01sdmR2QWJKWGo5el94alNnaThWU0ktVDR4dnlKQy1LZjNOSnIzOFBCMUdiYzRnYkM1eTFsd3ZoRG52RWNKZXU1X1RkV0NqVTk1dHZraXN1em85WFRPdTN1eEdIa3d5V1ZOSXhRVjlSRU5DVmhsRk9RWG43ckVQV2owYmZWY1J2dE9mb0lDZ1lFMGVKTmNoRnF4U3JRdWt4NlZFTl9keE8?oc=5",
-   "published": "2026-11-30T23:09+00:00"
+   "title": "Bitcoin will go up again. Here is why \ud83d\udc47 - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaE9aQldRQmlQNWhjdFdKbmlDNzVNRDhFN2ZYRG5vZzdBcVlaTE5RbVRqeUhHcXNEWXJVNEVBOE01eTJUQ1p5WjdKS1ZJT1FRaHdNdnpDX01hUWhuT3NvdTh0UXA5S0NXRzhQVURRemtPd0FzWS02UHpBNG5UeGE4SW5SUVh5RHBCUkRPdy1hcGh6NElY?oc=5",
+   "published": "2026-12-01T00:13+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Gold price update today, December 1, 2026: 'Reversal' unsuccessful, falling for the third consecutive month; domestic gold price 21 million VND higher than world price. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ3ZwaDdWd0NWOE9VY3F1VTdXa3RyWWNIUFFhekliV1VqOTU5MXkyWEtYeGJOVjlldFhmTlFzOXhDdlVyZnNFbVJpcEYyVHljbUF2YTBKdnZmbVRLYTE2Snh3NHV6bW1HcDhqbVdHNjBOXzdGaUxBelpGSWk0MTRFc0F4dUNtQXFBaXA0cDRkYzVWY1NoOHFsS0wyTG5tWnJzTEl1XzdWTTFqZTVtV1BjQU9uekQyTXVLWl9rakp4WHZUbmVfZkJRRnRwbXZDNTdRWTdnZlRPZ1JsOXFiQ2YyS1E1NXZCZm9rdDJEMlVWem5yOUk?oc=5",
+   "published": "2026-12-01T01:38+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Gold price heads for third monthly drop on higher dollar and rate-hike bets - Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRUxNY3Utc2N0Z1NaSnUzM2Z1czRkSkRiM29KT1RHSHE5WHE2UmZOa1YzUUdTRkhWc1dKUXdGbE5lR21PbUFSX2tQcWJ3QzMxWm15ZUpvSmdKNDhFYk04aU5ZMU42WXd1QnoyZDBmMmVncUtnSzN2VlVyQmktcTJHam5mYU5lZEFIQmZtT1RVTXpOUFpwdWN2SVIyM0NXb0k1YnpBdm13?oc=5",
+   "published": "2026-12-01T01:27+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Gold price surge forces jewellers to rethink pricing and design - Jeweller Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMk0tWmhkRFJiMVJ6eHZZUjFuOFRGOW5EelctbWRUYWtuSFQ4LWx4d2NyUFZieW9pMmVNTU55U29tZVprZWNUc3A3N2FyVE9LdDVsRzNXTVV6QmhiSHBNaVlQRWpiUHZkUldUX2tqVUpPWUpkMjRLMkwtVWxWNkhBb0JhYkEyRXA2OUQ4ZUNzX1RRQi1uU0hpSENRZS1WcThnZzNZNjBtcXJkbER5R3FN?oc=5",
+   "published": "2026-12-01T00:45+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Silver Price Forecast: Pullback Tests Rally as Dollar Strengthens - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2Z0VlRfemUzUFFYYm5OVFJHT3R1Q25DUDVzNFhHLTFIdTZQN0V5SEJpR3VNUld0cU02anZfOGpXcjg3Ymg2ZzZKVXlPZV9IQjJHSXQ2c1NsOWdId1JaaVJiM0tPeEhYOTI1ZFVDZnlIVFN4SFBpRTZWcVgzcjRNdHQ2ZHNST0VOdXlxVVJWSTNBMUl4WHBxM1IxLTFfeTFYRzZxZHh6Zjc3SjBRLW8zLTJSMjdkZw?oc=5",
+   "published": "2026-12-01T00:20+00:00"
   },
   {
    "source": "GoogleNews-Metals",
@@ -437,12 +467,6 @@
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "Silver Price Forecast: Pullback Tests Rally as Dollar Strengthens - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd2Z0VlRfemUzUFFYYm5OVFJHT3R1Q25DUDVzNFhHLTFIdTZQN0V5SEJpR3VNUld0cU02anZfOGpXcjg3Ymg2ZzZKVXlPZV9IQjJHSXQ2c1NsOWdId1JaaVJiM0tPeEhYOTI1ZFVDZnlIVFN4SFBpRTZWcVgzcjRNdHQ2ZHNST0VOdXlxVVJWSTNBMUl4WHBxM1IxLTFfeTFYRzZxZHh6Zjc3SjBRLW8zLTJSMjdkZw?oc=5",
-   "published": "2026-11-30T23:08+00:00"
-  },
-  {
-   "source": "GoogleNews-Metals",
    "title": "Gold price update morning of December 1st: Continuous fluctuations - Laodong.vn",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3BnRWtURkVhT0IzdU1saU55Qm9zM0paNTR4c3pvUGtacTZfeUlfU2NFMGRHZ2pqWTVpUHcyZEhiVWs1U1oxLVNiUllVbHBNUnVSdjdrM1dyVDV6SHROQUF5NFVscU5uU2Y0V0VmcTY3ZEhNa3J2a3FHTThFNGUydTcxY3N3MWoyZXBSZ0xIMXFmTmJuTTl4T1dCMGg?oc=5",
    "published": "2026-11-30T23:00+00:00"
@@ -452,24 +476,6 @@
    "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qMDZLckFLejV3TTF3N1ViU0pkY2RuaEFzcUJFdVFLZkh5UzVvNUlSUU5EbVJFT2V4SS1VX1Z2cWpwWUViSVlYS29lUUtJRTRrTHRtRmNXTnU?oc=5",
    "published": "2026-11-30T22:58+00:00"
-  },
-  {
-   "source": "GoogleNews-Metals",
-   "title": "Silver price today, December 1, 2026: Silver maintains its recovery momentum. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5la3FkZHBESm1qcDdHUFB5bFpuN240bjRXX09rTGZRYWhzTWMzWmliZldOclZaaGNwdkp3WUJyaGJTMng1ZWRZMU44dDZzMjZYMVZ2V1ExV3hvcmRzSEIyWEJ5SUFHMGVINXdNZHVMMXNLdDhGbEZTNnd0UVRldw?oc=5",
-   "published": "2026-11-30T22:55+00:00"
-  },
-  {
-   "source": "GoogleNews-Metals",
-   "title": "Silver Rate Today 01 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5",
-   "published": "2026-11-30T22:13+00:00"
-  },
-  {
-   "source": "GoogleNews-Metals",
-   "title": "Precious Metals & Critical Minerals Virtual Investor Conference Opens December 1 - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSWdvN1FHRGtyZUVpeVNaQUVVQTZLc01aRHltM1dGbjFGcEVBTWZFRFZPMERidEdVN2h0SFFKZFdfNXdVR0xyWm5JMnB4NEZpWGV0dWJRMGVFd0Via0RZbHF3LTVYakU1ZkRxOWZIbU8xejFxQnRyM0ZjMDJRVEhmcWpTNHVBWmdUVDhSSm1ITl9naXphT2o4ZlExUmVybzBaNGpZaDJKYlU3UXN0cjFfRWp0ZDZiUXVHa0hGNQ?oc=5",
-   "published": "2026-11-30T21:37+00:00"
   }
  ]
 }
