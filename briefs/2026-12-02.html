@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOF + EMA Morning Brief — Wednesday, December 2, 2026</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;padding:0 16px 40px;line-height:1.5;color:#111;background:#fff}
+  header{padding:18px 0 12px;border-bottom:2px solid #111}
+  header h1{font-size:1.35rem;margin:0 0 2px}
+  header .date{color:#555;font-size:.9rem}
+  header .funds{font-size:.8rem;color:#888;margin-top:4px}
+  .scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+  .tile{border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#fafafa}
+  .tile .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:2px}
+  .tile .value{font-size:1.05rem;font-weight:700}
+  .tile .chg{font-size:.85rem;font-weight:600}
+  .up{color:#0a7d2c}
+  .down{color:#c8102e}
+  .neutral{color:#a67c00}
+  .note{font-size:.78rem;color:#888;margin:4px 0 0}
+  section{margin:26px 0}
+  h2{font-size:1.05rem;border-left:4px solid #111;padding-left:8px;margin-bottom:12px}
+  h2.gold{border-left-color:#b8860b}
+  .section-sub{font-size:.8rem;color:#888;margin:-8px 0 14px 12px}
+  .headline{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #eee}
+  .headline:last-child{border-bottom:none}
+  .headline .top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;color:#888;font-weight:600}
+  .sentiment{font-size:.95rem}
+  .headline a.title{font-weight:700;color:#0b3d91;text-decoration:none;font-size:1rem}
+  .headline a.title:visited{color:#0b3d91}
+  .must a.title{font-size:1.06rem}
+  .why{font-size:.9rem;color:#444;margin-top:4px}
+  .when{font-size:.75rem;color:#999;margin-top:3px;font-style:italic}
+  .chart-box{border:1px solid #ddd;border-radius:8px;padding:16px;background:#fafafa}
+  .chart-box svg{width:100%;height:auto;display:block}
+  .chart-cap{font-size:.82rem;color:#444;margin-top:10px}
+  .datawarn{font-size:.78rem;color:#a67c00;background:#fff8e6;border:1px solid #f0d999;border-radius:8px;padding:8px 12px;margin:10px 0}
+  footer{margin-top:30px;padding-top:14px;border-top:1px solid #ddd;font-size:.78rem;color:#888;text-align:center}
+  @media (prefers-color-scheme: dark){
+    body{background:#0f1115;color:#e8e8e8}
+    header{border-bottom-color:#e8e8e8}
+    header .date{color:#9aa0a6}
+    header .funds{color:#777}
+    .tile{background:#181b20;border-color:#2a2e35}
+    .tile .label{color:#9aa0a6}
+    .up{color:#3ddc73}
+    .down{color:#ff6b6b}
+    .neutral{color:#e0b84c}
+    .note{color:#777}
+    h2{border-left-color:#e8e8e8}
+    h2.gold{border-left-color:#d4af37}
+    .section-sub{color:#777}
+    .headline{border-bottom-color:#2a2e35}
+    .tag{color:#9aa0a6}
+    .headline a.title{color:#7aa7ff}
+    .headline a.title:visited{color:#7aa7ff}
+    .why{color:#c2c6cc}
+    .when{color:#777}
+    .chart-box{background:#181b20;border-color:#2a2e35}
+    .chart-cap{color:#c2c6cc}
+    .datawarn{background:#2a2410;border-color:#5a4a1a;color:#e0b84c}
+    footer{border-top-color:#2a2e35;color:#777}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Morning Brief</h1>
+  <div class="date">Wednesday, December 2, 2026 &middot; figures as of ~5:50-7:30am ET. <b>Overnight:</b> BTC gave back Tuesday's bounce and is just under $60k (-2.7% over 24h). The dollar index set a fresh 21-month high (~104.8), the 10Y is back above 5%, and Nasdaq futures are lower on Nvidia's China-chip testimony. ETFs bled for a 10th straight day (-$314M), and the streak is now ~4% short of the all-time record. In metals, gold is holding ~$3,600-3,630 under the hike trade, and Gold Fields sweetened its Northern Star bid by A$3.6B in cash, a live M&amp;A bid under gold-miner valuations.</div>
+  <div class="funds">Bitcoin Opportunity Fund (BOF) &amp; Equity Management Associates (EMA) — sound-money desk</div>
+</header>
+
+<div class="datawarn">Data note: the prefetch snapshot is fresh (5:52am ET, window from Tue 8:00am ET). FRED 10Y timed out, and the ETF-flow table did not parse (Cloudflare page), so the 10Y and flows are from press (Farside/SoSoValue via Cointelegraph, CryptoSlate, FinScans). Spot metals quotes disagree by up to ~$30 on gold and ~$0.70 on silver across sources and timestamps, so ranges are shown. No in-window news for Lion One, Lavras, SilverTiger, the CLARITY Act or the Strategic Bitcoin Reserve.</div>
+
+<section class="scoreboard-section">
+  <div class="scoreboard">
+    <div class="tile">
+      <div class="label">BTC/USD</div>
+      <div class="value">$59,553 &middot; -2.73% 24h</div>
+      <div class="chg down">CoinGecko, 5:52am ET. Fortune had $59,818 at 6:45am ET, -$1,399 vs Tuesday. Tuesday's high was $61,419. It is back under $60k, the big Deribit put-strike cluster. Monday's low of $57,815 is the line below</div>
+    </div>
+    <div class="tile">
+      <div class="label">ETH/USD</div>
+      <div class="value">$1,663.52 &middot; -2.69%</div>
+      <div class="chg down">CoinGecko, 5:52am ET. Moving in line with BTC, with no rotation signal</div>
+    </div>
+    <div class="tile">
+      <div class="label">Fear &amp; Greed</div>
+      <div class="value">12 (Extreme Fear)</div>
+      <div class="chg neutral">Unchanged from 12 yesterday (alternative.me). The 4% bounce did nothing for sentiment</div>
+    </div>
+    <div class="tile">
+      <div class="label">Gold / Silver Spot</div>
+      <div class="value">~$3,603-3,630 / ~$43.1-43.8</div>
+      <div class="chg down">Gold: data file $3,629.83 (5:52am ET; PAXG $3,620). GoldPrice had $3,610 at 2:58am ET, and Reuters via The Star had $3,602.70 at 11:42pm ET. That is ≈-0.7% to -1.4% vs Tuesday morning's ~$3,655. Silver: The Star $43.11, data file $43.77, ≈-1% to -2% vs ~$44.10. Gold/silver ratio ~83-84</div>
+    </div>
+    <div class="tile">
+      <div class="label">GDX (EMA benchmark)</div>
+      <div class="value">$78.14 &middot; +0.19% (Tue)</div>
+      <div class="chg neutral">Yahoo. GDX held even as gold faded intraday. GDXJ closed $93.87 (Gotrade). SIL unavailable. ASX golds were softer overnight (ABC: Northern Star -1.5% before the Gold Fields bid was announced)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Deribit Basis (ann.)</div>
+      <div class="value">+5.5% / +4.8%</div>
+      <div class="chg up">BTC-11DEC26 (8d) is +5.54% and BTC-18DEC26 (15d) +4.83%, 5:52am ET. That is a sharp flip back into contango from Monday night's -1.67% / +0.37%: the short squeeze cleared out the shorts. For futures-held exposure, the roll is a cost again, though a small one at these tenors. Treat it as a reset, not new long leverage</div>
+    </div>
+    <div class="tile">
+      <div class="label">Spot ETF Net Flow (Tue)</div>
+      <div class="value">-$314.4M &middot; 10th straight</div>
+      <div class="chg down">SoSoValue/Farside. The streak since Nov 17 totals -$4.18B, vs the record -$4.37B (13 days, May-June). IBIT is ~86% of the streak; its Tuesday figure is unavailable. Liquidations: $342M of BTC futures in 24h, $208M of it shorts (CoinGlass via CoinEdition)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Macro (premarket)</div>
+      <div class="value">S&amp;P fut ~-0.3% &middot; NDX fut -0.5% to -1.1% &middot; DXY ~104.8 &middot; 10Y &gt;5%</div>
+      <div class="chg down">~6:00-7:00am ET (Yahoo, JournalArta, MarketScreener). Nvidia is ~-2.5% premarket. DXY printed a 21-month high of 104.81 (FinScans/FXStreet, ~6:30am ET). The 10Y closed Tue ~5.07% (+12bp, Rio Times; FRED unavailable). CME FedWatch has a Dec 9 hike at 88.4%, down from ~95%. ADP is at 8:15am ET; payrolls Fri</div>
+    </div>
+  </div>
+  <p class="note">Network: hashrate ~969 EH/s, flat vs yesterday's ~968. Difficulty is 145.09T. With BTC back under $60k, hashprice stays near the record-low ~$25-26/PH/day area. No in-window miner restructuring news.</p>
+</section>
+
+<section>
+  <h2>MUST-READ</h2>
+  <div class="headline must">
+    <div class="top"><span class="tag">Market &amp; Flows &middot; ETFs / basis trade</span><span class="sentiment">🔴</span></div>
+    <a class="title" href="https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&amp;utm_medium=rss_tag_bitcoin&amp;utm_campaign=rss_partner_inbound">Spot BTC ETFs post a 10th straight outflow day (-$314.4M Tue). The -$4.18B streak is now 4% short of the all-time record, and Glassnode says up to 40% of outflows since October are hedge funds unwinding basis trades</a>
+    <div class="why">Why it matters to BOF: this changes how to read the outflows. If up to 40% is spread trades closing (sell ETF, buy back CME short), that part of the selling is direction-neutral. CoinDesk (12:16am ET) also reports hedge funds have largely dumped their CME shorts. Today's Deribit flip back to ~+5% contango fits that picture. The rest is real-money holders sitting on ~25% losses. Watch the record: one more day near -$200M breaks it, and that will be the headline LPs see. Quotable: &quot;Nearly half of the ETF bleed is a hedge fund trade closing, not a vote on bitcoin.&quot;</div>
+    <div class="when">Broke: Wed 3:32am ET (Cointelegraph/FXStreet). Tue flows via SoSoValue overnight. CoinDesk hedge-fund piece Wed 12:16am ET</div>
+  </div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Macro liquidity &middot; dollar / real rates</span><span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.fxstreet.com/news/us-dollar-index-dxy-hits-fresh-21-month-highs-with-adp-jobs-data-on-tap-202612021130">Dollar index hits a fresh 21-month high (104.81) and the 10Y is back above 5% ahead of ADP, as markets price an 88% chance of a Dec 9 Fed hike</a>
+    <div class="why">Transmission: this is the single factor hitting both books at once. In the 2026 regime BTC trades with the Nasdaq, and the BTC-DXY correlation has been positive, so a strong dollar plus a Nasdaq selloff (Nvidia -2.5% premarket) is why BTC lost $60k overnight. For gold, a 5% nominal 10Y with hikes still coming is the tightest real-rate setup in 18+ months, which caps the metal and squeezes miner margins. The one encouraging detail is that hike odds slipped from ~95% to 88%. A soft ADP (consensus ~80k) at 8:15am ET is the near-term catalyst that could turn both. Quotable: &quot;The dollar's at a 21-month high while the government runs 5% yields. That's not tightening; that's the bond market charging for the deficit.&quot;</div>
+    <div class="when">Broke: Wed ~6:30am ET (FXStreet/TMGM). FedWatch via FinScans Wed morning. 10Y close Tue 4pm ET</div>
+  </div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Institutional &middot; treasury companies</span><span class="sentiment">🟢</span></div>
+    <a class="title" href="https://unusualwhales.com/news/strategy-mstr-stock-jumps-first-session-after-msci-index-exit-2026-12-01">MSTR jumps 7-9% in its first session outside MSCI (~$85.39) while BTC was flat. But Strategy spent $855M defending STRC preferred in November vs only $216M on bitcoin</a>
+    <div class="why">Why it matters to BOF: the index-deletion overhang is gone and it was priced in. FinanceFeeds puts actual passive selling at ~$1.03B vs JPMorgan's $2.8B forecast. The detail that matters more is the capital allocation (Bitcoin.com News). Strategy is now spending most of its new capital keeping its preferred stack near par, not buying BTC, and it has sold ~$432M of BTC YTD to fund dividends and buybacks. That is the treasury-company model under strain: the preferreds have become the binding constraint, not mNAV. Relevant for anyone holding treasury-company preferreds or credit.</div>
+    <div class="when">Broke: Tue session, 9:30am-4:00pm ET (Unusual Whales, Bitcoin.com News). STRC figures reported Tue</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="gold">GOLD &amp; SILVER</h2>
+  <p class="section-sub">Gold-miner equities first. No in-window releases from EMA watchlist names (Lion One, Lavras, SilverTiger)</p>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Mining M&amp;A &middot; majors</span><span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star">Gold Fields raises the cash in its Northern Star bid by A$3.6B, to A$9.75 + 0.3125 GFI shares per share (A$26.83 implied, 9.2% premium). The CEO says Gold Fields will walk away if this is rejected</a>
+    <div class="why">Why it matters to EMA: gold is ~35% below its January record, yet a major is raising the cash in a bid for a large producer. Industry buyers are treating current spot as a buying point, and that puts a floor under producer valuations that ETF flows don't show. The cash shift matters too: Gold Fields is putting balance-sheet cash on the table at $3,600 gold, not just its own discounted stock. Argonaut says the premium is still too thin for KCGM, so a counter or rejection is possible. Either way, the M&amp;A window for tier-1 assets is open, and juniors with quality ounces are the next tier down. Cash caps: A$14.0B total, 448M new shares.</div>
+    <div class="when">Broke: overnight, Wed Australia session (Bloomberg, Reuters via CNBC Africa, Mining.com.au)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Metal-price drivers &middot; Fed / dollar</span><span class="sentiment">🔴</span></div>
+    <a class="title" href="https://fxstreet.com/news/gold-holds-above-3-600-fed-rate-hike-bets-keep-gains-in-check-202612021105">Gold holds just above $3,600 as Fed hike bets and a 21-month-high dollar cap any rebound, with traders waiting on ADP and Friday's payrolls</a>
+    <div class="why">Why it matters to EMA: the $3,600 level is now the line for miner margins. Tuesday's intraday low was ~$3,587, and a weekly close below $3,600 would pull 2027 consensus price decks lower and hit high-AISC developers hardest. GDX closing +0.19% Tuesday while gold slipped is a small but real sign that the equities are discounting a lot already. The setup for Friday is one-sided: 88% hike odds leave room for a weak jobs print to cut the January leg, which would rerate miners before the metal.</div>
+    <div class="when">Broke: Wed ~6:05am ET (FXStreet). Asian session quotes via Reuters/The Star 11:42pm ET Tue</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Miner equities &middot; resource growth</span><span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.proactiveinvestors.com/companies/news/1102788/markets-live-endeavour-mining-holds-top-spot-as-berkeley-falls-14-1102788.html">Endeavour Mining leads the FTSE 100 (+2.4%) after defining a 2.01Moz indicated resource at Kawsara Main, Senegal</a>
+    <div class="why">Why it matters to EMA: the market is paying up for organic ounce growth on a day when the metal is down. That is the stock-picking case against simply holding GDX. Large resource additions at existing West African jurisdictions also lower reserve-replacement cost, and that keeps Endeavour-type mid-tiers out of the expensive M&amp;A market that Gold Fields is in. It also shows drill-led rerates are still working in a sour tape, which supports junior &quot;drill stories&quot; like the ones in EMA's book.</div>
+    <div class="when">Broke: Wed London morning, ~3:00-5:00am ET (Proactive Investors markets live)</div>
+  </div>
+</section>
+
+<section>
+  <h2>FYI</h2>
+  <div class="headline">
+    <div class="top"><span class="tag">Regulation &middot; stablecoins</span><span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986">OCC will examine World Liberty Financial's USD1 stablecoin after its depeg and the Dolomite exposure. Separately, the FDIC chair says the insurance fund should not cover uninsured stablecoin-issuing bank failures</a>
+    <div class="why">Why it matters: a Trump-linked stablecoin under federal exam is political fuel for Democrats to slow the CLARITY Act (TD Cowen flagged this Monday). The FDIC stance means bank-issued stablecoins get no implicit backstop, which helps BTC's &quot;no counterparty&quot; pitch but limits bank-led crypto plumbing. Net: slightly negative for market-structure legislation timing.</div>
+    <div class="when">Broke: Wed 2:05am ET (OCC, The Block) and 5:37am ET (FDIC, The Block)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Regulation &middot; SEC</span><span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324">Senate Banking advances Trump's SEC nominees Johnson and Levine to a full floor vote</a>
+    <div class="why">Why it matters: a fully staffed, crypto-friendly commission locks in the current ETF and custody posture through 2027, including in-kind creations and generic listing standards. Together with Monday's CFTC committee votes, both regulators are close to full strength, which is the precondition for implementing any CLARITY-style regime.</div>
+    <div class="when">Broke: Tue 3:32pm ET (The Block); CoinDesk 5:21pm ET</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Policy &middot; sovereign adoption</span><span class="sentiment">🔴</span></div>
+    <a class="title" href="https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves">Russia's finance minister rules out adding bitcoin to national reserves, the same day Jordan's central bank publishes rules letting banks hold BTC (90% cold storage)</a>
+    <div class="why">Why it matters: this cuts against the sovereign-reserve narrative right after the US SBR stalled. The more realistic sovereign path is the Jordan model: regulated bank custody, not central-bank balance sheets. For the debasement thesis, the reserve-diversification bid is still going to gold, which is where the central-bank flow argument for EMA rests.</div>
+    <div class="when">Broke: Tue 2:45pm ET (Russia, Bitcoin Magazine); Tue 10:51am ET (Jordan, Bitcoin Magazine)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Infrastructure &middot; quantum risk</span><span class="sentiment">🟢</span></div>
+    <a class="title" href="https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin">Fireblocks cuts the cost of quantum-safe bitcoin transactions by ~95%, to about $3</a>
+    <div class="why">Why it matters to BOF: this follows last week's Anthropic cryptography scare, and it is a practical custody-level fix that doesn't wait for a soft fork. That helps shrink the tail-risk premium LPs have been asking about. It is also a diligence point for custody and infrastructure deals: post-quantum readiness is becoming a vendor checkbox.</div>
+    <div class="when">Broke: Tue 11:25am ET (Bitcoin Magazine); Cointelegraph follow-up Wed 4:51am ET</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Ecosystem &middot; ETF distribution</span><span class="sentiment">🟢</span></div>
+    <a class="title" href="https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc">Abu Dhabi's exchange (ADX) will list Grayscale's GBTC starting Dec 9</a>
+    <div class="why">Why it matters: a second Gulf/SE Asian ETF distribution win in two days, after Malaysia's Shariah-compliant launch. Gulf allocators are adding access while US ETF holders redeem, a slow regional rotation in who owns the float. Small in dollars this week, but it matters for issuer competition and for where new allocator demand comes from.</div>
+    <div class="when">Broke: Tue 10:40am ET (Bitcoin Magazine)</div>
+  </div>
+</section>
+
+<section>
+  <h2>CHART OF THE DAY &middot; ETF outflow streak, one record away</h2>
+  <div class="chart-box">
+    <svg viewBox="0 0 470 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="US spot bitcoin ETF daily net flows: Friday November 27 minus 389 million, Monday November 30 minus 423.5 million, Tuesday December 1 minus 314.4 million. Streak since November 17 is minus 4.18 billion versus a record of minus 4.37 billion.">
+<g font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="11" fill="#888">
+<text x="10" y="16" font-weight="700">Daily net flow, US spot BTC ETFs ($M)</text>
+<line x1="30" y1="34" x2="290" y2="34" stroke="#888" stroke-opacity="0.6"/>
+<text x="24" y="38" text-anchor="end">0</text>
+<rect x="50" y="34" width="54" height="112" fill="#c8102e" fill-opacity="0.75" rx="3"/>
+<text x="77" y="160" text-anchor="middle" font-weight="700" fill="#c8102e">-389</text>
+<text x="77" y="176" text-anchor="middle">Fri 11/27</text>
+<rect x="130" y="34" width="54" height="122" fill="#c8102e" fill-opacity="0.75" rx="3"/>
+<text x="157" y="170" text-anchor="middle" font-weight="700" fill="#c8102e">-423.5</text>
+<text x="157" y="186" text-anchor="middle">Mon 11/30</text>
+<rect x="210" y="34" width="54" height="91" fill="#c8102e" rx="3"/>
+<text x="237" y="139" text-anchor="middle" font-weight="700" fill="#c8102e">-314.4</text>
+<text x="237" y="155" text-anchor="middle">Tue 12/1</text>
+<text x="310" y="40" font-weight="700">Streak vs record ($B)</text>
+<rect x="310" y="56" width="140" height="22" fill="#888" fill-opacity="0.18" rx="3"/>
+<rect x="310" y="56" width="134" height="22" fill="#c8102e" rx="3"/>
+<text x="316" y="71" fill="#fff" font-weight="700">-4.18 (10 days)</text>
+<rect x="310" y="88" width="140" height="22" fill="#888" fill-opacity="0.55" rx="3"/>
+<text x="316" y="103" fill="#fff" font-weight="700">-4.37 record (13d)</text>
+<text x="310" y="132">Gap: ~$190M,</text>
+<text x="310" y="147">less than one</text>
+<text x="310" y="162">recent day's outflow</text>
+<text x="10" y="215">Sources: Farside / SoSoValue via KuCoin, Cointelegraph, CryptoSlate, FinScans.</text>
+<text x="10" y="231">Record: May-June 2026 (13 sessions). Streak start: Nov 17.</text>
+</g></svg>
+    <div class="chart-cap">The outflows are slowing (-$314M Tuesday vs -$424M Monday), but the streak will almost certainly set a record with one more average day. The counterpoint for BOF: Glassnode attributes up to 40% of outflows to basis-trade unwinds, and the Deribit curve flipped back to ~+5% contango overnight. Once the spread trade is fully unwound, the forced, price-insensitive selling ends. The first inflow day after a record streak has historically been a better entry signal than the streak itself.</div>
+  </div>
+</section>
+
+<footer>
+  Generated Wednesday, December 2, 2026, ~8:15am ET &middot; morningtext for Bitcoin Opportunity Fund &amp; Equity Management Associates &middot; <a href="../index.html" style="color:inherit">Archive</a>
+</footer>
+</body>
+</html>
