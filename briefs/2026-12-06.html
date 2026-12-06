@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOF + EMA Morning Brief — Sunday, December 6, 2026</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;padding:0 16px 40px;line-height:1.5;color:#111;background:#fff}
+  header{padding:18px 0 12px;border-bottom:2px solid #111}
+  header h1{font-size:1.35rem;margin:0 0 2px}
+  header .date{color:#555;font-size:.9rem}
+  header .funds{font-size:.8rem;color:#888;margin-top:4px}
+  .scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+  .tile{border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#fafafa}
+  .tile .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:2px}
+  .tile .value{font-size:1.05rem;font-weight:700}
+  .tile .chg{font-size:.85rem;font-weight:600}
+  .up{color:#0a7d2c}
+  .down{color:#c8102e}
+  .neutral{color:#a67c00}
+  .note{font-size:.78rem;color:#888;margin:4px 0 0}
+  section{margin:26px 0}
+  h2{font-size:1.05rem;border-left:4px solid #111;padding-left:8px;margin-bottom:12px}
+  h2.gold{border-left-color:#b8860b}
+  .section-sub{font-size:.8rem;color:#888;margin:-8px 0 14px 12px}
+  .headline{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #eee}
+  .headline:last-child{border-bottom:none}
+  .headline .top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;color:#888;font-weight:600}
+  .sentiment{font-size:.95rem}
+  .headline a.title{font-weight:700;color:#0b3d91;text-decoration:none;font-size:1rem}
+  .headline a.title:visited{color:#0b3d91}
+  .must a.title{font-size:1.06rem}
+  .why{font-size:.9rem;color:#444;margin-top:4px}
+  .when{font-size:.75rem;color:#999;margin-top:3px;font-style:italic}
+  .chart-box{border:1px solid #ddd;border-radius:8px;padding:16px;background:#fafafa}
+  .chart-box svg{width:100%;height:auto;display:block}
+  .chart-cap{font-size:.82rem;color:#444;margin-top:10px}
+  .datawarn{font-size:.78rem;color:#a67c00;background:#fff8e6;border:1px solid #f0d999;border-radius:8px;padding:8px 12px;margin:10px 0}
+  footer{margin-top:30px;padding-top:14px;border-top:1px solid #ddd;font-size:.78rem;color:#888;text-align:center}
+  @media (prefers-color-scheme: dark){
+    body{background:#0f1115;color:#e8e8e8}
+    header{border-bottom-color:#e8e8e8}
+    header .date{color:#9aa0a6}
+    header .funds{color:#777}
+    .tile{background:#181b20;border-color:#2a2e35}
+    .tile .label{color:#9aa0a6}
+    .up{color:#3ddc73}
+    .down{color:#ff6b6b}
+    .neutral{color:#e0b84c}
+    .note{color:#777}
+    h2{border-left-color:#e8e8e8}
+    h2.gold{border-left-color:#d4af37}
+    .section-sub{color:#777}
+    .headline{border-bottom-color:#2a2e35}
+    .tag{color:#9aa0a6}
+    .headline a.title{color:#7aa7ff}
+    .headline a.title:visited{color:#7aa7ff}
+    .why{color:#c2c6cc}
+    .when{color:#777}
+    .chart-box{background:#181b20;border-color:#2a2e35}
+    .chart-cap{color:#c2c6cc}
+    .datawarn{background:#2a2410;border-color:#5a4a1a;color:#e0b84c}
+    footer{border-top-color:#2a2e35;color:#777}
+  }
+</style>
+<body>
+<header>
+  <h1>Morning Brief</h1>
+  <div class="date">Sunday, December 6, 2026 &middot; news window Sat 8:00am ET to Sun ~8:00am ET &middot; CME closed (reopens 6pm ET tonight). <b>Overnight:</b> bitcoin made a weekend round trip. It hit ~$40.7k on Kraken Saturday afternoon, its lowest since January 2024 and about half its level a month ago. It then squeezed back to ~$45-47k after OpenAI and Anthropic said the AI-found encryption flaws behind the quantum scare pose no immediate threat. $115-174M of shorts were liquidated on the way up. Miners did not get the relief: hashprice set a record low of $18.59/PH/day. On the metals side, Barrick suspended all Reko Diq operations after eight hostages were killed, and UBS trimmed its near-term gold path but held $5,000 for end-2027. <b>The week ahead is the Fed:</b> a Dec 9 hike is priced at ~88-97%, despite Friday's -6k payroll print.</div>
+  <div class="funds">Bitcoin Opportunity Fund (BOF) &amp; Equity Management Associates (EMA) — sound-money desk</div>
+</header>
+
+<div class="datawarn">Data note: the 7:15am prefetch did not run again. data/latest.json is from Sat 3:28pm ET, and the in-session re-fetch was blocked by network policy. Live BTC figures come from exchange and press prints via web search, and timestamps are shown. ETH, Fear &amp; Greed, basis and hashrate are from Saturday's 3:28pm ET snapshot and are labeled. Metals and US equities are closed for the weekend, so those figures are Friday closes. The gold section has 2 items, not 3: no third gold or silver story could be verified as breaking inside the window. No in-window news for Lion One, Lavras, SilverTiger, the CLARITY Act, the Strategic Bitcoin Reserve or the MSCI decision. Kraken's conditional OCC trust charter (announced Dec 4) and Trump's permitting law (signed Dec 3) predate the window, so they do not run.</div>
+
+<section class="scoreboard-section">
+  <div class="scoreboard">
+    <div class="tile">
+      <div class="label">BTC/USD</div>
+      <div class="value">~$45-47k</div>
+      <div class="chg up">+11-16% off Sat low &middot; ~-20% 7d</div>
+      <div class="note">Binance print $47,314 Sun AM (Bitcoin Sistemi); $45,099 (+9.3% 24h, Sun). Earlier prints were $43,728 (1:43am ET, CoinGecko) and $43,881 (3:17am ET). Sat low ~$40.7k on Kraken, $40,833 on Binance. Fri 3:50pm ET: $48,107, so it is still ~2-6% below Friday's CME-hours level</div>
+    </div>
+    <div class="tile">
+      <div class="label">ETH/USD &middot; Fear &amp; Greed</div>
+      <div class="value">$1,320 &middot; 9</div>
+      <div class="chg down">ETH -13.2% 24h (Sat) &middot; F&amp;G 9 vs 6</div>
+      <div class="note">Both from the Sat 3:28pm ET snapshot (CoinGecko, alternative.me). That was before the bounce, and no fresh ETH quote was verified. Still Extreme Fear</div>
+    </div>
+    <div class="tile">
+      <div class="label">Gold / Silver spot</div>
+      <div class="value">$3,795 / $46.35</div>
+      <div class="chg up">+1.6% / +1.0% (Fri)</div>
+      <div class="note">Friday close: goldprice.com $3,794.59, and Kitco had silver at $46.24 late Friday. Spot is closed for the weekend. Gold is up ~3.9% on the week and -13.1% YTD. Gold/silver ratio ~82. PAXG traded ~$3,748 Sat (data file)</div>
+    </div>
+    <div class="tile">
+      <div class="label">GDX (EMA benchmark)</div>
+      <div class="value">$82.86</div>
+      <div class="chg up">+2.21% (Fri close)</div>
+      <div class="note">Yahoo Finance, Friday. That was a third straight up day. No weekend trading. Barrick, ~8% of GDX, now carries the Reko Diq suspension into Monday's open</div>
+    </div>
+    <div class="tile">
+      <div class="label">Deribit basis (ann.)</div>
+      <div class="value">-45.5% (11-Dec) / -17.1% (18-Dec)</div>
+      <div class="chg down">Backwardation (Sat 3:28pm ET)</div>
+      <div class="note">Friday was +23.0% / +11.5% contango. In cash terms, both contracts traded ~0.6% under spot, a hedging and short bid near the lows. Futures-held longs were rolling at a discount. The Sunday squeeze likely narrowed this, but there is no fresh print</div>
+    </div>
+    <div class="tile">
+      <div class="label">Spot ETF net flow (Fri)</div>
+      <div class="value">-$535.6M &middot; IBIT -$528.4M</div>
+      <div class="chg down">Week -$1.80B &middot; next print Mon</div>
+      <div class="note">SoSoValue/Farside. ETFs don't trade on weekends, so the weekend's -15% / +15% swing hits the Monday open. Weekend squeeze: $115-174M of shorts liquidated (Crypto Briefing, Bitcoin Sistemi)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Macro (Fri close)</div>
+      <div class="value">10Y ~5.02% &middot; DXY ~104.9</div>
+      <div class="chg neutral">Fed Dec 9: 25bp hike ~88-97%</div>
+      <div class="note">10Y -7bp on payrolls (Trading Economics). DXY single source, near a 21-month high (104.81 on Dec 2). Range 3.75-4.00% going in. S&amp;P -1.47%, Nasdaq -2.4% Fri. Futures open 6pm ET</div>
+    </div>
+    <div class="tile">
+      <div class="label">Network / miners</div>
+      <div class="value">977 EH/s &middot; diff 145.09T</div>
+      <div class="chg down">Hashprice record low $18.59 (Sat)</div>
+      <div class="note">Luxor $18.59 Sat, $19.04 Sun, and Hashrate Index $19.20. A ~6.6% difficulty cut is projected for ~Dec 12. Hashrate is from the Sat 3:28pm ET snapshot</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>MUST-READ</h2>
+  <div class="headline must">
+    <div class="top"><span class="tag">Market &amp; flows &middot; weekend round trip</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="../articles/2026-12-06-btc-weekend-round-trip.html">BTC bottoms at ~$40.7k Saturday, half its level a month ago, then a short squeeze lifts it to ~$45-47k by Sunday morning. $115-174M of shorts liquidated</a>
+    <div class="why"><b>Why it matters to BOF:</b> after $7B+ of long liquidations Thu-Fri, the weekend shows the market flipped short. Deribit dated futures went from +23% contango Friday to -45.5% backwardation Saturday. A squeeze on a thin weekend book is a relief move, not proof of a bottom; analysts flag ~$48k (roughly Friday's CME level) as the hurdle. Two tells come Monday: whether IBIT outflows stop, and whether the 6pm ET CME open leaves a gap. The ~$40.7k low is now the line for BTC-backed loans and treasury-company covenants.</div>
+    <div class="when">Broke: low Sat afternoon ET (Kraken, Binance); squeeze overnight into Sun AM (Crypto Briefing, Bitcoin Sistemi, CNBC 10:23am ET Sat, Barron's)</div>
+  </div>
+  <div class="headline must">
+    <div class="top"><span class="tag">Infrastructure &middot; quantum / AI</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat">OpenAI and Anthropic say the encryption weaknesses their researchers found pose no immediate threat. BTC rebounds from ~$41k toward $44.6k</a>
+    <div class="why"><b>Why it matters to BOF:</b> the labs whose findings set off the selloff have walked back its worst reading, which takes the "imminent break" scenario off the table for now. The repricing has not gone away: Standard Chartered still has quantum in its targets, and Core's post-quantum proposals are due end-January. For LP conversations: the fear premium was a narrative shock, and nothing in bitcoin has actually been broken. Expect custody and ETF diligence on key migration to continue, and that cost lands on portfolio companies.</div>
+    <div class="when">Broke: Sat afternoon ET; CoinDesk 12:57pm ET Sat (also Bitcoin Magazine 2:48pm ET, Boston Report)</div>
+  </div>
+  <div class="headline must">
+    <div class="top"><span class="tag">Miners &middot; distress</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://coindoo.com/bitcoin-miners-pay-hits-record-low-petahash/">Hashprice breaks below $20 to a record $18.59/PH/day (Luxor), and older rigs start switching off</a>
+    <div class="why"><b>Why it matters to BOF:</b> this is BOF's miner-debt pipeline forming in real time. Hashprice fell ~26% with price in about a week. Operators paying $0.05/kWh need ~$27.60/PH/day just to cover power on older machines (Bitcoin Foundation), so S19-class fleets are underwater before debt service. The ~6.6% difficulty cut projected for ~Dec 12 is worth only ~$1.35/PH/day at current prices. Watch for forbearance requests, covenant waivers and rig fire-sales among hosted and mid-tier operators. Today's squeeze helps at the margin, but even $47k leaves hashprice near record lows.</div>
+    <div class="when">Broke: Sat Dec 5 record print (Luxor); Sun updates (Coindoo, Bitcoin Foundation, Hashrate Index)</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="gold">GOLD &amp; SILVER</h2>
+  <div class="section-sub">For EMA: mining equities first &middot; 2 items today (no third verified in-window story)</div>
+  <div class="headline">
+    <div class="top"><span class="tag">Miner risk &middot; jurisdiction</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8">Barrick suspends all Reko Diq operations after militants kill eight hostages (four employees, four contractors), with no timeline to restart</a>
+    <div class="why"><b>Why it matters to EMA:</b> the attack has turned into a formal shutdown of Barrick's flagship growth project, which was already slowed under a security review that runs to mid-2027. Analysts call it a major escalation, since separatists had largely avoided large mine sites until now. Barrick is about 8% of GDX, so expect a jurisdiction discount on B at Monday's open to weigh on the benchmark, a drag EMA's book doesn't carry. More broadly, it supports paying up for producers and developers in safe jurisdictions, and for juniors whose projects sit there.</div>
+    <div class="when">Broke: suspension announced Sat into Sun (AP via NPR, Washington Post, Dec 6; Al Jazeera, mining.com)</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Metal price &middot; sell-side</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5">UBS lowers its near-term gold forecasts (one report says to $4,250) but keeps a $5,000 target for end-2027</a>
+    <div class="why"><b>Why it matters to EMA:</b> even after the cut, the path is still well above today's ~$3,795. The long-dated $5,000 call is the input that matters for miner NAVs. A move from ~$3,795 to $5,000 is +32% in the metal, but margins over all-in sustaining cost grow by a much larger percentage. That operating leverage is the re-rating case for EMA's developers and drill-stage juniors. The near-term trim reflects the Dec 9 hike, so a "one and done" signal from Warsh on Wednesday is the catalyst that would pull forecasts back up.</div>
+    <div class="when">Broke: ~10:52am ET Sat (Yahoo Finance; also Yahoo Finance UK)</div>
+  </div>
+</section>
+
+<section>
+  <h2>FYI</h2>
+  <div class="headline">
+    <div class="top"><span class="tag">Market &amp; flows &middot; on-chain</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781">$414M of the earliest bitcoin ever mined starts moving for the first time this week</a>
+    <div class="why"><b>Why it matters to BOF:</b> dormant 2009-era coins waking up during a quantum scare will be read two ways. One reading is new supply at a cycle low. The other is holders moving coins off early-style addresses with exposed public keys, which are the coins most exposed to quantum risk. Either way it is a headline overhang into the January Core proposals. Movement is not a sale, so watch for exchange deposits before treating this as supply.</div>
+    <div class="when">Broke: 2:26pm ET Sat (The Block)</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Market &amp; flows &middot; drawdown math</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html">CNBC: bitcoin trades below $41,000, cut in half in one month on AI encryption fears</a>
+    <div class="why"><b>Why it matters to BOF:</b> a -50% month on mainstream TV is what allocator committees see. <b>Quotable:</b> "Same payroll miss: gold up 1.6% on the day; bitcoin down 50% on the month." Strategy's 852,500 BTC, bought at an average of $75,424, was worth ~$37B at Friday's ~$43.9k. That leaves ~$27B of paper losses and mNAV around 1x, so watch for Saylor's Sunday tracker post and Monday's 8-K. Metaplanet's new mNAV method takes effect tomorrow (Dec 7).</div>
+    <div class="when">Broke: 10:23am ET Sat (CNBC; Yahoo Finance 1:16pm ET; Barron's 11:29am ET)</div>
+  </div>
+</section>
+
+<section>
+  <h2>Chart of the day</h2>
+  <div class="chart-box">
+<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica,Arial,sans-serif" font-size="10" role="img" aria-label="Deribit dated futures annualized basis, Friday vs Saturday">
+<g fill="currentColor">
+<text x="40" y="18" font-weight="700">Deribit BTC dated-futures basis, annualized %</text>
+<line x1="60" y1="40" x2="580" y2="40" stroke="#888" stroke-opacity=".25"/><text x="54" y="43" text-anchor="end">+40</text>
+<line x1="60" y1="120" x2="580" y2="120" stroke="#888" stroke-width="1"/><text x="54" y="123" text-anchor="end">0</text>
+<line x1="60" y1="200" x2="580" y2="200" stroke="#888" stroke-opacity=".25"/><text x="54" y="203" text-anchor="end">-40</text>
+<rect x="110" y="74" width="70" height="46" fill="#0a7d2c"/>
+<rect x="190" y="120" width="70" height="91" fill="#c8102e"/>
+<rect x="350" y="97" width="70" height="23" fill="#0a7d2c"/>
+<rect x="430" y="120" width="70" height="34.2" fill="#c8102e"/>
+<text x="145" y="68" text-anchor="middle" font-weight="700">+23.0</text>
+<text x="225" y="225" text-anchor="middle" font-weight="700">-45.5</text>
+<text x="385" y="91" text-anchor="middle" font-weight="700">+11.5</text>
+<text x="465" y="168" text-anchor="middle" font-weight="700">-17.1</text>
+<text x="185" y="245" text-anchor="middle">BTC-11DEC26</text>
+<text x="425" y="245" text-anchor="middle">BTC-18DEC26</text>
+<rect x="420" y="12" width="10" height="10" fill="#0a7d2c"/><text x="434" y="21">Fri 3:50pm ET</text>
+<rect x="505" y="12" width="10" height="10" fill="#c8102e"/><text x="519" y="21">Sat 3:28pm ET</text>
+<text x="40" y="258" font-size="8.5">Source: Deribit public API via the morningtext prefetch snapshots (data/latest.json). Scale: 1 pt = 2 px.</text>
+</g></svg>
+    <div class="chart-cap">In 24 hours the front of the curve flipped from paying a 23% annualized premium to a 45% discount. That is the signature of a market positioned short and hedged at the lows, not one chasing leverage. That positioning is why Sunday's bounce came as a squeeze. For BOF, a futures-held or basis-trade book was rolling at a discount Saturday, while cash-and-carry funds stopped earning carry. A return to steady contango, rather than a spike, would be the healthier confirmation that real buyers are back. For EMA's bitcoin sleeve, the same signal applies: backwardation near the lows usually reflects hedging demand, not new conviction selling.</div>
+  </div>
+</section>
+
+<footer>
+  Generated Sunday, December 6, 2026, ~8:30am ET &middot; morningtext for Bitcoin Opportunity Fund &amp; Equity Management Associates &middot; <a href="../index.html" style="color:inherit">Archive</a>
+</footer>
+</body>
+</html>
