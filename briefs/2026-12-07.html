@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOF + EMA Morning Brief — Monday, December 7, 2026</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;padding:0 16px 40px;line-height:1.5;color:#111;background:#fff}
+  header{padding:18px 0 12px;border-bottom:2px solid #111}
+  header h1{font-size:1.35rem;margin:0 0 2px}
+  header .date{color:#555;font-size:.9rem}
+  header .funds{font-size:.8rem;color:#888;margin-top:4px}
+  .scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+  .tile{border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#fafafa}
+  .tile .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:2px}
+  .tile .value{font-size:1.05rem;font-weight:700}
+  .tile .chg{font-size:.85rem;font-weight:600}
+  .up{color:#0a7d2c}
+  .down{color:#c8102e}
+  .neutral{color:#a67c00}
+  .note{font-size:.78rem;color:#888;margin:4px 0 0}
+  section{margin:26px 0}
+  h2{font-size:1.05rem;border-left:4px solid #111;padding-left:8px;margin-bottom:12px}
+  h2.gold{border-left-color:#b8860b}
+  .section-sub{font-size:.8rem;color:#888;margin:-8px 0 14px 12px}
+  .headline{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #eee}
+  .headline:last-child{border-bottom:none}
+  .headline .top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;color:#888;font-weight:600}
+  .sentiment{font-size:.95rem}
+  .headline a.title{font-weight:700;color:#0b3d91;text-decoration:none;font-size:1rem}
+  .headline a.title:visited{color:#0b3d91}
+  .must a.title{font-size:1.06rem}
+  .why{font-size:.9rem;color:#444;margin-top:4px}
+  .when{font-size:.75rem;color:#999;margin-top:3px;font-style:italic}
+  .chart-box{border:1px solid #ddd;border-radius:8px;padding:16px;background:#fafafa}
+  .chart-box svg{width:100%;height:auto;display:block}
+  .chart-cap{font-size:.82rem;color:#444;margin-top:10px}
+  .datawarn{font-size:.78rem;color:#a67c00;background:#fff8e6;border:1px solid #f0d999;border-radius:8px;padding:8px 12px;margin:10px 0}
+  footer{margin-top:30px;padding-top:14px;border-top:1px solid #ddd;font-size:.78rem;color:#888;text-align:center}
+  @media (prefers-color-scheme: dark){
+    body{background:#0f1115;color:#e8e8e8}
+    header{border-bottom-color:#e8e8e8}
+    header .date{color:#9aa0a6}
+    header .funds{color:#777}
+    .tile{background:#181b20;border-color:#2a2e35}
+    .tile .label{color:#9aa0a6}
+    .up{color:#3ddc73}
+    .down{color:#ff6b6b}
+    .neutral{color:#e0b84c}
+    .note{color:#777}
+    h2{border-left-color:#e8e8e8}
+    h2.gold{border-left-color:#d4af37}
+    .section-sub{color:#777}
+    .headline{border-bottom-color:#2a2e35}
+    .tag{color:#9aa0a6}
+    .headline a.title{color:#7aa7ff}
+    .headline a.title:visited{color:#7aa7ff}
+    .why{color:#c2c6cc}
+    .when{color:#777}
+    .chart-box{background:#181b20;border-color:#2a2e35}
+    .chart-cap{color:#c2c6cc}
+    .datawarn{background:#2a2410;border-color:#5a4a1a;color:#e0b84c}
+    footer{border-top-color:#2a2e35;color:#777}
+  }
+</style>
+<body>
+<header>
+  <h1>Morning Brief</h1>
+  <div class="date">Monday, December 7, 2026 &middot; news window Sun 8:00am ET to Mon ~8:00am ET &middot; CME bitcoin futures now trade 24/7 (since May 29), so there is no weekend gap to fill. <b>Weekend vs Friday:</b> BTC traded ~$48.1k at 3:50pm ET Friday, fell to ~$40.7k Saturday, and is back at ~$48k this morning. That leaves it roughly flat on the weekend after a -15%/+18% round trip. The rebound was driven by short covering: shorts took ~70% of liquidations, funding is still negative and Fear &amp; Greed sits at 6. <b>Fed week:</b> Trump demanded a "giant" cut on Sunday, three days before a Warsh-led Fed is ~95% priced to <i>hike</i> to 4.00-4.25%. DXY is back above 105 and the 10Y is at ~5.02%. Gold touched ~$3,820 overnight and then gave it back. ASX gold miners rallied 3-6% on UBS upgrades, and China added gold for a 25th straight month.</div>
+  <div class="funds">Bitcoin Opportunity Fund (BOF) &amp; Equity Management Associates (EMA) — sound-money desk</div>
+</header>
+
+<div class="datawarn">Data note: the 7:15am prefetch did not run today. data/latest.json is from Sun 3:30pm ET, and the in-session re-fetch was blocked by network policy. Live BTC, ETH, Fear &amp; Greed, metals and macro figures come from press and exchange prints via web search, timestamped. Basis and hashrate are from Sunday's 3:30pm ET snapshot and are labeled. No in-window news for Lion One, Lavras, SilverTiger, the CLARITY Act (stalled since the Sep 15 cloture vote failed), the Strategic Bitcoin Reserve or the MSCI decision. As of writing there is no Strategy 8-K confirming a purchase this morning. Barrick's Reko Diq suspension and Metaplanet's sale policy ran in earlier briefs; neither has a new in-window development, so they do not run.</div>
+
+<section class="scoreboard-section">
+  <div class="scoreboard">
+    <div class="tile">
+      <div class="label">BTC/USD</div>
+      <div class="value">~$48.0k</div>
+      <div class="chg up">+9.0% 24h &middot; ~-20% 7d</div>
+      <div class="note">Bitcoin.com $47,969 at 1:11am ET (+9.03% 24h). Crypto Times live blog later had $48,536 (+10.5%). 24h range ~$43.4-47.5k earlier in the session. Weekend: Fri 3:50pm ET $48,107, Sat low ~$40.7k, so roughly flat vs Friday</div>
+    </div>
+    <div class="tile">
+      <div class="label">ETH/USD &middot; Fear &amp; Greed</div>
+      <div class="value">~$1,430-1,490 &middot; 6</div>
+      <div class="chg up">ETH ~+10% 24h &middot; F&amp;G 6 vs 8 Sun</div>
+      <div class="note">ETH quotes: $1,429 (Analytics Insight), $1,434 (CFGI), "near $1.5K" (Crypto Times). F&amp;G from alternative.me via Cryptonomist (Mon). Still Extreme Fear despite the bounce, and CoinGlass reads 7</div>
+    </div>
+    <div class="tile">
+      <div class="label">Gold / Silver spot</div>
+      <div class="value">~$3,760-3,780 / $46.07</div>
+      <div class="chg down">~-0.4 to -1.0% / -0.35%</div>
+      <div class="note">vs Fri $3,795 / $46.23. Gold briefly hit ~$3,820 (2-week high) in Asia, then slipped as DXY took 105. Prints: $3,756 at 12:46am ET (-1.05%) and $3,782 at ~5:15am ET. Gold/silver ratio 82.3 (FinScans). Gold -15% YTD</div>
+    </div>
+    <div class="tile">
+      <div class="label">GDX (EMA benchmark)</div>
+      <div class="value">$82.86</div>
+      <div class="chg up">+2.21% (Fri close)</div>
+      <div class="note">Prior session (Yahoo/Finviz); after-hours $82.68. Overnight read-through: ASX gold producers +3-6% today and Newmont's ASX line +6%. Monday's 23/5 session started Sunday 8pm ET</div>
+    </div>
+    <div class="tile">
+      <div class="label">Deribit basis (ann.)</div>
+      <div class="value">-9.4% (18-Dec) / -4.8% (25-Dec)</div>
+      <div class="chg neutral">Backwardation narrowing (Sun 3:30pm ET)</div>
+      <div class="note">Sat was -45.5% / -17.1%. The curve is healing but still inverted, so futures-held longs still roll at a small discount and carry trades earn nothing. OI-weighted perp funding is still negative (-0.009%, CoinGlass)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Spot ETF net flow (Fri)</div>
+      <div class="value">-$535.7M &middot; IBIT -$528.4M</div>
+      <div class="chg down">5-day -$1.8B &middot; Monday print tonight</div>
+      <div class="note">SoSoValue via KuCoin/Crypto Briefing. Today is the first ETF session since the weekend crash and bounce. Liquidations: ~$365M BTC in 24h, $259M of it shorts (CoinGlass). OI +4.6% to $37.5B</div>
+    </div>
+    <div class="tile">
+      <div class="label">Macro (pre-market)</div>
+      <div class="value">ES ~-0.2% &middot; DXY 104.7-105.0 &middot; 10Y 5.02%</div>
+      <div class="chg neutral">Fed Wed: 25bp hike ~95%</div>
+      <div class="note">S&amp;P fut -0.26% to 7,285.75 at 8:51pm ET Sun (Investing.com), with Nasdaq-100 also lower. DXY 104.67 at 6:05am ET, after topping 105 overnight for the first time since Mar 2025 (FXStreet). 10Y 5.019% at 6:30am ET (STL.News). CPI Thu</div>
+    </div>
+    <div class="tile">
+      <div class="label">Network / miners</div>
+      <div class="value">977 EH/s &middot; diff 145.09T</div>
+      <div class="chg down">Hashprice ~$19/PH/day (record zone)</div>
+      <div class="note">Luxor $19.04 Sun, still near Saturday's record. A ~6.6% difficulty cut is projected for ~Dec 12, worth about +$1.3/PH/day. Hashrate is from the Sun 3:30pm ET snapshot</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>MUST-READ</h2>
+  <div class="headline must">
+    <div class="top"><span class="tag">Macro liquidity &middot; Fed</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091">Trump demands a "giant" rate cut three days before his own Fed chair is ~95% priced to <i>hike</i>. DXY retakes 105 for the first time since March 2025</a>
+    <div class="why"><b>Why it matters to BOF and EMA:</b> this is the dollar regime both funds' thesis runs on. A hike to 4.00-4.25%, with the 10Y at ~5.02% and DXY at 105, tightens real rates. Those three are direct headwinds to BTC and gold right now, and the BTC-DXY correlation has been positive this year, so it does not offer a hedge. The asymmetry is in the politics. <b>Quotable:</b> "The President is calling for a giant cut while the Fed hikes into a negative payroll print. That fight usually ends with the Fed blinking, and the blink is what debasement assets price." The tell is Wednesday's dots and Warsh's presser: "one and done" turns both books; a hawkish 2027 dot plus Thursday CPI keeps the squeeze on.</div>
+    <div class="when">Broke: Sun Dec 6 (Truth Social post; NBC, The Hill, Investing.com). DXY above 105: overnight Asia (FXStreet, 10:31pm ET Sun)</div>
+  </div>
+  <div class="headline must">
+    <div class="top"><span class="tag">Market &amp; flows &middot; positioning</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://cryptotimes.io/2026/12/07/crypto-news-live-bitcoin-price-reclaims-48k-market-cap-at-1-82t-ahead-of-fed-week">BTC reclaims ~$48k (+9-10% 24h), erasing the weekend crash. Shorts take ~70% of $365M in liquidations and funding is still negative</a>
+    <div class="why"><b>Why it matters to BOF:</b> BTC is back to Friday's level, but the evidence says the move is short covering, not new spot demand. Funding is still negative, the Deribit curve is still in backwardation, Fear &amp; Greed is 6, and Friday's ETFs bled $536M, almost all of it IBIT. Today's ETF print is the real test, the first since the crash. Treat ~$48k (Friday's level and the analysts' hurdle) as resistance and ~$40.7k as the line for BTC-backed loans and treasury-company covenants. Open interest rose 4.6% into the bounce, so leverage is rebuilding on both sides. Expect large moves around the Fed.</div>
+    <div class="when">Broke: overnight Sun into Mon AM (Crypto Times live blog, Bitcoin.com 1:11am ET, CoinGlass)</div>
+  </div>
+  <div class="headline must">
+    <div class="top"><span class="tag">Institutional &middot; treasury companies</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824">Saylor hints at another Strategy buy, says bitcoin cryptography remains secure, and rejects freezing old coins in any quantum transition</a>
+    <div class="why"><b>Why it matters to BOF:</b> Strategy holds 852,500 BTC at an average cost of $75,424, so it is ~$23B underwater at ~$48k, with mNAV near 1x. Whether this morning's 8-K shows a buy, and how it was funded (common ATM vs preferred vs cash, given recent STRC buybacks), tells you whether the largest treasury bid survives below cost. Saylor's "no freeze, voluntary upgrade" stance also matters for the quantum debate: a coin-freeze proposal is the tail risk for early-address holders and custodians. BOF's treasury-company book should price the 8-K before the open. No filing was visible as of writing.</div>
+    <div class="when">Broke: Sun Dec 6 (Saylor post; The Block, Bitcoin.com News, Cointribune). 8-K expected Mon AM</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="gold">GOLD &amp; SILVER</h2>
+  <div class="section-sub">For EMA: mining equities first</div>
+  <div class="headline">
+    <div class="top"><span class="tag">Miner equities &middot; sell-side</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.fool.com.au/2026/12/07/newmont-just-surged-6-why-are-asx-gold-stocks-outrunning-bullion-today/">ASX gold producers outrun bullion on UBS upgrades: Newmont +6%, Evolution +5%, Northern Star +3-4%. The sector is at its highest since Sep 9</a>
+    <div class="why"><b>Why it matters to EMA:</b> miners rallying while spot gold slips is the re-rating signal EMA wants. The sell-side is upgrading producers on gold ~$3,770 with GDX already up ~16% in two weeks. Australia's session is the first read on how US miners open, so expect the bid to carry to GDX/GDXJ at the US open unless the DXY move deepens. When the majors re-rate first, the juniors and developers EMA owns tend to follow with a lag, which leaves an entry window for drill stories before generalists rotate down the cap curve.</div>
+    <div class="when">Broke: Mon Dec 7 ASX session, overnight ET (Motley Fool AU, Business Recorder/Reuters)</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Central banks &middot; official demand</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.bloomberg.com/news/articles/2026-12-07/china-s-pboc-adds-gold-to-reserves-in-november-as-prices-slump">PBOC adds ~20t (640k oz) of gold in November, its 25th straight month of buying, and steps up purchases into the price slump</a>
+    <div class="why"><b>Why it matters to EMA:</b> the official sector is buying the dip. Reserves are now ~2,455t, with ~4.79M oz added YTD, even though the marked value fell to $288B from $306B. Price-insensitive buying puts a floor under the metal while a hawkish Fed takes away the rate tailwind, and a metal floor is what protects the margins at EMA's developers. <b>Quotable:</b> "Gold is down 15% this year and China bought more, not less."</div>
+    <div class="when">Broke: Mon Dec 7, ~overnight ET (PBOC data; Bloomberg, The Edge Singapore, investingLive)</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Metal price &middot; dollar</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.fxstreet.com/analysis/3-800-gold-briefly-recaptures-that-level-as-the-fed-week-kicks-off-202612070447">Gold briefly retakes $3,800 (2-week high near $3,820) as Fed week opens, then slips ~1% as DXY tops 105. Silver slides to ~$46</a>
+    <div class="why"><b>Why it matters to EMA:</b> gold is fighting a dollar at a 21-month high and a 5% 10Y, so most of the near-term downside sits with the Fed rather than with gold demand. The gold/silver ratio at ~82 leaves silver as the higher-beta catch-up trade if Warsh signals "one and done". That matters for the silver names in EMA's book, SilverTiger among them. A ~1% pullback after a +3.7% week looks like profit-taking, not a reversal. Watch whether GDX holds Friday's +2.2% while spot stays below $3,800.</div>
+    <div class="when">Broke: overnight Asia/Europe, Sun 11:47pm ET onward (FXStreet; Reuters via Crypto Briefing and Shafaq)</div>
+  </div>
+</section>
+
+<section>
+  <h2>FYI</h2>
+  <div class="headline">
+    <div class="top"><span class="tag">Miners &middot; cost curve</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDlWSF9Ha0c1QmlrZXVkaDZNdXBDd25vU21yTVlPeHZkbU1JS0RHM3dIYlVtMkJNNlJSRjhrNi0xMnJ3WE84V1JucUNSbklXendXN2oybVB2RHExemFwZURuMkt3RmVnUmpUeS1yRVBqU2FOS19VeHNXcHVmZ1YtNG9BSURRaGlpdlFCN2p2TWVoOGxzN3JzZEMyNklUdWFiQWI2QnNzSGhQUGhOZWMySkxjS1ZSaXJZb19xMTAtZjhSVDBLbm9oQndXUFpKdzdJanpN?oc=5">Riot's cost to mine one bitcoin was $49,912, so even a top-tier public miner is underwater near $48k. Hashprice holds near its record low at ~$19/PH/day</a>
+    <div class="why"><b>Why it matters to BOF:</b> when the scale operators are underwater, the distressed-debt pipeline extends past S19-era hosting shops. CleanSpark's FY26 power cost alone was $47,130/BTC. The ~6.6% difficulty cut around Dec 12 adds only ~$1.3/PH/day. Expect more treasury sales to service debt, as MARA and Bitfarms already did, plus HPC-lease financings priced off miner credit. Those are BOF's entry points.</div>
+    <div class="when">Broke: 1:22pm ET Sun (TIKR); Luxor hashprice Sun (BigGo, ad-hoc-news)</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Infrastructure &middot; quantum / AI</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816">Vitalik says the cryptography behind Ethereum's validators is "no longer comfortably safe", and the Ethereum Foundation tells Tornado Cash users to withdraw over the BN254 flaw</a>
+    <div class="why"><b>Why it matters to BOF:</b> the AI-cryptography story is now hitting live protocols. Ethereum's response is in the open while bitcoin's (Core proposals due end-January) is still to come. In the near term this favors BTC over ETH: ETH is still near 2023 lows, and BTC dominance is the beneficiary. For diligence, expect LPs to ask custodians and portfolio companies about BN254 and pairing-based exposure, which BTC's base signatures (secp256k1) do not use.</div>
+    <div class="when">Broke: 12:14pm ET (EF) and 3:13pm ET (Vitalik) Sun (The Block, Decrypt)</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Sentiment &middot; capitulation tells</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai">Kiyosaki says he is out of bitcoin over AI fears, while Musk calls bitcoin "extremely safe" from quantum and AI encryption risk</a>
+    <div class="why"><b>Why it matters to BOF:</b> a celebrity bull capitulating with Fear &amp; Greed at 6 is the kind of contrarian marker that has tended to cluster near cycle lows. It is not a timing signal, but it is useful context for LP conversations. Musk's comment helped the Sunday bounce, per Barron's. Neither changes the fundamentals. Both point to sentiment, not supply, setting the price this weekend.</div>
+    <div class="when">Broke: 1:00pm ET (Bitcoin Magazine), 1:39pm ET (BeInCrypto), 2:15pm ET (Barron's) Sun</div>
+  </div>
+  <div class="headline">
+    <div class="top"><span class="tag">Market structure &middot; operations</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">US exchanges begin 23/5 trading (Nasdaq, NYSE Arca), moving closer to a continuous equity market</a>
+    <div class="why"><b>Why it matters to both funds:</b> MSTR, miners, spot BTC ETFs and GDX/GDXJ can now be traded overnight against 24/7 bitcoin and CME's 24/7 futures. That lets BOF hedge equity-wrapper exposure during weekend and overnight BTC shocks like Saturday's, and it lets EMA react to Asian gold and ASX miner moves before 9:30am. Overnight liquidity will be thin, so expect wider spreads on small-cap juniors. Trading desks need overnight coverage and risk limits for these sessions.</div>
+    <div class="when">Broke: 9:19am ET Sun (CNBC; MarketWatch 12:32pm ET)</div>
+  </div>
+</section>
+
+<section>
+  <h2>Chart of the day</h2>
+  <div class="chart-box">
+<svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica,Arial,sans-serif" font-size="10" role="img" aria-label="Bitcoin cost bases versus spot: Strategy average cost, Riot cost to mine, CleanSpark power cost">
+<g fill="currentColor">
+<text x="20" y="18" font-weight="700">Who is underwater at ~$48k? Bitcoin cost bases vs spot (USD per BTC)</text>
+<text x="150" y="58" text-anchor="end">Strategy avg cost</text>
+<rect x="160" y="46" width="300" height="18" fill="#c8102e"/><text x="466" y="59" font-weight="700">$75,424</text>
+<text x="150" y="98" text-anchor="end">Riot cost to mine</text>
+<rect x="160" y="86" width="198.5" height="18" fill="#c8102e"/><text x="364" y="99" font-weight="700">$49,912</text>
+<text x="150" y="138" text-anchor="end">CleanSpark power/BTC</text>
+<rect x="160" y="126" width="187.5" height="18" fill="#a67c00"/><text x="353" y="139" font-weight="700">$47,130</text>
+<text x="150" y="178" text-anchor="end">Sat low</text>
+<rect x="160" y="166" width="161.9" height="18" fill="#888"/><text x="328" y="179" font-weight="700">~$40.7k</text>
+<line x1="350.8" y1="36" x2="350.8" y2="196" stroke="#0a7d2c" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="350.8" y="210" text-anchor="middle" fill="#0a7d2c" font-weight="700">Spot ~$47,969 (Mon 1:11am ET)</text>
+<text x="20" y="232" font-size="8.5">Sources: Strategy filings via The Block / Cryptowisser (852,500 BTC); Riot via TIKR (Dec 6); CleanSpark FY26 annual report (power only, own sites);</text>
+<text x="20" y="244" font-size="8.5">Bitcoin.com spot. Scale: $1k = 3.98 px from a $0 baseline.</text>
+</g></svg>
+    <div class="chart-cap">BOF's three markets are all clustered around the cost line. Strategy, the largest treasury bid, holds ~$23B of paper losses at an average cost 36% above spot. One of the biggest US miners is below its cost to mine, and a top hasher's power bill alone is about equal to the price. That is why today's Strategy 8-K, the ETF print and the Dec 12 difficulty cut matter more than the bounce. If price stays under these lines, treasury companies have to choose between issuing below NAV and holding, and miners sell coins or restructure. Both outcomes generate the discounted converts, miner credit and site sales that BOF buys. For EMA's bitcoin sleeve, a market priced at its producers' cost is the same setup gold miners offered at their all-in cost floor.</div>
+  </div>
+</section>
+
+<footer>
+  Generated Monday, December 7, 2026, ~8:30am ET &middot; morningtext for Bitcoin Opportunity Fund &amp; Equity Management Associates &middot; <a href="../index.html" style="color:inherit">Archive</a>
+</footer>
+</body>
+</html>
