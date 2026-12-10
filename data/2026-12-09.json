@@ -1,0 +1,481 @@
+{
+ "fetched_at_utc": "2026-12-10T01:28:01+00:00",
+ "errors": [
+  "fred_dgs10: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",
+  "feed:CoinDesk: HTTPError: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
+ ],
+ "spot": {
+  "btc": 49661,
+  "btc_24h_pct": 4.76,
+  "eth": 1492.0,
+  "eth_24h_pct": 4.5,
+  "source": "coingecko"
+ },
+ "fear_greed": {
+  "value": 5,
+  "classification": "Extreme Fear",
+  "yesterday": 5
+ },
+ "network": {
+  "hashrate_ehs": 976.4,
+  "difficulty": 145088938867954.3
+ },
+ "metals": {
+  "gold": {
+   "usd": 3785.21,
+   "paxg_crosscheck": 3762.54
+  },
+  "silver": {
+   "usd": 45.34
+  }
+ },
+ "futures_basis": [
+  {
+   "instrument": "BTC-18DEC26",
+   "days": 7,
+   "ann_basis_pct": -11.53
+  },
+  {
+   "instrument": "BTC-25DEC26",
+   "days": 14,
+   "ann_basis_pct": -4.18
+  }
+ ],
+ "us10y": null,
+ "etf_flows_raw": " //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"67108864\",\"nonce\":\"7b519a5f23\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6787939af222a6c',t:'MTc5Njg2NjExMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6787939af222a6c',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
+ "news_window_start_et": "2026-12-08T08:00-05:00",
+ "headlines": [
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T16:27+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Google researchers\u2019 Bitcoin quantum attack scenario needs up to 37 machines",
+   "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T14:16+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin\u2019s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
+   "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T13:30+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin\u2019s realized price fell for a month before crash to $40.8K",
+   "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T11:05+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+   "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-09T08:20+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin consolidates near $47K as traders await Fed\u2019s tone on rates",
+   "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T17:01+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+   "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T15:43+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+   "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-08T13:30+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+   "published": "2026-12-09T22:20+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "published": "2026-12-09T20:23+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "CryptoQuant says bitcoin\u2019s price outlook depends on progress toward quantum resistance",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685",
+   "published": "2026-12-09T19:41+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+   "published": "2026-12-09T19:27+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "SEC staff gives Fiat Chain Foundation no-action relief for \u2018use it or lose it\u2019 token",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681",
+   "published": "2026-12-09T18:43+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "Binance patches security flaw that let outsiders see users\u2019 trades and positions in real time",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+   "published": "2026-12-09T17:53+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "OCC\u2019s Gould says agency is \u2018restoring\u2019 credibility as Democratic oversight looms",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669",
+   "published": "2026-12-09T17:46+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "Crypto\u2019s Quantum Selloff",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615",
+   "published": "2026-12-09T17:01+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "AI Productivity Gains Won\u2019t Prevent More Rate Hikes, Fed Chair Says",
+   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
+   "published": "2026-12-09T21:36+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+   "published": "2026-12-09T20:46+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad",
+   "published": "2026-12-09T19:46+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps",
+   "published": "2026-12-09T19:28+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
+   "published": "2026-12-09T19:10+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+   "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
+   "published": "2026-12-09T18:15+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
+   "published": "2026-12-09T17:19+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds\u2014But There's a Big If",
+   "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+   "published": "2026-12-09T16:16+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Outgoing Sen. Lummis Introduces HOLD Act Requiring Spot ETFs to Hold Forked Assets for 180 Days",
+   "link": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold",
+   "published": "2026-12-10T00:45+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next?",
+   "link": "https://bitcoinmagazine.com/videos/joshua-lim-bitcoin-back-above-50k-short-squeeze-next",
+   "published": "2026-12-09T23:48+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Jack Mallers Tells AI Labs to \u2018Prove You Broke Cryptography or Shut Up\u2019",
+   "link": "https://bitcoinmagazine.com/news/jack-mallers-tells-ai-labs-to-prove",
+   "published": "2026-12-09T23:45+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Bitcoin Fires Back at Cloudflare CEO with \u201cReported\u201d Widespread Outages",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-fires-back-at-cloudflare-ceo-with-reported-widespread-outages",
+   "published": "2026-12-09T21:55+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
+   "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto",
+   "published": "2026-12-09T21:27+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Jack Mallers: \u201cProve You Broke Cryptography or Shut Up\u201d",
+   "link": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up",
+   "published": "2026-12-09T20:36+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+   "link": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points",
+   "published": "2026-12-09T19:36+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Why Satoshi\u2019s Coins Should NEVER Be Frozen | David Bailey",
+   "link": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey",
+   "published": "2026-12-09T19:05+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+   "link": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+   "published": "2026-12-10T00:25+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Senate stumbles on funding proposal, as shutdown looms",
+   "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+   "published": "2026-12-10T00:08+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "published": "2026-12-09T23:53+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
+   "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "published": "2026-12-09T23:44+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+   "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+   "published": "2026-12-09T23:24+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "published": "2026-12-09T23:24+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Jim Cramer says the Fed\u2019s rate hikes are worth the short-term pain. Here\u2019s why",
+   "link": "https://www.cnbc.com/2026/12/09/cramer-the-feds-rate-hikes-are-worth-the-short-term-pain-heres-why.html",
+   "published": "2026-12-09T23:17+00:00"
+  },
+  {
+   "source": "CNBC",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "published": "2026-12-09T23:12+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "published": "2026-12-09T22:59+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "published": "2026-12-09T21:38+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Here is what changed in the new Fed statement",
+   "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "published": "2026-12-09T19:17+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "published": "2026-12-09T17:41+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "published": "2026-12-09T03:15+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "published": "2026-12-09T02:19+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "published": "2026-12-08T16:05+00:00"
+  },
+  {
+   "source": "CNBC-Econ",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "published": "2026-12-08T14:32+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:05+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:04+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom",
+   "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "published": "2026-12-10T01:03+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already \u2018postquantum resilient\u2019",
+   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "published": "2026-12-09T23:24+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+   "published": "2026-12-09T22:52+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Microsoft\u2019s stock just had its worst day since June. Here\u2019s why.",
+   "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+   "published": "2026-12-09T22:38+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
+   "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+   "published": "2026-12-09T22:33+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+   "link": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+   "published": "2026-12-09T22:27+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Joshua Lim: Bitcoin Back Above $50K, Short Squeeze Next? - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmczaGVjQ2F3dEpOOGdRejkyZHc5NHhOMWRaZXZKVnQtaGE1dk1NY2VITmVZbkhfOUp5aGpfcTZWWWVXTDhrVGZ2UG1JOGZYOG1pSmdmQ05LanhldVBMZExhS1c0MERrWGdBZWJkbkZNX3V0SWZtLS13TlZBVE9XXzBFVE1EbGZwRjhyMXU0TEg?oc=5",
+   "published": "2026-12-09T23:48+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Square\u2019s Bitcoin Rollout Raises New Questions For Credit Unions, Card Networks - CUToday",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTno4dWtOdUlkWG1lRERTWFZJUW5ndXQzRG4tbndxX296dmlHXzlGT0tpVzVqTnRuaUlpS0ZJQnZOYXBGX19BcDRST2FfSG9xZlZ6cGloQ0p6N0sxdTFfbFA3bk05ZkM4S0w3MUpOUjVNeEZfQUl6Qm1nQWp3dkhRNm85c3RtOTllTWZiSVdIY0ZhTFZvTmFZM0tqTkxlN2dJMkdHZjJBRVEwWkxmdFpqam5lTlQ?oc=5",
+   "published": "2026-12-09T23:46+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Why Bitcoin Is Gaining Again - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XRV91bWhqdDRtamhzcEl4WDFONGFzb3JiNzc3UmNPWFdWZXNva0MxNVFhV0ZtTGxfdDEtV2tVNjRxZk9WbzZNeXBCNC1yM2FPS1FUdE1uc2R3dWROYk55dTdtTDJIVkxq?oc=5",
+   "published": "2026-12-09T23:28+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Why Bitcoin Is Gaining Again - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGQ3Nkp2aDBhdmxLbXJ1NFhRSldyWHB3d2RZdUd2eVk1SUs1MkF1SHk1MzhHNzZBUWhnT0tzWHdySEpkMnM0N3NOdkctZGhSRGMxODFveW52WmE3QmNjQThBVmVfRFVKYmItVDEzeWdWY0gyYmdtQ1o3cVZtRWQ0eFBTal9rWmtPc2VjTkVFNjJOYUx4?oc=5",
+   "published": "2026-12-09T23:28+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Bitcoin Price Slips Below $50K After Fed Rate Hike as Crypto Liquidations Top $471M - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEh4dkJHd1prSnJrWWtSbExTcU5FTGVOX2pVNGs3M0V2RjhuVVNVU2lWbF9GUTRjNDdEM3NiSTZtdktkUFVhcVcyTFNmZVFnaFVQZTZCSzNnSTQteWJJREVoclhtVElSbjFTUWlFMzdUNGxEUmkwRGRsTjZCRUo5c2lxamJGQU5RaUpjM3d4N1hmdC1aNnNzdUFGS3MyeXdjdG93NWVDeU55a1N1ejA2QkVzZVUzZw?oc=5",
+   "published": "2026-12-09T23:24+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Why Bitcoin Is Gaining Again - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jdTRFZ0FYQVJfTnQ3eVhFMUpQU2FtSHVPZ2RsQ0dVSTJXeXRKeFVVRFBVRjNBX3ZicGlzUU5IUG5tUTBHZktfbmRsUjdORnlFQlhSaElOaVpNRVE3QVFHTnFJeHVCNWlkSVJKenh5V0NvMmtrZVlIaVZjUQ?oc=5",
+   "published": "2026-12-09T23:08+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost - The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOaTY1MHExQS04clNHUVdHUG8xSFRGR0VQY3RzQlZSQ2IzaGREVWxJV29fYk5QeTdQNWJPbVdUOXdpV2lUT0hyb2RBUUdLSndNMGpvTkJwSUxDYVV6YlBTZm56ZkF5emswRGhTOGZza3hiT2o4T1FJbllqYTlUY3RBUnBLV2ZKVVJON25yYzR5WkZ6SFlpeHd0Nml1T1RubFdSOUkxZnhYczFxalRBalcyZVNrdzJfRy1sbW95ei1ZNHctSU1IaThheS03Q1ltQXFEdUNJNEJybFY2M0h2NnJpbmpldDRtWkVJcDRUaVBKMXFOM1FnelBPNUl0SGVUM3dPY19yRkxpZVZsWEY5VHJUN24zNDA1UQ?oc=5",
+   "published": "2026-12-09T22:33+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNWpHSG5temNPMUFTU29DTDduMVRLcndkWXg3N2ZPQkN0a2R0Qml4VnhNNGh4S3NCZmRZZWNjVlNTSDZBV2dYZUc3QU5vR1Z4WjlpZFRTcEJfRk8weGcwa2lNT1RKbXZ0M0V3NlQ5Wm9takRpbHVaRm15WGVZWjhXbDNzWndkdTR3bzdwaVRiU0VhOHU4?oc=5",
+   "published": "2026-12-09T22:31+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Silver price today, December 10, 2026: Volatility ahead of policy signals from the Fed. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmJkWDIyYUozblNXQ0NqdDZXLXpMN2N4VnJmM2lTVEMyUmVpNHhHRk9NaWo4SDFoSjh2UXJkT1lGc3ltc2o5VURDVXhaeTBLbG5OZW1SYl9QR1RYSC1mX0JoTkdvQWdqQ000VW5DTHhuYjV2cFNrWndXdTByaFUyelh5Z3Q4RkZxMmx5bTgwY0dmZVd2WG8ydEdWVQ?oc=5",
+   "published": "2026-12-10T01:22+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Wheaton Precious Metals at John Tumazos conference: growth stays in focus - Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT2pPT1EtbldtTE43WTZBd2V1cUVVYWE2bVdHZDE5QVk0dnVQX19IM0l5OTBHZmMzMTE5YlBkYnN2elJTZDE2Z1NET0RBZjBDb2FaY0JHc1ZsbnlidE9jZlZPZXRKbUZ3VnFqWXIyUkhTazB3elE0MWRfa2lMdm9IZWpqcWs2eENKdnFLU0hNdnlXck15UEJ3bWk5VllLZ1RhcVF4ZzE5QTRSV292NTV3bzU1ZEV4dzhpendTZkNSTDM1OUoxd0hSOVMtbXB0dw?oc=5",
+   "published": "2026-12-10T00:09+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Silver Price Forecast: UBS Retains $65 As HSBC Flags Equity Risk - Exchange Rates UK",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcXRNRzctYTk4dU5sUDA0alRoLUVLemFKSUxFMzFWX3ZGWk5SVExZYlZEeGxKM05TYk90RjVxUVFsQjlpRjJkRGhJN04zN0RzQnFsZzdnT0MwbG5mSkdJNDdQMW9uTmZwRlJtV2JSYllWaF9TQnY4cVlYS245ZlVuWmhVUENlR0stTE0tUWxVT00tbkEzSDhVWElwZVBES3BaTFNZMWRraXh3dVpwM1hwajkxVmlwQUd6aDN6V2VCcw?oc=5",
+   "published": "2026-12-09T22:45+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Silver Rate Today 10 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5",
+   "published": "2026-12-09T22:37+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
+   "published": "2026-12-09T22:36+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Silver Price Today on December 09, 2026 - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNanFBWkpHN0lmc2hrWGVsb19oQ251NDU3R1UtWGZuRGZSNURTVDJCdHE5d2xOdmZMRUlMbVIyT2ZlZTZvbGh2YWkxdk1wWndWdUlaWF9zWjhPc09hT1NMZnpyWVExQXl2bVV4U2tjekZqZkJGSHZaVTE1WVlKLWpHUlEtYVNHNXV4bDZXUWE4Z2FOaUV6M041TUo3LWtQX1FNNjVKMTJB?oc=5",
+   "published": "2026-12-09T21:04+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Gold Price Today on December 09, 2026 - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZnpQUF9tUGdJVFA3ci0tVWxic1Z2eW9rVHhtVEN2WGF0QjhYaFFCbjBmTkpEUGNuQmRPc2JlMHBUN182RXFjUzA5OTVDZ0E4bXFYdVdoQUlCOFg3MjdBamt6a1A4R1k5ZkI5dTh3TVpMRmJSUzZLclZVTUpyc1FJZXZ0Vm9YeGVqQWxjSTFrTmNrQmNXRUQzeWdlVjk5RkowUDlz?oc=5",
+   "published": "2026-12-09T21:04+00:00"
+  },
+  {
+   "source": "GoogleNews-Metals",
+   "title": "Gold Price Tops $3,750/oz After Fed Rate Hike, Short-Term Pressure Persists - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1WEtMVzNnd19yT01jc09reGxqMHl2NHdkY01zUXh0Qmloa3NUcEJ0QjVjVUJwZnZnX3BjLWNFdjNsdUNWUzZWN3hsUXZ6TGdPNlNHR0VxZWc2bGxRa2lRVGZnT1VFMkV4MjJ4V0d1eGY1UHJVaEE?oc=5",
+   "published": "2026-12-09T20:55+00:00"
+  }
+ ]
+}
