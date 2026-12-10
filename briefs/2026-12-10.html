@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOF + EMA Morning Brief — Thursday, December 10, 2026</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;padding:0 16px 40px;line-height:1.5;color:#111;background:#fff}
+  header{padding:18px 0 12px;border-bottom:2px solid #111}
+  header h1{font-size:1.35rem;margin:0 0 2px}
+  header .date{color:#555;font-size:.9rem}
+  header .funds{font-size:.8rem;color:#888;margin-top:4px}
+  .scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+  .tile{border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#fafafa}
+  .tile .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:2px}
+  .tile .value{font-size:1.05rem;font-weight:700}
+  .tile .chg{font-size:.85rem;font-weight:600}
+  .up{color:#0a7d2c}
+  .down{color:#c8102e}
+  .neutral{color:#a67c00}
+  .note{font-size:.78rem;color:#888;margin:4px 0 0}
+  section{margin:26px 0}
+  h2{font-size:1.05rem;border-left:4px solid #111;padding-left:8px;margin-bottom:12px}
+  h2.gold{border-left-color:#b8860b}
+  .section-sub{font-size:.8rem;color:#888;margin:-8px 0 14px 12px}
+  .headline{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #eee}
+  .headline:last-child{border-bottom:none}
+  .headline .top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;color:#888;font-weight:600}
+  .sentiment{font-size:.95rem}
+  .headline a.title{font-weight:700;color:#0b3d91;text-decoration:none;font-size:1rem}
+  .headline a.title:visited{color:#0b3d91}
+  .must a.title{font-size:1.06rem}
+  .why{font-size:.9rem;color:#444;margin-top:4px}
+  .when{font-size:.75rem;color:#999;margin-top:3px;font-style:italic}
+  .chart-box{border:1px solid #ddd;border-radius:8px;padding:16px;background:#fafafa}
+  .chart-box svg{width:100%;height:auto;display:block}
+  .chart-cap{font-size:.82rem;color:#444;margin-top:10px}
+  .datawarn{font-size:.78rem;color:#a67c00;background:#fff8e6;border:1px solid #f0d999;border-radius:8px;padding:8px 12px;margin:10px 0}
+  footer{margin-top:30px;padding-top:14px;border-top:1px solid #ddd;font-size:.78rem;color:#888;text-align:center}
+  @media (prefers-color-scheme: dark){
+    body{background:#0f1115;color:#e8e8e8}
+    header{border-bottom-color:#e8e8e8}
+    header .date{color:#9aa0a6}
+    header .funds{color:#777}
+    .tile{background:#181b20;border-color:#2a2e35}
+    .tile .label{color:#9aa0a6}
+    .up{color:#3ddc73}
+    .down{color:#ff6b6b}
+    .neutral{color:#e0b84c}
+    .note{color:#777}
+    h2{border-left-color:#e8e8e8}
+    h2.gold{border-left-color:#d4af37}
+    .section-sub{color:#777}
+    .headline{border-bottom-color:#2a2e35}
+    .tag{color:#9aa0a6}
+    .headline a.title{color:#7aa7ff}
+    .headline a.title:visited{color:#7aa7ff}
+    .why{color:#c2c6cc}
+    .when{color:#777}
+    .chart-box{background:#181b20;border-color:#2a2e35}
+    .chart-cap{color:#c2c6cc}
+    .datawarn{background:#2a2410;border-color:#5a4a1a;color:#e0b84c}
+    footer{border-top-color:#2a2e35;color:#777}
+  }
+</style>
+<body>
+<header>
+  <h1>Morning Brief</h1>
+  <div class="date">Thursday, December 10, 2026 &middot; news window Wed 8:00am ET to Thu ~8:00am ET &middot; <b>November CPI at 8:30am ET today</b>. Consensus is 3.7% y/y headline and 2.9% core, with headline -0.1% m/m (TipRanks/Benzinga previews). The Fed hiked 25bp to 4.00-4.25% yesterday, unanimously. The dots moved to a 4.6% median for 2027, so 2-3 more hikes. The long end rallied anyway: the 10Y fell to ~4.92%. Hard money rallied <i>into</i> the hike: silver +4.2%, GDX +3.4%, and BTC reclaimed $50k. Overnight it gave some back (BTC ~$48.7-48.9k, gold -1.1%, silver -2.7%). Google's quantum paper, which sized the attack at 13+ unbuilt machines, took the edge off last week's crash narrative. Futures are lower (NQ ~-1%), and Friday's shutdown deadline is still unresolved.</div>
+  <div class="funds">Bitcoin Opportunity Fund (BOF) &amp; Equity Management Associates (EMA) — sound-money desk</div>
+</header>
+
+<div class="datawarn">Data note: the prefetch snapshot is from Wed 9:59pm ET (02:59 UTC Thu). The FRED 10Y fetch timed out, the CoinDesk feed was rate-limited and the Farside ETF table did not parse. ETF flows come from SoSoValue via KuCoin/LiveBitcoinNews. Spot BTC, metals and macro were refreshed via web search and are timestamped. ETH, basis and hashrate come from the 9:59pm ET snapshot. The prefetch's window field read Dec 8. Headlines here were re-filtered by hand to the correct Wed 8:00am ET cutoff. <b>Watch items:</b> there was no in-window news for the CLARITY Act, the federal Strategic Bitcoin Reserve, the MSCI decision, Lion One, Lavras or SilverTiger. Lion One's Majestic JV (Dec 1) is still expected to close ~Dec 23. Texas's state reserve is covered below. <b>CPI lands ~22 min after this brief.</b> Re-check the scoreboard after 8:30am ET.</div>
+
+<section class="scoreboard-section">
+  <div class="scoreboard">
+    <div class="tile">
+      <div class="label">BTC/USD</div>
+      <div class="value">~$48.7-48.9k</div>
+      <div class="chg up">+3.9% 24h (to 10pm ET Wed)</div>
+      <div class="note">$48,893 (+3.92%) in the CoinGecko snapshot at 9:59pm ET Wed. ~$48.7-48.9k this morning (CryptoTimes, Sunday Guardian $48,744). It spiked to ~$50.2-50.6k into the Fed, then slipped back below $50k after the dots. 7d % unavailable (no clean source)</div>
+    </div>
+    <div class="tile">
+      <div class="label">ETH/USD &middot; Fear &amp; Greed</div>
+      <div class="value">$1,483 &middot; 5</div>
+      <div class="chg up">ETH +4.8% 24h &middot; F&amp;G 5 vs 5 Wed</div>
+      <div class="note">From the 9:59pm ET Wed snapshot. F&amp;G (alternative.me) is unchanged at 5, Extreme Fear, despite two up days. Sentiment has not followed price</div>
+    </div>
+    <div class="tile">
+      <div class="label">Gold / Silver spot</div>
+      <div class="value">~$3,790 / ~$45.73</div>
+      <div class="chg down">Overnight: gold -1.1% / silver -2.7%</div>
+      <div class="note">Asia session (Reuters via Yahoo/Investing.com). Wed close was strong: gold $3,832.10 (+1.96%), silver $46.85 (+4.20%) (Kitco PM). Snapshot 9:59pm ET: $3,786.20 / $45.54. Gold/silver ratio ~82.9 (83.2 yesterday)</div>
+    </div>
+    <div class="tile">
+      <div class="label">GDX (EMA benchmark)</div>
+      <div class="value">$84.27</div>
+      <div class="chg up">+3.41% Wed</div>
+      <div class="note">Close via Yahoo Finance, from ~$81.49 on Tue. 1.7x gold's +1.96%, which is normal leverage working <i>for</i> the book for the first time in three sessions. SILJ +3.42% ($23.14). GDXJ/SIL % unavailable. 52-wk range $67.93-117.18 (low Nov 25)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Deribit basis (ann.)</div>
+      <div class="value">+1.1% (18-Dec) / +2.3% (25-Dec)</div>
+      <div class="chg neutral">Thin contango, edging up</div>
+      <div class="note">9:59pm ET Wed snapshot, up from +0.2% / +1.3% Tue. Carry is still well below T-bills (~4%+ after the hike), so the basis trade is uneconomic and futures-held exposure is cheap to roll. Leverage has not come back. ~$471M of liquidations hit as BTC lost $50k post-Fed (Bitcoin News, 24h)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Spot ETF net flow (Wed)</div>
+      <div class="value">+$177M &middot; IBIT +$60.9M</div>
+      <div class="chg up">3rd straight inflow day</div>
+      <div class="note">SoSoValue via KuCoin/LiveBitcoinNews. FBTC led with +$130.1M. Tue's figure is now confirmed at +$418.1M (The Block), so the 3-day run is ~+$809M. December is still ~-$566M net (Farside row incomplete)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Macro (pre-market)</div>
+      <div class="value">ES ~-0.6-0.8% &middot; NQ ~-1.0-1.2% &middot; DXY ~104.6-104.8 &middot; 10Y ~4.92-4.96%</div>
+      <div class="chg down">Risk-off into CPI</div>
+      <div class="note">Futures 5:51am ET (Benzinga: Dow -0.74%, S&amp;P -0.61%, NQ -0.95%). Later Europe prints: NQ -1.24%, S&amp;P -0.78% (FXStreet). DXY ended Wed ~104.6 (-0.1%) after a post-Fed spike to 105.24. 10Y Wed close 4.92% (Treasury curve), from 5.01%; one source has 4.96%. Broadcom up, Adobe down after hours (MarketWatch)</div>
+    </div>
+    <div class="tile">
+      <div class="label">Network / miners</div>
+      <div class="value">976 EH/s &middot; diff 145.09T</div>
+      <div class="chg neutral">~6% difficulty cut due ~Dec 11-12</div>
+      <div class="note">Hashrate 976.2 EH/s (snapshot), down from 986 Tue, the first visible give. Hashprice ~$21/PH/day Dec 9, off the $19.04 record low of Dec 6 (Luxor). Projected cut 5.7-6.6% lifts hashprice only to ~$22.5. Miners need ~$55.7k BTC to restore Nov 30 economics (TokenPost)</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>MUST-READ</h2>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Macro liquidity &middot; Fed</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price">Fed hikes 25bp to 4.00-4.25%, unanimously. The dots put the 2027 median at 4.6% (Sept: 4.1%), so 2-3 more hikes. Warsh calls it "the second step in withdrawing accommodative policy"</a>
+    <div class="why"><b>Why it matters to both funds:</b> the tape's reaction is the story. Into a hawkish dot plot the <b>10Y fell ~9bp to 4.92%</b>, DXY finished ~-0.1%, gold rose ~2% and silver ~4%. The market is reading the Fed as tightening into a slowdown and flattening the curve, not as a credible restoration of positive real rates. That is the debasement thesis working through the long end. Quotable: <i>"The Fed hiked and projected more, and long yields fell. The bond market is betting this cycle ends before inflation does."</i> Transmission: lower long-end real yields lift gold directly. For BTC the funding channel still dominates (higher front-end rates mean dearer leverage and thin carry), which is why BTC faded below $50k after the dots while gold held most of its gain. The BTC-DXY correlation stays positive (both bounced Wed, both gave back overnight), so no regime flip yet. Today's CPI decides whether the 2027 dots stick. A hot core print pushes the 2-3 hike path into the front end, which is negative for BTC and miners. A soft print validates the long-end rally. Trump publicly demanded cuts before the meeting, and the Warsh Fed defied him for a second time: a modest institutional-credibility positive for the dollar in the short run.</div>
+    <div class="when">Broke: 2:00pm ET Wed (Fed statement; Decrypt 2:10pm ET, Bitcoin Magazine 2:36pm ET, CNBC, Kiplinger, Chase)</div>
+  </div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Bitcoin market &middot; Quantum</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds">Google researchers size a Bitcoin key attack at 13 (up to 37) networked quantum machines that do not yet exist. 83 firms led by the Blockchain Association, including Coinbase, Ripple and a16z, sign post-quantum roadmaps. BTC, COIN and MSTR jump</a>
+    <div class="why"><b>Why it matters to BOF:</b> last week's crash to $40.7k was a quantum/AI-crypto panic, and this is the first credible research that puts a hardware bill on the threat. The headline "21 seconds" comes with a big if: machines that have not been built. The relief bid showed up across BOF's public book: BTC, COIN, MSTR and ASST all rose (Yahoo Finance). Coinbase's CFO says most stored client BTC is already in "postquantum resilient" address types (MarketWatch, 6:24pm ET). The industry letter turns an existential overhang into a migration project with timelines. Ethereum's Foundation is in "war mode" for an early-2027 upgrade and Solana recruited a 60-member defense group, so bitcoin is now the slowest-moving major chain on governance. That remains the tail risk to price: CryptoQuant says BTC's outlook "depends on progress toward quantum resistance." Positioning read: quantum vol should compress from crash levels but not disappear. Sell the premium via structure rather than chase spot.</div>
+    <div class="when">Broke: 11:16am ET Wed (Decrypt; Cointelegraph 9:16am ET); industry letter 2:27pm ET (The Block, Bitcoin Magazine, Decrypt)</div>
+  </div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Regulation &middot; ETF structure</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold">Outgoing Sen. Lummis introduces the HOLD Act: spot crypto ETFs must hold forked assets for 180 days rather than sell or abandon them</a>
+    <div class="why"><b>Why it matters to BOF:</b> this is the quantum story's operational edge. Any post-quantum migration may involve a contentious fork. Today, ETF prospectuses generally give issuers discretion to ignore or dump forked coins, which could push forked coins from the largest pools of BTC onto the market, or forfeit their value for holders. A 180-day hold mandate gives the market time to discover which chain is "bitcoin" before the largest custodians vote with their sales. It is a lame-duck bill (Lummis retires in January), so passage odds this Congress are near zero. Watch for it to be reintroduced in the 2027 market-structure package. For BOF's direct-hold versus ETF-wrapper decisions, the fork-handling gap is a real reason to prefer self- or qualified custody of spot over ETF units on any exposure meant to survive a chain split.</div>
+    <div class="when">Broke: 5:20pm ET Wed (The Block); Bitcoin Magazine 7:45pm ET</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="gold">GOLD &amp; SILVER</h2>
+  <div class="section-sub">Mining equities first: EMA book view</div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Miner equities &middot; GDX/SILJ</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm">Gold +~2% to $3,832 and silver +4.2% to $46.85 after the Fed hike. GDX closes +3.41% ($84.27) and SILJ +3.42%, the miners' best day since the late-November rebound</a>
+    <div class="why"><b>Why it matters to EMA:</b> for two sessions GDX had lagged the metal. On Wednesday the equities finally delivered their ~1.7x operating leverage on a hawkish-Fed day, which is the opposite of the 2022 playbook. Silver outran gold 2:1, the high-beta leg EMA's silver juniors key off, and junior silver (SILJ) matched GDX rather than lagging it, so risk appetite reached down the cap curve. Kitco's framing is that investors read through the hike to the 2027 slowdown and the falling long-end yield. That is precisely the real-rate transmission that re-rates producer margins at a ~$3,800 spot. Caveat: GDX is still ~28% below its 52-week high ($117.18), and it slipped below its 50-day MA earlier this week. One day is a reversal signal, not a trend, until CPI clears.</div>
+    <div class="when">Broke: Wed afternoon ET, post-FOMC (Kitco PM report; closes via Yahoo Finance)</div>
+  </div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Producer reserves &middot; Eldorado</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1175-tsx/eld/216308-eldorado-gold-releases-updated-mineral-reserve-and-mineral-resource-statement-highlights-growth-at-the-lamaque-complex-and-announces-inaugural-inferred-mineral-resource-at-tesla.html">Eldorado Gold (ELD/EGO) lifts P&amp;P gold reserves 1% to 12.7Moz, more than replacing depletion led by Lamaque. It also declares an inaugural 42.5Mt inferred Cu-Zn-Au-Ag resource at Tesla/Bridge near McIlvenna Bay</a>
+    <div class="why"><b>Why it matters to EMA:</b> this is the first major year-end reserve statement of the season, and the read-through is what counts. Reserve replacement is the metric producers will be judged on as the gold price falls from $5,600 to $3,800. If reserve price decks get cut, ounces come out of reserves. Eldorado growing reserves anyway (after +5% last year) says Quebec underground conversion is working. The new resource holds ~706Mlb copper, 5.1Blb zinc, 0.5Moz gold and 52Moz silver. It extends McIlvenna Bay's life and adds base-metal credits that cushion AISC if gold stays range-bound, the same "copper credit" theme as yesterday's Yarumalito item. Watch other mid-tiers' December statements for the reserve price assumption. Any producer still booking at $2,500-3,000 gold has hidden ounces, and one stretching toward spot is flattering its book.</div>
+    <div class="when">Broke: Thu Dec 10 pre-market (company releases, Junior Mining Network listing; exact time not stamped, Eldorado customarily issues ~6:45am ET)</div>
+  </div>
+
+  <div class="headline must">
+    <div class="top"><span class="tag">Metal drivers &middot; CPI risk</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-fed-signals-015912115.html">Overnight give-back: spot gold -1.1% to ~$3,790 and silver -2.7% to ~$45.73 as the 2027 dots sink in before CPI. Separately, UBS holds its $65 silver target while HSBC flags equity-market risk to the metal</a>
+    <div class="why"><b>Why it matters to EMA:</b> Asia faded more than half of Wednesday's silver gain, so the post-Fed rally is not yet confirmed. For a miner book, today's 8:30am ET CPI is the hinge. With headline expected at 3.7% y/y and core at 2.9%, a hot core print makes the 2-3 hike 2027 path credible. That lifts real yields and the dollar, and the miners would give back Wednesday's 3.4% quickly. HSBC's point matters for silver equities specifically: silver has traded with risk assets (the Nasdaq) in this drawdown, and NQ futures are ~-1% this morning. UBS's unchanged $65 target sits ~42% above spot, which gives silver developers the upside case. Positioning: stagger adds around the print rather than chase Wednesday's gap.</div>
+    <div class="when">Broke: overnight Asia session Thu (Reuters via Yahoo/Investing.com); UBS/HSBC note 5:45pm ET Wed (Exchange Rates UK)</div>
+  </div>
+</section>
+
+<section>
+  <h2>FYI</h2>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Market &amp; flows &middot; ETFs</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-177m-net-inflow-on-december-9-marking-third-consecutive-day-of-inflows">Spot BTC ETFs take in +$177M on Wednesday, their third straight inflow day. FBTC +$130.1M, IBIT +$60.9M</a>
+    <div class="why"><b>Why it matters to BOF:</b> about $809M in three days (Mon +$214M, Tue +$418M, Wed +$177M) after six weeks and ~$7.8B of outflows. The redemption wave has stopped, but the buying is fading in size each day, and Fidelity, not BlackRock, is leading. That pattern suggests RIA/wealth dip-buying rather than a macro-allocator return. IBIT's cumulative net inflow is ~$60.0B. Watch today's print after CPI: a fourth inflow day on a down tape would be the first sign the bid is price-insensitive again.</div>
+    <div class="when">Broke: overnight Thu (SoSoValue data via KuCoin, LiveBitcoinNews, Coin-Turk)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Derivatives &middot; Liquidations</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEh4dkJHd1prSnJrWWtSbExTcU5FTGVOX2pVNGs3M0V2RjhuVVNVU2lWbF9GUTRjNDdEM3NiSTZtdktkUFVhcVcyTFNmZVFnaFVQZTZCSzNnSTQteWJJREVoclhtVElSbjFTUWlFMzdUNGxEUmkwRGRsTjZCRUo5c2lxamJGQU5RaUpjM3d4N1hmdC1aNnNzdUFGS3MyeXdjdG93NWVDeU55a1N1ejA2QkVzZVUzZw?oc=5">BTC slips back below $50k after the Fed, and crypto liquidations top $471M</a>
+    <div class="why"><b>Why it matters to BOF:</b> it is a two-way flush. Shorts were squeezed on the run to ~$50.6k (Joshua Lim flagged the squeeze setup on Bitcoin Magazine), then late longs were cleared on the dots. $50k is now the proven supply level. With basis at only +1-2% annualized, the liquidations came from perps, not the dated-futures complex, so leverage is resetting rather than building. That is constructive for a base, but expect $50k to cap price until CPI and the shutdown clear.</div>
+    <div class="when">Broke: 7:43pm ET Wed (Bitcoin News)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Miners &middot; Difficulty</span> <span class="sentiment">🟢</span></div>
+    <a class="title" href="../articles/2026-12-10-miners-difficulty-cut.html">Hashrate finally gives (986 to 976 EH/s) ahead of a ~6% difficulty cut due ~Dec 11-12. Hashprice is off its record low at ~$21, but miners still need ~$55.7k BTC to get back to Nov 30 economics</a>
+    <div class="why"><b>Why it matters to BOF:</b> BOF buys miner distressed debt, and this is the margin math for those credits. The cut adds only ~$1.50/PH/day. At ~$21-22.5 hashprice, older-generation fleets on market-rate power are underwater. The first visible hashrate drop means marginal machines are now switching off, which typically comes before covenant pressure on equipment-backed loans. Names without HPC/AI hosting revenue are the January restructuring pipeline. Start screening now, while BTC's bounce makes sellers think they can wait.</div>
+    <div class="when">Broke: hashrate in the 9:59pm ET Wed snapshot; Dec 9 hashprice and cut projections (Luxor, mempool trackers, TokenPost, CoinInsider)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Macro &middot; Fiscal</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html">The Senate stumbles on a funding proposal with Friday's Dec 11 shutdown deadline a day away</a>
+    <div class="why"><b>Why it matters to both funds:</b> a lapse would halt BLS/BEA data right after a hike, so the Fed would be tightening blind into January. It would also be the third funding lapse in ~14 months, which adds to the fiscal-governance discount on the dollar at the core of the debasement case. Transmission: a shutdown slows Treasury outlays and builds the TGA, a mild reserve drain and liquidity negative for BTC near term. For gold, it is a modest haven bid. Today's CPI goes ahead regardless, since BLS is still funded.</div>
+    <div class="when">Broke: 7:08pm ET Wed (CNBC)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Policy &middot; State reserves</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://news.google.com/rss/articles/CBMi1wJBVV95cUxQbDFtYkJsTGpJbHlITERfRmFXU05KWFZDQ21lLVNkYUgxVHBPWl8ta1kxOVBlQzNUdmxfcUtRTlA2eGE4SXU4dk5iUS1zamMySEZnNDU5V2huMUE3cl9Ua1JhUlNrbTFBLVhDd09GOGxUdFRURjB3ME10ZXBjbE5jZFg3VmJvNnlzLUZjWGFUbFpnMFNHOXBoNXdiSk5WNFk5a3FVRHZXSkNSWWRicW1LbmRkT0E5Yl94VlFJemk1OEtrd21TZW1CYmk2QV8teU9idXVCOURuaHRJRzlpd1JCVFlLeDF3X2lyZUwySWlmRWZNRDc0Ynl1d0lWYmxScG5hQnVMdXpYanNOb09lX3F5dU5XTkNNTVhlSmZETU13dFZ5V0JPVm5ZNzdMR0lrbHRSbGpTRTJQalRQcVBZdGZmcklyVzBuNVZLeWx2N0ZNQkdic2J3Z2pR?oc=5">KABB: Texas's $10M state bitcoin reserve, held via IBIT, has lost about half its value</a>
+    <div class="why"><b>Why it matters to BOF:</b> Texas is the flagship of the state-reserve movement and a template for the federal Strategic Bitcoin Reserve debate. A headline "lost half" story lands just as 2027 legislative sessions open, and it hands opponents of copycat state bills a ready talking point. Texas has so far declined to sell (CryptoSlate). The policy bid from sovereigns is now a 2027+ story, not a near-term flow.</div>
+    <div class="when">Broke: 9:18pm ET Wed (KABB San Antonio)</div>
+  </div>
+
+  <div class="headline">
+    <div class="top"><span class="tag">Ecosystem &middot; Exchange incident</span> <span class="sentiment">🔴</span></div>
+    <a class="title" href="https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665">Binance patches a flaw that let outsiders see users' trades and positions in real time</a>
+    <div class="why"><b>Why it matters to BOF:</b> it is an operational-security issue for any fund executing size on Binance. Visible positions are a front-running and stop-hunting map, which matters in a tape where $471M of liquidations just cleared. There is no reported loss of funds, but it is a reminder to route block execution through OTC/prime brokers and keep venue exposure diversified. Ask counterparties whether BOF's sub-accounts were in the exposure window.</div>
+    <div class="when">Broke: 12:53pm ET Wed (The Block)</div>
+  </div>
+</section>
+
+<section>
+  <h2>Chart of the day</h2>
+  <div class="chart-box">
+<svg viewBox="0 0 600 235" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica,Arial,sans-serif" font-size="10" role="img" aria-label="Moves on Fed day, Dec 9 2026: silver +4.2%, BTC +3.9%, SILJ +3.4%, GDX +3.4%, gold +2.0%">
+<g fill="currentColor">
+<text x="20" y="18" font-weight="700">The hike that rallied hard money: Fed day moves, Wed Dec 9, 2026 (%)</text>
+<line x1="150" y1="32" x2="150" y2="190" stroke="#888" stroke-opacity=".3"/><text x="150" y="203" text-anchor="middle">0%</text>
+<line x1="235" y1="32" x2="235" y2="190" stroke="#888" stroke-opacity=".3"/><text x="235" y="203" text-anchor="middle">1%</text>
+<line x1="320" y1="32" x2="320" y2="190" stroke="#888" stroke-opacity=".3"/><text x="320" y="203" text-anchor="middle">2%</text>
+<line x1="405" y1="32" x2="405" y2="190" stroke="#888" stroke-opacity=".3"/><text x="405" y="203" text-anchor="middle">3%</text>
+<line x1="490" y1="32" x2="490" y2="190" stroke="#888" stroke-opacity=".3"/><text x="490" y="203" text-anchor="middle">4%</text>
+<line x1="575" y1="32" x2="575" y2="190" stroke="#888" stroke-opacity=".3"/><text x="575" y="203" text-anchor="middle">5%</text>
+<text x="142" y="54" text-anchor="end" font-weight="600">Silver spot</text><rect x="150" y="40" width="357.0" height="20" fill="#9aa0a6" rx="2"/><text x="513.0" y="54" font-weight="700">+4.20%</text>
+<text x="142" y="84" text-anchor="end" font-weight="600">BTC (24h)</text><rect x="150" y="70" width="333.2" height="20" fill="#f7931a" rx="2"/><text x="489.2" y="84" font-weight="700">+3.92%</text>
+<text x="142" y="114" text-anchor="end" font-weight="600">SILJ</text><rect x="150" y="100" width="290.7" height="20" fill="#b8860b" rx="2"/><text x="446.7" y="114" font-weight="700">+3.42%</text>
+<text x="142" y="144" text-anchor="end" font-weight="600">GDX</text><rect x="150" y="130" width="289.9" height="20" fill="#b8860b" rx="2"/><text x="445.9" y="144" font-weight="700">+3.41%</text>
+<text x="142" y="174" text-anchor="end" font-weight="600">Gold spot</text><rect x="150" y="160" width="166.6" height="20" fill="#d4af37" rx="2"/><text x="322.6" y="174" font-weight="700">+1.96%</text>
+<text x="20" y="226" font-size="8.5">Sources: Kitco PM (metals); Yahoo Finance closes (GDX, SILJ); BTC 24h to 9:59pm ET (CoinGecko).</text>
+</g></svg>    <div class="chart-cap">Every debasement hedge rallied on a rate <i>hike</i>. Silver led, then BTC. The miners delivered ~1.7x gold's move, the operating leverage EMA's book is built on, after two sessions in which they lagged the metal. The tell is underneath: the 10Y fell ~9bp to 4.92% as the Fed projected more hikes. Markets are pricing a tightening cycle that ends in a slowdown, not a return to positive real rates, and that is the condition in which hard assets outperform. Overnight gave back gold -1.1% and silver -2.7%, so CPI at 8:30am ET decides whether Wednesday was the start of a reversal or a one-day squeeze.</div>
+  </div>
+</section>
+
+<footer>
+  Generated Thursday, December 10, 2026, ~8:25am ET (pre-CPI) &middot; morningtext for Bitcoin Opportunity Fund &amp; Equity Management Associates &middot; <a href="../index.html" style="color:inherit">Archive</a>
+</footer>
+</body>
+</html>
