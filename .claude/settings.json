@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "gh api -X POST repos/eric1855/morningtext/actions/workflows/prefetch.yml/dispatches -f ref=main >/dev/null 2>&1 && echo 'morningtext: prefetch workflow dispatched; fresh data/latest.json lands on origin/main in ~1-2 min' || echo 'morningtext: prefetch dispatch FAILED; dispatch it manually (see CLAUDE.md)'",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
