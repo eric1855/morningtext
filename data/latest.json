@@ -1,15 +1,14 @@
 {
- "fetched_at_utc": "2026-12-19T15:52:56+00:00",
+ "fetched_at_utc": "2026-12-19T17:03:58+00:00",
  "errors": [
   "fred_dgs10: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",
-  "feed:CoinDesk: HTTPError: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/",
-  "feed:Decrypt: ReadTimeout: HTTPSConnectionPool(host='decrypt.co', port=443): Read timed out. (read timeout=20)"
+  "feed:CoinDesk: HTTPError: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "spot": {
-  "btc": 47341,
-  "btc_24h_pct": 5.16,
-  "eth": 1564.52,
-  "eth_24h_pct": 5.67,
+  "btc": 47178,
+  "btc_24h_pct": 3.75,
+  "eth": 1562.33,
+  "eth_24h_pct": 4.07,
   "source": "coingecko"
  },
  "fear_greed": {
@@ -18,13 +17,12 @@
   "yesterday": 10
  },
  "network": {
-  "hashrate_ehs": 937.6,
+  "hashrate_ehs": 938.9,
   "difficulty": 134676186573113.9
  },
  "metals": {
   "gold": {
-   "usd": 3657.75,
-   "paxg_crosscheck": 3636.06
+   "usd": 3657.75
   },
   "silver": {
    "usd": 42.91
@@ -34,16 +32,16 @@
   {
    "instrument": "BTC-25DEC26",
    "days": 5,
-   "ann_basis_pct": -1.18
+   "ann_basis_pct": 2.98
   },
   {
    "instrument": "BTC-1JAN27",
    "days": 12,
-   "ann_basis_pct": 0.06
+   "ann_basis_pct": 1.92
   }
  ],
  "us10y": null,
- "etf_flows_raw": "; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"cc35ded7d6\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6c7948dfd5e07d1',t:'MTc5NzY5NTYwNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c7948dfd5e07d1',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
+ "etf_flows_raw": "; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"cc35ded7d6\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6c7fc9ae89a7af9',t:'MTc5NzY5OTg2OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c7fc9ae89a7af9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
  "news_window_start_et": "2026-12-18T08:00-05:00",
  "headlines": [
   {
@@ -113,6 +111,54 @@
    "published": "2026-12-18T14:00+00:00"
   },
   {
+   "source": "Decrypt",
+   "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+   "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+   "published": "2026-12-19T15:01+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It",
+   "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+   "published": "2026-12-18T21:36+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+   "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+   "published": "2026-12-18T19:36+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+   "published": "2026-12-18T17:52+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+   "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+   "published": "2026-12-18T17:08+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "North Korean Hackers Posed as Crypto Firm 'CITA Lab' to Target DevOps Staff: FBI",
+   "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+   "published": "2026-12-18T13:18+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Morning Minute: Anthropic Offers $100M to Test Claude\u2019s Biology Ideas",
+   "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+   "published": "2026-12-18T13:07+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
+   "link": "https://bitcoinmagazine.com/videos/playing-the-fed-pivot-bitcoin-will-beat-real-estate-leon-wankum",
+   "published": "2026-12-19T16:00+00:00"
+  },
+  {
    "source": "BitcoinMagazine",
    "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
    "link": "https://bitcoinmagazine.com/videos/marty-bent-the-real-endgame-behind-the-ai-and-quantum-panic",
@@ -153,12 +199,6 @@
    "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron",
    "published": "2026-12-18T14:03+00:00"
-  },
-  {
-   "source": "BitcoinMagazine",
-   "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
-   "link": "https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
-   "published": "2026-12-18T13:54+00:00"
   },
   {
    "source": "CNBC",
@@ -258,9 +298,45 @@
   },
   {
    "source": "GoogleNews-BTC",
+   "title": "Is Bitcoin Held on Cash App Affected After Its Owner Admitted Money-Laundering Failures? Here's What Bitcoin Users Should Know - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUlRpN0YxR0MxYlhGLTR3RnI0SHZka1dhNWFDb2xRcnlnZ01Eejd0X2VCejdmajFDNVlRdHEwVG5KNG1uV1VaYTFvRlJCa3NjejZWNmNyY29xY09PN0t6TlpFY0lPOFdLNzJZTk1OUFVXV0otU2RHRHpwdTRxaG0zQlBQV0ZSR3FPdWQxZFdWR09mdzhVTE9kSVpnRTBXMjZJNkM0bkFBcVBvWlVtSU41c2lVTGdUekt5UEhNQkc2Rjh2YnRZNGQyVXZfYWc2SXgzTmIxMDByZ3k0ZGdMXzJDRXNrUVlrRTNkTWJnWTBSTjhuQ3BYRHhmaTg1ejdIb3JmbGNnTmRFNk9mVzZ2cXptTg?oc=5",
+   "published": "2026-12-19T16:49+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "What Is Hashcover? Inside Bitcoin's Competing Quantum Defense Proposal - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWo4ZHA4ek1iREpZV21QY0pkS0pmeENLdk5laWlmQ3NYWjJZSTBnVUJobFdEWmpQZldEdnpaeDB3bVV3d0wxZDZwWDhmcE1wSi1KeHRmY3RpUTBWa1RnLUY3cmhfNFNPOTZuTkZYVlQ5M3R1eDhteVpjcy1qZEdWVlFrY0xGWkhSbWR1UzRBSWJZcUNXcDByMlFMcXUwVm9GZ3RiV3cwSkw?oc=5",
+   "published": "2026-12-19T16:36+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Bitcoin Devs Scale Back Waystone Quantum Upgrade After Pushback - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaXo4bGx1Q3BBWWhsWDFsYjJfU0ZqNlBUaU15Vk8yTEFVei0yYWJpYjVYQkJ2NE5WbVZ2VEsxS1JFeU1CQU9fMjRkYkpad0RnUVJoOUR5X2pXOGhuWExydEpPSkFJTmh2dC0tLS1hdXlUZXF2Y1Y3MFZpTkFub2RySmlLREFDMVFtR0FWUFRQWEI3MW9iQklsT3JBakxZNUgtN2dFREJBamFlei0zWW5PaUt3?oc=5",
+   "published": "2026-12-19T16:10+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Are Bitcoin Whales Buying the Dip? VanEck\u2019s Research Raises Serious Doubts - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa245dGpYaC1KLTVBLVp4aXNVZlpRUV9hU1haNVdwR2pRc1Jjb1V0ZTJYSHRONGJlcGc1clNIQWZDX25tTFUxbW5HckZPaFV0S1hNclRTZTVXQ0lUR1k3RFlOaXpPUjJ1QW5veGxvdEV1ZDB1ZHBaWDhpcjNwVGI2YWJ0TnRtVFR6ZlR1Y19kZG83NzlOaldEZnd4UUZIY2QxZVdOY2pkTXpzY210TFBrRVpuajJTUUdVVkphZkMwZVB5VFRYV0ZUWXpFZw?oc=5",
+   "published": "2026-12-19T16:03+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Playing The Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONmpmalN0d0lNS202ZUt4ellqUzhsRVdyY0lzMlJXcUFUb0hDeEpVSWI4aG90T1RJNzgyUkhHWFBxQ2FJdEtfOUllaThqaHRka1JMQUwxcjZqRkFtM2pta0RWR0ptR0w1S2tBRjVzbWx5ZDh6MHdSbFdoRWxjUXhtMDRPeTZaYkFmWENlVGZha2NVYU56bnpBUG02UFJiaDQ?oc=5",
+   "published": "2026-12-19T16:00+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Bitcoin Price Prediction: Could BTC Fall to $30,000 Before Recovering in 2027? - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWjFnWHpNQzlmcjlfY19aYmZKUk5ISU1FZE4zNURfOTBESG5MRlJjTGRKY3Z5ZUhYQnA0eFJMLW1hcTBPcXhrdWJQWjdpbmdpaktsT0xzS19qeXRDNWxMRmNNdUtQdFZBOHlmU2lsVE0xQkVYMXNfYldCZEdDanhZNzBBQm55RnBoUnJHandNRFdnQmI5SmpSSnBfTkMzbTFLWFFGb0dR?oc=5",
+   "published": "2026-12-19T15:54+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
    "title": "Cobra Sparks Debate Over Fate of Satoshi's 1.1M Bitcoin - Bitcoin News",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVm1qUlp3YjY0SFNqYi1xY0w5c3c4X1J3THlSRmREdFNJVlh2OHQ1VGtHTnlXT1FyT0N2RlRTM05YQXM4QlZKclZ3Tm5lQm5Dci1KSW85Q1hHQVRFeFZzeEFDNUR1anVrc2l0NXVPbkhJSlNaOWYxUFBHM3JoZzNnQXBHSVltTUhQaEJlSkRaWnAyQ3VBU1Vj?oc=5",
-   "published": "2026-12-19T15:50+00:00"
+   "published": "2026-12-19T15:52+00:00"
   },
   {
    "source": "GoogleNews-BTC",
@@ -269,40 +345,10 @@
    "published": "2026-12-19T15:38+00:00"
   },
   {
-   "source": "GoogleNews-BTC",
-   "title": "Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFE4ZjFuOEhDTk52bmU0UjZYcUdIQjBLeUtNbzlrUUp6UEdITVhZQnpvRGFHdXJsMmFHV1dRNGhOZDhpNnl1S01SU3E5WXpXN0lXaGVYM1h0Z25PSFpoTjNuR09RZ25pcGhxSmxETXllS0M1eWc5ZjU3TWZZUnhKaE1DU3pYWDFGQXpaeTB2Q1h6NWVKdjJ4c0JFRXdRQQ?oc=5",
-   "published": "2026-12-19T15:33+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Bitcoin ETF Forecast: How Much Could Spot Bitcoin ETFs Hold by 2030? - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHNYb3pUS196QWo3Q3dXRlhJTFBIZWRBaGN6QS1zMGhuUDA5UmNNMGVQZnUyRTNxMVo3dFhtUmlKZllucFNTRU5HZzBXOTdWWnp0cXZnLTZLOFlZSnRHd0tReW9RLXVodEFNVFFyQmh2WWF6TVd1REphcjYwRVZCRjEyOWpScjg3alFjdWI2amIxMUcyN1REeU1raUJmRkU5VE1CcXZUalo4T01QYm44U0ROXzBkMHhOWW5nYXg5ZnZQbUhFTW5z?oc=5",
-   "published": "2026-12-19T15:30+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Bitcoin Waystone Proposal Adds P2MR, Drops Tripwire - Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXhETWdzZHB6ZGMtb3F5RmhOczc5Z2xvYmQtdHMyU0Z1VkRzZUd5Qk10OVhTY05zYkc1Tk9YazFzeVN3eTBHOXBmeGZKOVVXanBRVUV5clZ1UWZiLVFMMWl4djFIUUk4azZEbjNieFRvQjI4Y3NHYktNS0wxMFFJZWN3ekItTkRwNTA3V0dqQW11Zw?oc=5",
-   "published": "2026-12-19T15:30+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Bitcoin exchange flows flip to 5,258 BTC net outflow after a week of inflows - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jNGNGLUVKbk9fSERERTZsaEJVUDFTQXJKUDlNQkNxMTBrR2hyUWhYNkN5SGYtZ3VOYzZtS2xQS2VCMmpxci1WWEhRbDRYMmdXZDVMdzJHOGc?oc=5",
-   "published": "2026-12-19T15:09+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Binance overtakes CME in Bitcoin open interest after $23B leverage flush - Cryptonews.net",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT0gya2d1d3U4QlJfMVlCVkI0QldNTm9ieVJFNmQtMGxiZ1BSbkJRQWw3b0U1R1hBUE1jT0RidDMtYWg5dkFIYlMwcG1sdDBkdGcxVEcxbDA?oc=5",
-   "published": "2026-12-19T15:08+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Bitcoin Faces A Strong Dollar, But The Tide Could Turn - Cointribune",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR1VtTHVqZ1Q4ZFpfRjNMM0d6VTNTMWFEXzdNVUN5aE5nYUowZ1pyR2g4ZHl3R0dpYnpCZlZxSzJGQnNMUUpPbVBxXzdBZG9yMWY0NzlMSHlHbVlRbVZOSHRpSzFaa1BTLWJ2a2hyM3J2Qk4ySGE1T2VxZEtPVzFCQWFGYUZWWHdsb2d6UVBB?oc=5",
-   "published": "2026-12-19T15:05+00:00"
+   "source": "GoogleNews-Metals",
+   "title": "Gold price drops by Tk 3,149 a bhari - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5",
+   "published": "2026-12-19T17:01+00:00"
   },
   {
    "source": "GoogleNews-Metals",
@@ -345,12 +391,6 @@
    "title": "Gold price drops by Tk 3,149 per bhari - New Age BD",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM2hPMkZaVE9OZmdfVnJzeXBSck90UlJtNEVaOWdnNXZ3a2NTMU15LXhHdWtPSlhUaTEySTZYellTaHptLXpmQVdXdFZ0a3RyZkFscGM2akN6Q3dWYlNta1F3SVNxdkdBS1JBM05mcXhTcDJGTkVNQ0dLODlxNWlDVko5SG53Y1F6QkdoMmRId0pLbDA?oc=5",
    "published": "2026-12-19T05:16+00:00"
-  },
-  {
-   "source": "GoogleNews-Metals",
-   "title": "Chennai gold price rises by Rs 80 per sovereign on December 19, 2026; check today's gold, silver rate - DT Next",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY0ZLdW5wWjQ2a3kxTk15VmZWZVZlMzZ5YXA3MlRJc2xKVnNBcGhaaGNTNS1xb2pPSHB1eDE3WjZOUDZ4d25XQXNvQ0EtTHZmZUR4QUp1TURqRWRmSlpBelNTekJ0TGRzS01scERCd2ZoTjNLOE9Vd2tUZXY3NXlqZWJaQkNwcFhLVmlmaWVLTUpTMU1FRnBDZnFPQjBiZVNiMlFmcmItMVVJdmhidW9IT01HZHFUckdTVFdOOXpuM3Z3WjJDZ25STWJfZXXSAdoBQVVfeXFMTmNZSEw1QkNEcV9TMVVfZTN2UkcwNjVPUW13a2toY0NWRzA3SmJmdk9PZmo3UV9rUFVyUTlvN25USld3V25ldkhRd1pUTlQzUXZRcEVWenl3X2x0d2N2S3VMX3BVYTFLWFZCcGJEM3EtUWlGOVZKUTU3Qk1GSklWMGN4YWc0TC1tQmJqa1JYSDV2cWxfdmhZTmVKeXBRWWlWSUtTQkNzRVBFR1lOWXYxWlhLcFBMeHA4YmEyV2VDblY5a3ZrbGZHX3F6b3dsUktTZWNqVXBUa1lFT0E?oc=5",
-   "published": "2026-12-19T04:28+00:00"
   }
  ]
 }
