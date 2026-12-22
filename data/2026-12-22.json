@@ -1,14 +1,14 @@
 {
- "fetched_at_utc": "2026-12-22T13:01:59+00:00",
+ "fetched_at_utc": "2026-12-22T17:57:27+00:00",
  "errors": [
   "fred_dgs10: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",
   "feed:CoinDesk: HTTPError: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "spot": {
-  "btc": 45194,
-  "btc_24h_pct": 0.33,
-  "eth": 1464.43,
-  "eth_24h_pct": -1.52,
+  "btc": 45066,
+  "btc_24h_pct": 0.5,
+  "eth": 1461.28,
+  "eth_24h_pct": -1.19,
   "source": "coingecko"
  },
  "fear_greed": {
@@ -17,34 +17,46 @@
   "yesterday": 14
  },
  "network": {
-  "hashrate_ehs": 865.4,
+  "hashrate_ehs": 862.5,
   "difficulty": 134676186573113.9
  },
  "metals": {
   "gold": {
-   "usd": 3574.15,
-   "paxg_crosscheck": 3553.67
+   "usd": 3589.3,
+   "paxg_crosscheck": 3566.77
   },
   "silver": {
-   "usd": 40.86
+   "usd": 41.08
   }
  },
  "futures_basis": [
   {
    "instrument": "BTC-1JAN27",
    "days": 9,
-   "ann_basis_pct": -3.44
+   "ann_basis_pct": -4.68
   },
   {
    "instrument": "BTC-8JAN27",
    "days": 16,
-   "ann_basis_pct": -1.41
+   "ann_basis_pct": -1.96
   }
  ],
  "us10y": null,
- "etf_flows_raw": "; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"957e38500c\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6df52442bc847fc',t:'MTc5Nzk0NDU1MQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6df52442bc847fc',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
+ "etf_flows_raw": "; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"957e38500c\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a6e1031629a6950a',t:'MTc5Nzk2MjI3OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6e1031629a6950a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
  "news_window_start_et": "2026-12-21T08:00-05:00",
  "headlines": [
+  {
+   "source": "Cointelegraph",
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+   "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T17:15+00:00"
+  },
+  {
+   "source": "Cointelegraph",
+   "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+   "published": "2026-12-22T13:32+00:00"
+  },
   {
    "source": "Cointelegraph",
    "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
@@ -83,6 +95,18 @@
   },
   {
    "source": "TheBlock",
+   "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could \u2018spark a liquidity crisis\u2019",
+   "link": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
+   "published": "2026-12-22T16:23+00:00"
+  },
+  {
+   "source": "TheBlock",
+   "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+   "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+   "published": "2026-12-22T15:07+00:00"
+  },
+  {
+   "source": "TheBlock",
    "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
    "link": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
    "published": "2026-12-22T07:43+00:00"
@@ -118,20 +142,32 @@
    "published": "2026-12-21T16:30+00:00"
   },
   {
-   "source": "TheBlock",
-   "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-   "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-   "published": "2026-12-21T15:57+00:00"
-  },
-  {
-   "source": "TheBlock",
-   "title": "Tom Lee\u2019s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-   "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-   "published": "2026-12-21T14:40+00:00"
+   "source": "Decrypt",
+   "title": "Decrypt\u2019s Emerging Tech Trend of the Year 2026: Agentic AI",
+   "link": "https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai",
+   "published": "2026-12-22T17:01+00:00"
   },
   {
    "source": "Decrypt",
-   "title": "Galaxy Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+   "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
+   "link": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet",
+   "published": "2026-12-22T16:01+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+   "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+   "published": "2026-12-22T15:18+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Morning Minute: Tom Lee\u2019s Bitmine Hits 5% of Ethereum\u2014Now What?",
+   "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+   "published": "2026-12-22T13:06+00:00"
+  },
+  {
+   "source": "Decrypt",
+   "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
    "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
    "published": "2026-12-22T12:56+00:00"
   },
@@ -154,22 +190,34 @@
    "published": "2026-12-21T17:01+00:00"
   },
   {
-   "source": "Decrypt",
-   "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-   "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-   "published": "2026-12-21T14:28+00:00"
+   "source": "BitcoinMagazine",
+   "title": "KBW Downgrades Coinbase (COIN) on \u2018Cryptographic Uncertainty\u2019 as Bitcoin Heads Into 2027",
+   "link": "https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on",
+   "published": "2026-12-22T17:23+00:00"
   },
   {
-   "source": "Decrypt",
-   "title": "Morning Minute: Are Satoshi\u2019s Bitcoin Preparing to Move?",
-   "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-   "published": "2026-12-21T13:35+00:00"
+   "source": "BitcoinMagazine",
+   "title": "South Korea\u2019s Bitmax Plans to Sell All 551.5 Bitcoin for USDT as Shares Hit Daily Limit",
+   "link": "https://bitcoinmagazine.com/news/south-korean-bitmax-plans-to-sell-all",
+   "published": "2026-12-22T16:00+00:00"
   },
   {
-   "source": "Decrypt",
-   "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-   "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-   "published": "2026-12-21T13:27+00:00"
+   "source": "BitcoinMagazine",
+   "title": "DOJ Seizes 48 Web Domains Used in Crypto Ponzi Scheme Targeting Americans",
+   "link": "https://bitcoinmagazine.com/news/doj-seizes-48-web-domains-used-in-crypto",
+   "published": "2026-12-22T15:45+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "BitGo (BTGO) Wins $100 Million Judgment Against Galaxy Digital (GLXY) Over Scrapped Merger",
+   "link": "https://bitcoinmagazine.com/news/bitgo-btgo-wins-100-million-judgment",
+   "published": "2026-12-22T15:15+00:00"
+  },
+  {
+   "source": "BitcoinMagazine",
+   "title": "Bitcoin Price Holds Near $45,000 and Heads for Worst Quarter Since 2022",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads",
+   "published": "2026-12-22T14:32+00:00"
   },
   {
    "source": "BitcoinMagazine",
@@ -190,82 +238,52 @@
    "published": "2026-12-21T22:00+00:00"
   },
   {
-   "source": "BitcoinMagazine",
-   "title": "Coinbase CTO Responds to Bitcoin AI & Quantum Threats | Rob Witoff",
-   "link": "https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
-   "published": "2026-12-21T21:00+00:00"
-  },
-  {
-   "source": "BitcoinMagazine",
-   "title": "David Zell: Anthropic\u2019s Dangerous Power Games Risk the World",
-   "link": "https://bitcoinmagazine.com/videos/david-zell-anthropics-dangerous-power-games-risk-the-world",
-   "published": "2026-12-21T20:18+00:00"
-  },
-  {
-   "source": "BitcoinMagazine",
-   "title": "BitGo (BTGO) Publishes Post-Quantum Roadmap, Targets 100% Coverage of Custodied Bitcoin",
-   "link": "https://bitcoinmagazine.com/news/bitgo-btgo-publishes-post-quantum-roadmap",
-   "published": "2026-12-21T17:51+00:00"
-  },
-  {
-   "source": "BitcoinMagazine",
-   "title": "Bitwise Says Quantum Progress Lifts Odds of Bitcoin Upgrade in 2027 to Record 60%",
-   "link": "https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-   "published": "2026-12-21T15:45+00:00"
-  },
-  {
-   "source": "BitcoinMagazine",
-   "title": "Strive (ASST) Buys 40 Bitcoin for $1.8 Million, Lifting Holdings to 44,350 BTC",
-   "link": "https://bitcoinmagazine.com/news/strive-asst-buys-40-bitcoin-for-million",
-   "published": "2026-12-21T14:55+00:00"
+   "source": "CNBC",
+   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+   "published": "2026-12-22T17:55+00:00"
   },
   {
    "source": "CNBC",
-   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "published": "2026-12-22T12:54+00:00"
-  },
-  {
-   "source": "CNBC",
-   "title": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "published": "2026-12-22T12:36+00:00"
+   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "published": "2026-12-22T17:45+00:00"
   },
   {
    "source": "CNBC",
    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
    "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "published": "2026-12-22T12:29+00:00"
+   "published": "2026-12-22T17:44+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "published": "2026-12-22T12:26+00:00"
+   "title": "Nvidia credit rating cut by S&P Global due to \u2018potential export-control violations\u2019 and \u2018executive oversight\u2019",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "published": "2026-12-22T17:40+00:00"
   },
   {
    "source": "CNBC",
    "title": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
    "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "published": "2026-12-22T09:23+00:00"
+   "published": "2026-12-22T17:22+00:00"
   },
   {
    "source": "CNBC",
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "published": "2026-12-22T08:03+00:00"
+   "title": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
+   "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "published": "2026-12-22T17:03+00:00"
   },
   {
    "source": "CNBC",
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "published": "2026-12-22T05:53+00:00"
+   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+   "published": "2026-12-22T17:02+00:00"
   },
   {
    "source": "CNBC",
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "published": "2026-12-22T04:04+00:00"
+   "title": "30-year-old helped grow his father\u2019s Mexican ice pop company into a $2 million-a-year business",
+   "link": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
+   "published": "2026-12-22T16:54+00:00"
   },
   {
    "source": "CNBC-Econ",
@@ -275,147 +293,147 @@
   },
   {
    "source": "MarketWatch",
-   "title": "3 reasons why this is a great time to buy stocks \u2014 and 3 stocks that insiders love",
-   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-   "published": "2026-12-22T13:01+00:00"
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
-   "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
-   "published": "2026-12-22T12:37+00:00"
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Medicare Advantage\u2019s biggest winner in 2026? Humana\u2019s stock.",
-   "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-   "published": "2026-12-22T12:31+00:00"
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
-   "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
-   "published": "2026-12-22T12:10+00:00"
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
-   "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-   "published": "2026-12-22T11:57+00:00"
-  },
-  {
-   "source": "MarketWatch",
-   "title": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
    "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "published": "2026-12-22T10:57+00:00"
+   "published": "2026-12-22T17:30+00:00"
   },
   {
    "source": "MarketWatch",
-   "title": "Goldman\u2019s economics team got more right than wrong \u2014 except the part that mattered most to your wallet",
-   "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-   "published": "2026-12-22T10:18+00:00"
+   "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
+   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "published": "2026-12-22T17:29+00:00"
   },
   {
    "source": "MarketWatch",
-   "title": "My friend of 35 years is obsessed with other people\u2019s mortgages and house values. Is it time to end the friendship?",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "published": "2026-12-22T10:15+00:00"
+   "title": "Humana\u2019s stock is surging thanks to Medicare Advantage. Here\u2019s what could test it next year.",
+   "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+   "published": "2026-12-22T17:12+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+   "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+   "published": "2026-12-22T17:02+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Cybersecurity is turning into the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
+   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+   "published": "2026-12-22T16:40+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
+   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "published": "2026-12-22T16:25+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "I\u2019m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
+   "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
+   "published": "2026-12-22T16:11+00:00"
+  },
+  {
+   "source": "MarketWatch",
+   "title": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+   "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+   "published": "2026-12-22T16:10+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Bitcoin heads for worst quarter since 2022 on quantum security fears - Quartz",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0SDNUdkdFVG9Ccno3dEZySFhJNWNPS0hvTVZOYS1iNWZnTnVxQzdXOEI3MzlwZmwxa25nQXUtN3pGbi1mRVZxQmRVZUZyYkQ5R1Nsa0Z0Qy1vNTBWSkF1T0JiOXhKNDNTUUk5OXA5aw?oc=5",
-   "published": "2026-12-22T12:54+00:00"
+   "title": "US insurers add bitcoin, active fund exposure to FIAs - Structured Retail Products",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNi14anpVRC1uYU1Kd2UxQnBkRXhOeVo1dGFXclVSaGNXUzk1c0gyU3E4VHJXTF9nV0RvdnhoMWxjbXFVLUhIbTNkblNKdDRKSm04OWpZdFB5U0swZktBM3A4bEp1TW9TX3ljNTdqLUNZQ0VBeURqY0lDS2tKb2MxUUF2eXZhOFAwVTdKUmEtVG0xTXNQUUo5aTZqMm1mZkpCaU5rQ0JKYmpsaV9J?oc=5",
+   "published": "2026-12-22T17:52+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Ethereum ETFs Snap 11-Week Outflow Streak as Bitcoin ETFs Bleed - Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYThseTVrSWpBVll5aThyM1cweUtCUnl3SXNQMzUwMVBoWjZzT0c1aHdWYnQydWNXb3hHcHN2aEx6ZkJQOVlYV0FKdmRDbzYzT0s1UVgwSE5NdUFhbVJpeklNNnZBUWpOV3BZY2lzbDJSRkhYdU9za00xTGg5MDBOay1TMnMyNFduWUdyVk1kWl9oNFV3bnRMU3JPVDVBVm8xd1JzdVBEVlpXV0x6SkpFMTU5R2NETjVrUk1GTmp4QWxVXzg?oc=5",
-   "published": "2026-12-22T12:52+00:00"
+   "title": "KBW Downgrades Coinbase (COIN) On Cryptographic Concerns - Bitcoin Magazine",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBneC0xNGVoZEJGTC1BaWQyOWF3N3BMMm5vd05yY0FwWHJaLWVoenEtdTRzSG5Wa0Rtdy1CRVE0RVk1OHhLZFNRT2dkNnBidE5BY1JGYTlUZGszSFdlbV8wSll4OEFLOXFGU1BBN2E2d2VhZw?oc=5",
+   "published": "2026-12-22T17:27+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Can Bitcoin Protect Its Holders From Quantum Attacks Without a Hard Fork? - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTHhXQzRMdFFxdUdKOEdjVnVJOVR2UkdvVVZEdjVTOWVtNkxyQUxDSUNNdTJJUU9fdWwtYzJRTDE2c0NIVlNiY3Q4UWp0TFUyWk82WEpqU3hxeklMbWxLLU1keUE0TjRfYXNSN0JTQ3ZqOVBTMlRDM2xDY2FLSksyRWdiY3hLaTFWVUlfbm96b19vazVIcVFfSkhLeTdBZ1BRbWlSYjRPYThwOGdRNkdCdVRfZGtvanI5dl9nTmRydUtIQ1VqZk1PX1B1XzU5UExzeEotNjNUdGl4RERaWFUzaTNJTnFMVE90andFWlBn?oc=5",
-   "published": "2026-12-22T12:32+00:00"
+   "title": "Bitcoin Price Forecast \u2014 BTC-USD ($45,460) $51,100 Upside Target on $216.6M ETF Outflow & $12B Options Expiry - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbkxkMEt1THJVOGRoMlFOeFI4ZkJiNnlXc0pJRHY3UXlTeTI2cWwyQlR4R2lqZ09mbFJ1R2Q5LWp4OFRPMm1uRllkaDBmaHdULVVUVjM3NTEwMzE4OTB0VDFZelFMT00wRnFUSko0djNLZmJhU1VQT0RpNUhkdlN3dGJfTlFlTS0yNVVPTDZEOGhRODNTX1pLbzIwVnFTdXpRdXpGeGQzUTlnMl84SHpOZGlUZDA3Zw?oc=5",
+   "published": "2026-12-22T17:26+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Bitcoin Demand Turns Green. Did Buyers Really Pick Up 600,000 BTC? - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMV83YlFrcWZHdjk0aG05Z2FLTzBST3Y3eWFiTE5QUE83YW9xUGw3TWgyckplSmtNR25YTDJnWnkyYjE5bG9BbGxLcFlzRkVXYmNKYUs4TDNLazhFNWtmbW9kbUVndTBIbHFPZjRaa05qZ1QyOHpNb1RvUXJDSHRJclk1Q1VkODBVNGlzYTBuX0ZVeFpEMXM2bTlTQUtsUDBadlBibVRSOVJzN3puZGhnUVlvQ29oY1NENEtsSEhiZw?oc=5",
-   "published": "2026-12-22T12:08+00:00"
+   "title": "Bitcoin Volatility and Corporate Treasury Risk: What Balance Sheets Must Prove (BTC) - AlphaStreet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclpZVmNhVDEzUjY1R1dPSS1GNEd1QnhQbW52cmZkdjFteTAwd1VHVk9HTHQ5RV9hTmN6ei1IbGhYbFJ6aHYxTGwtU0hzRG5FaE95MjVoeFVPQ09KZkhnakFLcnNCSzBxNGhvRWZwUXgySUVIQTNYU1VhUmZFeVlRdF9wZ0xoMFdCLXdWRFNoQ1ptbzdTU2xIcHlacFVtd0hzRWZWYWFtcWlQeXZVZ2pIYtIBsAFBVV95cUxQclpZVmNhVDEzUjY1R1dPSS1GNEd1QnhQbW52cmZkdjFteTAwd1VHVk9HTHQ5RV9hTmN6ei1IbGhYbFJ6aHYxTGwtU0hzRG5FaE95MjVoeFVPQ09KZkhnakFLcnNCSzBxNGhvRWZwUXgySUVIQTNYU1VhUmZFeVlRdF9wZ0xoMFdCLXdWRFNoQ1ptbzdTU2xIcHlacFVtd0hzRWZWYWFtcWlQeXZVZ2pIYg?oc=5",
+   "published": "2026-12-22T17:25+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Bitcoin Faces 3rd Straight Down Year in 2027 \u2014 Peter Schiff - CoinMarketCap",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUUJSYkk5LUk2ME4tNldiOUpLVUxxNUNGbzVQbmU4cWxoUUtXb3V0cEp1X0E1b2lNMFNWa0dXaENxQXZ2aWhKeFFvUEVxV21pVUJ5cm1QNkhKSDRQalNHYVRmLUtMcTBoWGtSdm1Zc2xSVHg4X2NVMkpNRFVaSkxDY2xBaG90TUZZSVFF?oc=5",
-   "published": "2026-12-22T12:00+00:00"
+   "title": "Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K - Bitcoin News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2pKNlQ5alZTN1I2T08xNU0wakJJZE1wZFZUMkxMUUxEWEpyWXJqUWNhclFqOVZRYzl0TjRDTDYwRUNVTi1FTEI0R1RqeXhheEdhOFJqUEhQVjlhbGI0QTFCTmItUE5zTFUwUGlINy1pQUZkNzN3a0ZLN1lFODRlSGlVTzZqLXVGcURQUVhONTc0OFlNd3pXVlR4eDBhT3NGMTlsVDZXQkNsWUhpS0tQcmgxYkV3LXc?oc=5",
+   "published": "2026-12-22T17:19+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "Key facts: Bitcoin Strategy bought BTC; Bitmax plans BTC sale; spot ETFs saw outflows - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZFBQVHI4ZmpYR3pVeDdTRUVLMUVhVzJGSFI2a1NZZGFjYjdDNGhsWnN5ZE0xLXIxSVNranFaUzQ3ZXM3ZWRkRG1DQXh1aDlWSDVWWFN6N2x6TjFPNmpOMHFKX1RhZ0ZGdGE4YWxJU282Wi04bTdyOV9MLXV6QU9aOTRSYzN6clNMTm9aQ2Zsb1ZVd1V2Uk9GVFg1WmpZbUpCRDlxY0x5QnRzZ2xyZXc4UHdPUXdvTVZjQkNGV1ZUWWZBUE9DaWg3Y3pyRHdfMjZKUzFDZTF1ZTZreXJV?oc=5",
-   "published": "2026-12-22T12:00+00:00"
+   "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTEE1d092ZzNmVUpvakZLbm5vWUY3bjlRMUpsZzViLWhtdmlsWXZxY0VGQ0ZWRmZRZlJ1Mzh6d0FuY2gyNDI3MmN5SmF1enFmcm9HQlljN1BRTEJVVjFrTDhyLXU5elh0clpJTkxaTDItd0ZUNS1hMk9XdkZ0bnYzM2FtYnFieTl5V2tvX2tScXJfYy1MT2g1a21Kc3ZuQkE4ODl4MnFMQ2w2TE9PRUc5YkpJaEdqTG1qMU5xZXUwaWdTT2dVWTByUzhaWGpXVFpYd281Y3M0Yw?oc=5",
+   "published": "2026-12-22T17:15+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "South Korea's Bitmax to Sell All 551.5 BTC at a 50% Loss - Bitbo",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LYkxpdnNTTUFuX1ZfdWRJQ05PbXZxcGE4N2NHWWJ4ck5Ub0lIbUJzTzVjbkN2N3FxY2tIREFHWnJUVThDY2JKejZhQXBnRC00UU5yUTgwUk52dw?oc=5",
-   "published": "2026-12-22T11:45+00:00"
+   "title": "Samson Mow Says Bitcoin's Quantum Fight Could Lead to a Rival Activation Client, as in 2017 - unchainedcrypto.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRi1OU0tIRGpKYkdRTHU5RlJkWDhVVWxMNVJxYnRZMTFrbkJIWVd5cDcwMTdNZWpXV2FzWG11VWc1SVg0YmFBdkpwemJqei0xdTFMSGcwcmZjdWdfd3hxRWJ5MHhuSm5KQkVvWEZWSEtoNUh1QnN3djBxanJBUFZUM29Mc2VjaFU0bGRqd1Nhdms0VVRkTW9SOHZ3cXF6WmNvWnVRaW1rQkpuQUxfYVI2T2ZjMGNzLUs2Umc?oc=5",
+   "published": "2026-12-22T17:15+00:00"
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "South Korea\u2019s top Bitcoin treasury firm plans to sell all its Bitcoin - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT2F5WGVnN04xYWpwaVVvamxvQ3dMT3hsZnZJTTJRdks1blZpNkplc0RvMy1Wc25UVjdqWHpRYmw0R0gxNkFwTGpwUTZhZUY4VDZET2pLclpNUElEY3RpaWZvUG53a1dRalRRRTR4b2tfUlhYcVQ3ZzlocHhIcG1TYTdBYjlaSUlYZ1g0dUlZS3BXN1NlQWJsLUtiZndZRG5Xdkgta0x0UTNOczdYUTVjWWpaaGx4UEdMZVk1cTRRWjVRQU5zNzc5RDlZWko2dw?oc=5",
-   "published": "2026-12-22T11:40+00:00"
+   "title": "How Often Has Bitcoin Outperformed the S&P 500 Over 5 Years? - 24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmlQODJDR05xNjFHSkFCQ01Wdmh3bndqZkhrWkxZdWNEb2ZEWUpUek5mR0lUNHBQR0wtbjVLd2E3MHBkbGM4NXNjbDdjVEpGdTdEc3pZQlpmdUlYYkFOck1tbkFxYXcyMWVsbVVfQ3NzVGFFd3RTRkFubXlnaUtsQVVpZlRqb0JqZDBfRnpRSS1va2VwcGItLUJMYzhDeFRva3kyaVlqR3RxckhOR2dTU3BzVEF4Nng1?oc=5",
+   "published": "2026-12-22T17:07+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "Gold price today, Tuesday, December 22, 2026: Gold is down nearly 17% in the past year as investors look to 2027 - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWDZWaDM5MU93QTFRN0N3MlAyM3p3N0JHVjB4aTVPajRRaGVERTBfTVd1VWpBZmJNc1BlV0ZNYXI1eVRMZ0FUUWt0MW9wcnlXWjE2Q1drR1E2QklhWHhvR21YbmFDRUt4RDNtNml5WFgxbDZ1TkV6NnBwQXk0ZFdISm1TR0hZOFJtSUswdEZINjBMX0VheHRnRzB5alRfd2xpVFFKM2wtWWJCNmFTNklncWpfT3pDOEZFMEktRjR6a2VFUmFkLVJxSjJKOVE3TjNMeXhwOTZXRnFxZGlTeWRCOExqd1VQMWN4RGs1dmtNT2VlaUhiRzJyc2ZDTXRCc2lxTVdHR2xjRGVJTWd3Y0FlUw?oc=5",
-   "published": "2026-12-22T12:23+00:00"
+   "title": "Gold Price Forecast \u2014 XAU/USD ($3,610) $3,870 Upside Target on 85% Fed Hike Odds and 14.24-Tonne GLD Inflow - TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWttTHoyNjJ1SVZhUmxUYk4zaFdVZkg2SkMyeXVwZTVfTWlUcFVtV1JMWGY4M2VUNnZxSmk3d1NYbWg2X2VOcFh4SG53dDRnTnhuUlRObGNJRm1pNVNWZ1NMeGF1UGNBQ1BtY0VIcUZOMlpkcGVycUV1WnBYNk52N3JjalNVdDNoOTVMLUpycENTNEx1OWZweFdsV2RjM2kwcWtVM0NWY2ZWU2Q3a1dHRQ?oc=5",
+   "published": "2026-12-22T17:19+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "Precious metals market looks to 2027 for glittering recovery - The Armchair Trader",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWszWmt1SEYzNXl5V2JkYXRYWENkZmdLallabjdhZWtSOGZLVmVzeXY2OGY2TXhTam10b3RmSXJ1clhTdkRVc1pzaFlVVWx2bWJGd1g0MFY0Zmh0NzFnazlicTVOR2dMV2VrZTBOVUNGell2dmdBT2hPZVVaNmNwUUhyMmVsR3o0RG9SQ3djVVl0Zm80NzlMVnhpM3Q1R0lnek5SeUpfUEk1NHc?oc=5",
-   "published": "2026-12-22T11:25+00:00"
+   "title": "Silver Price Today: Silver Falls 2.28% on December 22, 2026 - USA Today",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQms2ZGpFcDNnS0lrME42bjlnZHNtVE9HWTBCdm0zWTVjekZoSGlrVGY2cENhZWRYNnE4Zno5WjZCMnI3TEVUOUxGOEVJQzlNdGx1LUZiR1FIZTZiTThheEVINGM5MzlEalRzZFQ0OVhXd1RJWDYzbnMxY0YyenRIQ01jWERCNDV3MnBzRGNZUmpWTU1sS2RzMTNVeHg0TFpuQkk5MW5R?oc=5",
+   "published": "2026-12-22T17:08+00:00"
   },
   {
    "source": "GoogleNews-Metals",
    "title": "Gold Price Today on December 22, 2026 - USA Today",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRi1YS0RWeTNfbzJXRTlGR2lHZGJOX2U4VEhKUVZZeWR6aVZWOE4zbzZDMFcwYklvMHVrS0hSMkV3andybm82eEkyWDdjTnhaeWE1dUZsc0wwblZDeG5ZSk9RWTFYNFFHSFBzNlNSVEhQYy13Y2EzWlFTUEJjSHM5a3FkcC16Si11ZU56ZHFUbzNWSUQ4ZG45VkxyMEg2T3U5MEg0?oc=5",
-   "published": "2026-12-22T11:10+00:00"
+   "published": "2026-12-22T17:08+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "Gold price could hit $5,500 by early 2028, backed by softer dollar, lower energy costs: Peter McGuire - CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR0lwQXplZEZpUXhBYjR2SWxia1hHbVA1a3I3Y0lESElTNEZLUkNRNXlSMGhfV1NRMTN4aWEyLTBUWTh3a0tvM0E0aDVFZ0ZCNFNLRDItcjNJaDBlQnhRQnZJTVZ2a2FXdGNmUW5WQjBWanNDYWFrckpoV3BXU2w0SkQ1NWVFa1VjWVZuVWFkdGJPcWVMWkZPV1BPWlYxV1doT2dDaVNEaDNBNGdIX0F1SXB6cUE1bS0yZFluT3dmb00ybHk0Y3RndE5ZR0dTdWpMSWdvb0VsRWtoZzZsMkF1OFhzV2RLYklXMFlWa2hHWkPSAfYBQVVfeXFMTmJXM2tLQmVSc09pYU8zeGsybVdkNUlRaW5xdU5jejJEWGZwUkNOaVhQaG43d0ZSaU5DTE54SzZnUWgzYXlkLWZzVkZGWkdydE9fcjd5VTZoWHVlRGkxRzVzSFl2S3BIdUlxbGhIZ0pWb2tUWmEwNkQ0MjRQZzdVWVJBVVpGV0MtLTlSVTA2OU9VNjlKZ21GT3V4RGlCemZRUE02Tkp5Z01oUXZhbDU0NGRZbjVUY3puT2ZJWWhqX2dMTVNwbF9nOURNdnRvQUhMYUJpb3NCTzc0dnA3UEIyT3l4cUljSU5oTmZXQl9RU1pvUEFrb25B?oc=5",
-   "published": "2026-12-22T10:48+00:00"
+   "title": "The Hidden Tax Trap of Precious Metals Investing You Need To Know - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWkhvYk5yd2lhLVpOUGxFZ2duUWEzX2I5cmRlV0JxMldTTy1XbmR6TVhrbFptQTRDbEJnakQ0S28zejBYLXdJUGRlZjc0bGRBc056WFJPcnZDd0FsMWRFNXJmQjZHNFo2cnhtMkpUQlRnYlRrZDB2Z01VQWZ2dHNaemlCUVRjOVFTSE1CUUJubi04QVZuaG5FajQ5T1pLRjkzajA0?oc=5",
+   "published": "2026-12-22T17:00+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "TRU Precious Metals Climbs with Newfoundland Gold Exploration in Focus - kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkZoeGg0UG9SMVBPUmtrWFliekNWOFZNYV80WlRVQkNjX2RGWGxRd0ZuWlpPZlpVdkZTRnlaWERtdERqWUJGcnVmdHBHR3BNN2l3RFdvRHVSbTh3bXppeUVsbmVjWEx1Y0Y2UWxWOW1iWTRsSS03aEdFZ1NOSDROeVpKX1RLdnp3R25JUmNkQUVWaGlacV9HQm01R2xDdVlLYVNV?oc=5",
-   "published": "2026-12-22T10:16+00:00"
+   "title": "Gold price drops by Rs5,900 to Rs381,636 per tola in Pakistan - The Nation (Pakistan )",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlZ6Xy1ra3k3bFF3WFk1RkFfX2x2dW9BTHFMekYwMFZfSVZNcGJtOUQ4cXhqLXY5dGRJZzhjYmNudThaeXlPMl9ZVHJOUS05WVl4dnh2MHRZNGJRSWJZdHE0ZTVMc0lFYTBIVTkybE9tLWNqS0VMUnNEcGFKa09CZnpkdkswdXEyMFk1eFJxa3o1RnZM?oc=5",
+   "published": "2026-12-22T17:00+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "Silver price today: falls on December 22 - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM2xhVF83QjhkRTgyVFBqNzA1OGg0eVFSSlBKaWJnZlZiaERIWlJKSmMwTVhXTnlqSGtwZnVHcldBeTluNUd3cDlwbDZYVnJZRDVLSUpxSW9zbi1XbHduZTAya1BzMzJyZWFyVWVPTzRxdlNKaHZmMUtrTG9xdlZrZnJqaXFmUTZWcmg3TW1PbEo5Y3BEV3BUanlTUEFxMUtzMy1B?oc=5",
-   "published": "2026-12-22T09:30+00:00"
+   "title": "Gold price falls - New Age BD",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZaUFtZG9KdFlTMmhaSjZvZU5WdVlLdnV5NG51X181aFJTaGI4U3NWbUM3MWZPUGxUTDk3TzJXYVBSZ1J3azVNVm5pQ1h4RjgxUFAwVUtWa1dSRUNYTXRtb2pxV1dKeURCOGR6ZENR?oc=5",
+   "published": "2026-12-22T16:52+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "INDSUTRY OPINION: Gold price drivers and when to restock - Retail Jeweller",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOb09oZVVjaE9lRkd2Zk0yUzd2b1kzR1JPVmZxSzVmckNKM1RZV0tUZDNOQy12NFFmejM4Q3ZTcjdaOWEySVZkM3FPeWE4WVk4ME9vMmlOVHRxMGZzSEl4SnB1cnRHNFVSSm5LOGtveF9TRzFtelFnalBzU1YwQjl5MFpLa2czLXVWbUxCcDBseVNvQms0cmQ3YjRZODhRMFpQR1Z3UWdfVFpMTzFsMmZnUEw4Rl9qaUhqYnAwR0dlUEZqWUpoUGREdjRpem1TcTljQk02OHdjOA?oc=5",
-   "published": "2026-12-22T09:26+00:00"
+   "title": "Gold Price Forecast 2027 \u2013 Why UBS Sees 39% Upside Despite This Year\u2019s Sell-Off - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0dxaVNWLUoyQmh6bGtvVjJmMDV6U0tTUXRzTDloQ0hOUGJVODRfUkw4SkdCdGlGOTVPNkZVbFBNd1Mzdk5TeVctUTZpOWJURnJmRmMySjJSdGRWSXdJaGhsZ1RHZ19MYkRwTlh6T1ZzZ1hHYW0tSU5ybEhZSzBMRWYyZ0pJdndBZWhBSFBKUDFVaV9TMlF4MTMzT2xHdmtLQm84LTJYa3g?oc=5",
+   "published": "2026-12-22T16:37+00:00"
   },
   {
    "source": "GoogleNews-Metals",
-   "title": "Silver Rate Today 22 Dec 2026 - Live Silver Prices Per 10gm & kg - Kotak Neo",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yOXc0eDJ0bDA2M2YxREVtaUl5bEZnSUFPeVNFci1tcFgtUEZZb3hZdlFpRU1JMnh2ejBseTdHaGJXd3pucV9qOUdfbC1HMTA?oc=5",
-   "published": "2026-12-22T08:46+00:00"
+   "title": "Wheaton Precious Metals Corp. (TSX:WPM): Canada's miners confront a pivotal metals-market test - kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjNOQVpLUkFlXzA2WXRuU29OdVZEMUlKNU9OQkJ2SnJJWDFZRHkwTTMxeXAxMHRzeThVaUMxSUJ3c2xEVW1HN19fX1hrNWZZRUp4bVhjcEdNOS1jdXp6WjZTeUxHNHdZYmpEWDlXSGNwMUZQX1l4SkRVLUhIX3p5OUFpUlVpRi1oaGkxeEdEX0VTQktkSlBadDB3RkVaanlZczdpdnM5T1VxMU1ESUctNUhHRFVqWUxDLUI4?oc=5",
+   "published": "2026-12-22T16:30+00:00"
   }
  ]
 }
