@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOF + EMA Morning Brief — Wednesday, December 23, 2026</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;padding:0 16px 40px;line-height:1.5;color:#111;background:#fff}
+  header{padding:18px 0 12px;border-bottom:2px solid #111}
+  header h1{font-size:1.35rem;margin:0 0 2px}
+  header .date{color:#555;font-size:.9rem}
+  header .funds{font-size:.8rem;color:#888;margin-top:4px}
+  .scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+  .tile{border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#fafafa}
+  .tile .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:2px}
+  .tile .value{font-size:1.05rem;font-weight:700}
+  .tile .chg{font-size:.85rem;font-weight:600}
+  .up{color:#0a7d2c}
+  .down{color:#c8102e}
+  .neutral{color:#a67c00}
+  .note{font-size:.78rem;color:#888;margin:4px 0 0}
+  section{margin:26px 0}
+  h2{font-size:1.05rem;border-left:4px solid #111;padding-left:8px;margin-bottom:12px}
+  h2.gold{border-left-color:#b8860b}
+  .section-sub{font-size:.8rem;color:#888;margin:-8px 0 14px 12px}
+  .headline{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #eee}
+  .headline:last-child{border-bottom:none}
+  .headline .top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;color:#888;font-weight:600}
+  .sentiment{font-size:.95rem}
+  .headline a.title{font-weight:700;color:#0b3d91;text-decoration:none;font-size:1rem}
+  .headline a.title:visited{color:#0b3d91}
+  .must a.title{font-size:1.06rem}
+  .why{font-size:.9rem;color:#444;margin-top:4px}
+  .when{font-size:.75rem;color:#999;margin-top:3px;font-style:italic}
+  .chart-box{border:1px solid #ddd;border-radius:8px;padding:16px;background:#fafafa}
+  .chart-box svg{width:100%;height:auto;display:block}
+  .chart-cap{font-size:.82rem;color:#444;margin-top:10px}
+  .datawarn{font-size:.78rem;color:#a67c00;background:#fff8e6;border:1px solid #f0d999;border-radius:8px;padding:8px 12px;margin:10px 0}
+  footer{margin-top:30px;padding-top:14px;border-top:1px solid #ddd;font-size:.78rem;color:#888;text-align:center}
+  @media (prefers-color-scheme: dark){
+    body{background:#0f1115;color:#e8e8e8}
+    header{border-bottom-color:#e8e8e8}
+    header .date{color:#9aa0a6}
+    header .funds{color:#777}
+    .tile{background:#181b20;border-color:#2a2e35}
+    .tile .label{color:#9aa0a6}
+    .up{color:#3ddc73}
+    .down{color:#ff6b6b}
+    .neutral{color:#e0b84c}
+    .note{color:#777}
+    h2{border-left-color:#e8e8e8}
+    h2.gold{border-left-color:#d4af37}
+    .section-sub{color:#777}
+    .headline{border-bottom-color:#2a2e35}
+    .tag{color:#9aa0a6}
+    .headline a.title{color:#7aa7ff}
+    .headline a.title:visited{color:#7aa7ff}
+    .why{color:#c2c6cc}
+    .when{color:#777}
+    .chart-box{background:#181b20;border-color:#2a2e35}
+    .chart-cap{color:#c2c6cc}
+    .datawarn{background:#2a2410;border-color:#5a4a1a;color:#e0b84c}
+    footer{border-top-color:#2a2e35;color:#777}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Morning Brief</h1>
+  <div class="date">Wednesday, December 23, 2026 &middot; news window Tue 8:00am ET to Wed ~8:15am ET &middot; <b>BTC ripped +4.6% to $47,273 (briefly above $49k) on a short squeeze tied to Anthropic's Claude review of Bitcoin's quantum-defense proposal, and MSTR closed +6.1%. Sentiment didn't follow: Fear &amp; Greed fell to 10, ETFs still bled $77M Tuesday, and Deribit basis deepened to -4.8%. Gold is pinned at $3,600 after a third straight loss, silver is up 1.1% to $41.31, and GDX roughly held. The 10-year is at 5.02%. November PCE and Q3 GDP print at 8:30am ET, right after this lands. That print decides both books today.</b></div>
+  <div class="funds">Bitcoin Opportunity Fund (BOF) &amp; Equity Management Associates (EMA) — sound-money desk</div>
+</header>
+
+<div class="datawarn"><b>Data note:</b> prefetch landed 8:12am ET Wed (session-dispatched). Spot, F&amp;G, metals, basis and hashrate are from 8:12am ET. Gold and silver % changes are vs yesterday's 8:01am ET prefetch ($3,574 / $40.86). The FRED 10Y fetch timed out again, so the 10Y comes from WebSearch (CNBC / Bloomberg / Trading Economics, early AM). CoinDesk and Google News bitcoin feeds returned 429. The Farside table came back as page script, so ETF flows are Farside figures via Coinpaper / CryptoSlate. <b>Unavailable:</b> DXY (no dated Wed quote found; ~106 Tue), IBIT's Tuesday inflow size, SIL's Tuesday move, funding rates and liquidation totals. GDX sources conflict on Tuesday's sign. Freshness: China's draft expansion of its mining ban (rigs and pools, comments to Jan 21) is <i>held back</i> because outlets disagree on whether it posted Dec 21 or Dec 22, and we can't confirm it landed in-window. Watch items: no in-window news on the CLARITY Act, the Strategic Bitcoin Reserve, the MSCI decision, Lavras or SilverTiger. Lion One's Majestic Gold Tuvatu JV is due to close "on or about" today, but there's no closing release as of 8:15am ET.</div>
+
+<div class="scoreboard">
+  <div class="tile"><div class="label">BTC/USD</div><div class="value">$47,273</div><div class="chg up">+4.6% 24h</div><div class="note">CoinGecko, 8:12am ET. Spiked above $49k late Tue, then pared. Yesterday 8am: $45,194. Dec 16 low: $42,450. Still ~48% below the end of 2025</div></div>
+  <div class="tile"><div class="label">ETH/USD &middot; Fear &amp; Greed</div><div class="value">$1,523 &middot; 10</div><div class="chg down">ETH +4.1% 24h &middot; F&amp;G 10 (from 12), Extreme Fear</div><div class="note">CoinGecko / alternative.me, 8:12am ET. Sentiment fell to a new low <i>on</i> a +4.6% day, so traders read the rally as short covering, not new demand</div></div>
+  <div class="tile"><div class="label">Gold / Silver spot</div><div class="value">$3,601 / $41.31</div><div class="chg neutral">Gold +0.8% &middot; silver +1.1% vs Tue 8am</div><div class="note">Data file, 8:12am ET. Flat vs Tuesday's settle ($3,599.32, -0.53%, the third straight down day). Gold/silver ratio 87.2 (87.5 Tue). PAXG cross-check $3,580</div></div>
+  <div class="tile"><div class="label">GDX (EMA benchmark)</div><div class="value">$76.18</div><div class="chg neutral">~-0.4% Tue vs gold -0.5%</div><div class="note">Tuesday close (StockAnalysis). Our calc vs Monday's $76.47 is -0.4%. Yahoo shows -0.5%, StockAnalysis +0.2%. GDXJ $92.67 (-0.7%). Miners are tracking the metal, with no leverage either way</div></div>
+  <div class="tile"><div class="label">Deribit basis (ann.)</div><div class="value">-4.8% (1-Jan) / -1.4% (8-Jan)</div><div class="chg down">Deeper backwardation (from -3.4% / -1.4%)</div><div class="note">Data file, 8:12am ET. A +4.6% spot day with the front future slipping <i>further</i> below spot means the move came from spot buying and short covering, not new leveraged longs. For futures-held exposure the roll still pays. ~$9.9B of BTC options expire Dec 25</div></div>
+  <div class="tile"><div class="label">Spot ETF net flow</div><div class="value">Tue -$77.3M</div><div class="chg down">BITB -$45M &middot; ARKB -$30.5M &middot; IBIT small inflow</div><div class="note">Farside via Coinpaper / CryptoSlate. Outflows in 8 of the last 9 sessions. Dec to date ~-$2.0B (our sum). YTD ~-$7.7B: on track for the first net-outflow year</div></div>
+  <div class="tile"><div class="label">Macro (pre-market)</div><div class="value">Dow fut +0.3% &middot; S&amp;P / NQ ~flat</div><div class="chg neutral">10Y 5.02% &middot; DXY unavailable</div><div class="note">Yahoo Finance / GazeWire, 5:30am ET. FXStreet's European-session read: Dow +0.15%, S&amp;P +0.09%, NQ -0.03%. 10Y 5.017% (CNBC, ~5am ET). Jan hike odds ~83% (CME FedWatch). PCE and GDP at 8:30am ET. Early close Thu, shut Fri</div></div>
+  <div class="tile"><div class="label">Network / miners</div><div class="value">863 EH/s &middot; diff 134.68T</div><div class="chg neutral">-0.2% vs Tue; -13.2% from Dec 15 peak (995)</div><div class="note">Data file. Hashprice ~$22/PH/day (our estimate, subsidy only, at difficulty-implied hashrate), up ~5% with price but still near record lows. Final 2026 retarget due ~Dec 23-26, and a cut is likely given hashrate is running ~10% below what difficulty implies</div></div>
+</div>
+
+<section>
+<h2>MUST-READ</h2>
+
+<div class="headline must">
+  <div class="top"><span class="tag">Macro liquidity &amp; debasement</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html">10-year sits at 5.02% into this morning's 8:30am PCE and Q3 GDP; consensus sees core PCE stuck at 3.3% with ~83% odds of a January hike</a>
+  <div class="why"><b>Why it matters to both funds:</b> this is the last major data point of 2026, and it lands into a holiday-thin tape (early close Thursday, shut Friday), so the move will be outsized. Consensus is headline ~3.7% y/y and core ~3.3% (unchanged from October's 3.8% / 3.3%). Transmission: a hot core print locks in the January hike and pushes the 10-year further above 5%. That lifts real yields, which hits gold directly, and tightens the dollar liquidity BTC has been trading on. A soft print is the relief case. Gold has the most room because it's been sold three days straight into the print, and miners would get operating leverage on any bounce. BTC already squeezed on non-macro news overnight, so it has less room. Quotable: <i>"Core inflation has been stuck at 3.3% for months, the Fed is hiking into a 5% ten-year, and gold is still at $3,600. The market is telling you it doesn't believe the Fed can hold real rates here."</i></div>
+  <div class="when">CNBC 5:06am ET; Bloomberg / Trading Economics early AM; consensus via Kaohoon and CNBC live blog</div>
+</div>
+
+<div class="headline must">
+  <div class="top"><span class="tag">Market &amp; flows</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000">BTC squeezes above $49K after Anthropic's Claude publishes notes reviewing Bitcoin's quantum-defense proposal, then pares to $47.3K</a>
+  <div class="why"><b>Why it matters to BOF:</b> quantum risk has been one of the Q4 overhangs on BTC, and this is the first time a credible third-party review moved price the other way. Anthropic posted 222 Claude-authored cryptography notes, including a review of the Dec 7 Poinsot et al. quantum-resistant backup-signature proposal. Read the details, not the headline: CoinDesk reports the review found <i>gaps</i>, since wallets could comply without giving users a working quantum backup, and fee and payment-channel complications remain. Nothing is adopted. The tape backs that reading: F&amp;G fell to 10, basis deepened to -4.8% and ETFs still sold. This was shorts covering into a $9.9B Christmas expiry, not new allocators. Zcash jumped 19-25%, so the market is now paying for post-quantum narratives. Don't chase. Use strength to rebalance, and keep pressing custodians on post-quantum roadmaps.</div>
+  <div class="when">Bitcoin Magazine 5:11pm ET Tue; The Block 4:25pm ET Tue; Cointelegraph 4:38am ET; CoinDesk overnight</div>
+</div>
+
+<div class="headline must">
+  <div class="top"><span class="tag">Market &amp; flows</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://coinpaper.com/41130/bitcoin-et-fs-extend-outflow-streak-as-investors-withdraw-77-million">Spot BTC ETFs shed another $77.3M Tuesday, led by Bitwise's BITB (-$45M) and ARK's ARKB (-$30.5M), even as IBIT took in cash</a>
+  <div class="why"><b>Why it matters to BOF:</b> the bleed slowed from Monday's $216.6M, and the mix changed: IBIT turned to small inflows while the second-tier issuers led the selling. That looks like consolidation into the cheapest, most liquid wrapper, not a broad exit. Still, it's 8 outflow days of the last 9, December is ~-$2.0B, and YTD is ~-$7.7B (Farside, our sum), so 2026 is set to be the wrappers' first net-outflow year. That's the line allocators will quote in January. Read Tuesday's late squeeze to $49k against this: it happened <i>after</i> the ETF window and without the ETF bid. Tonight's print shows whether the advisor channel buys the bounce. If it doesn't, expect the move to fade into the Dec 25 expiry.</div>
+  <div class="when">Farside data for Tuesday, reported overnight (Coinpaper, CryptoSlate)</div>
+</div>
+</section>
+
+<section>
+<h2 class="gold">GOLD &amp; SILVER</h2>
+<div class="section-sub">For EMA: miner equities first</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Miners · Financing / streams</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://finance.yahoo.com/markets/stocks/articles/mako-mining-enters-gold-purchase-223000625.html">Mako Mining signs a C$403M, 20-year gold stream with Sailfish Royalty and takes 70M Sailfish shares at C$5.76</a>
+  <div class="why"><b>Why it matters to EMA:</b> a producer is explicitly arbitraging the gap between royalty-company and operator cost of capital, the gap that has kept producer multiples depressed in 2026. Sailfish pays a large upfront sum for ounces at ~25% of the LBMA PM fix (per the September LOI). Mako recycles part of it into Sailfish equity and keeps exposure to the royalty multiple. Deliveries start Mar 1, 2027. It's non-arm's-length, so check the final terms against the September LOI. For junior and mid-tier holders, it's a template for non-dilutive capital at $3,600 gold while equity markets stay shut to small miners. Expect copycats, and watch for counterparty and related-party discounts.</div>
+  <div class="when">Company release, 5:30pm ET Tue (Yahoo Finance / SEC 6-K)</div>
+</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Metal price driver</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039">Gold pins $3,600 into PCE after settling $3,599.32 Tuesday, its third straight loss and ~5% below the Dec 9 hike-day close</a>
+  <div class="why"><b>Why it matters to EMA:</b> gold has dropped from $3,801.80 to $3,600 since the Dec 9 hike, but GDX has only tracked it (-0.4% vs -0.5% Tuesday), with no extra downside. That's constructive for miner equities: the market isn't pricing margin compression yet at $3,600. Cited levels are $3,565-3,582 support and $3,625-3,635 resistance (FXStreet/TMGM). A break below $3,565 on a hot PCE is the risk to the Q4 price decks producers will set in January. Gold is down ~20% y/y (Trading Economics), so those decks are going to be cut. Position for guidance resets in mid-January rather than for today's print alone.</div>
+  <div class="when">Reuters 10:42pm ET Tue (via FXStreet / TMGM, 5:39am ET)</div>
+</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Silver</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb0pMSTJXQUVTdkhabm5KUlFNUkxMVGN1SUIwUEZoN3B1RjJjdVlWQnhVMTczcG80SWpIRHBaVXFKbFp3RldRc0hxel8zQTZVV0NncnoyUXJUcmJvMFo3ME5iVFRHajV5NmlxdVJkREw0MmFSTndRckhPT01YREtEU3pabzR4c1h2NFRPTWFzQlFFbjRjTXV4c1FHMzg2ai01a1JOMmlxVmVwNGhQaGVISjZkUElidWY5M3FlS1o4enlqNnpTODhWRnl5X2FGNjQ0ajdfMjVjbWRSQ0ZkOVJMcGFiLVhPdk9GWl9B?oc=5">Silver ticks up to $41.31 but is still down 39.5% from a year ago, and sits near 14-month lows going into PCE</a>
+  <div class="why"><b>Why it matters to EMA:</b> silver has fallen roughly twice as far as gold year-over-year (-39.5% vs ~-20%), and the gold/silver ratio is pinned near 87. That's the late-tightening pattern where the high-beta metal over-corrects. For silver juniors and developers (SilverTiger is in the book), $41 squeezes study economics and financing windows far more than $3,600 squeezes gold producers. This morning's +1.1% is a pre-data bounce, not a trend change. The setup is asymmetric: a soft PCE and a peak in real yields historically turn silver and the silver miners first. Hold or add to quality silver developers on weakness rather than chasing producers.</div>
+  <div class="when">Yahoo Finance 7:37am ET; spot from morningtext prefetch 8:12am ET</div>
+</div>
+</section>
+
+<section>
+<h2>FYI</h2>
+
+<div class="headline">
+  <div class="top"><span class="tag">Institutional &amp; corporate</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://www.benzinga.com/trading-ideas/movers/26/12/64378442/strategy-stock-rises-with-bitcoin-what-to-know">Strategy (MSTR) closes +6.1% at $61.51 and adds another 6.4% after hours to $65.47 on the BTC squeeze</a>
+  <div class="why"><b>Why it matters to BOF:</b> ~94% of the gain came after 3:24pm ET, so it was pure BTC beta. MSTR's 855,000 BTC carry a $75,340 average cost, ~37% underwater at today's price. Each bounce reopens the question of whether Strategy restarts common-stock ATM issuance near 1.0x mNAV. Issuance would cap the stock, but more BTC buying would help spot. Sub-scale treasury companies (see yesterday's Bitmax liquidation) don't have that option, so a squeeze that lifts MSTR without lifting ETF flows widens the gap between the leader and the distressed tier BOF hunts in.</div>
+  <div class="when">Benzinga, after the Tue close and overnight session</div>
+</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Regulation &amp; policy</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632">"No-fail mission": US lawmakers press financial and crypto firms on quantum readiness</a>
+  <div class="why"><b>Why it matters to BOF:</b> quantum preparedness is moving from dev forums into Congressional oversight. Custodians, ETF issuers and exchanges will face disclosure requests on post-quantum migration plans. That's a mild positive for BTC in the long run, because forced roadmaps reduce tail risk, but it's an operational to-do now: expect LP due-diligence questionnaires to add quantum sections. Stacks has also moved its post-quantum upgrade target up to Q1 2027 (Cointelegraph, 8:32am ET Tue).</div>
+  <div class="when">The Block 2:31am ET</div>
+</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Market &amp; flows</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k">"Leverage has not left the market" as BTC chops near $45K, hours before the squeeze; ~$9.9B of options expire Dec 25</a>
+  <div class="why"><b>Why it matters to BOF:</b> Tuesday's analysts flagged open interest that never flushed. The late move above $49k was that leverage unwinding on the short side, which is why basis went <i>more</i> negative (-4.8%) as spot rallied. With $9.9B expiring on Christmas Day in thin holiday liquidity, expect pinning and whipsaws around big strikes. If you're hedging, the backwardated futures make shorting the front expensive in carry terms. Options are the cleaner tool through the expiry.</div>
+  <div class="when">Decrypt 10:18am ET Tue; Binance Square expiry note, Tue</div>
+</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Regulation &amp; policy</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593">CFTC sues California and AG Rob Bonta, arguing that a state crackdown on Kalshi could "spark a liquidity crisis"</a>
+  <div class="why"><b>Why it matters to BOF:</b> the federal regulator is litigating for exclusive jurisdiction over CFTC-registered markets against a state. That's the same federal-preemption fight the CLARITY Act is meant to settle for digital commodities. A CFTC win strengthens the federal-only regime that BTC derivatives venues and portfolio companies operating across states depend on. Watch for spillover into state money-transmitter actions against crypto firms.</div>
+  <div class="when">The Block 11:23am ET Tue</div>
+</div>
+
+<div class="headline">
+  <div class="top"><span class="tag">Ecosystem deal flow</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc">Circle backs Variational with $300 million as Omni moves to Circle's Arc chain</a>
+  <div class="why"><b>Why it matters to BOF:</b> stablecoin issuers are flush from 5% T-bill float and are now the deepest-pocketed strategic investors in crypto. They're deploying balance sheet into trading infrastructure while BTC-native equity funding is scarce. For BOF's private deal pipeline, that sets the valuation competition: in infra rounds, expect stablecoin issuers (not VCs) as the price-setting co-investors, and position BTC-specific deals around what they won't fund.</div>
+  <div class="when">The Block 10:07am ET Tue</div>
+</div>
+</section>
+
+<section>
+<h2>Chart of the day</h2>
+<div class="chart-box">
+<svg viewBox="0 0 670 250" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" role="img" aria-label="Deribit nearest dated BTC future annualized basis, Dec 12-23, 2026"><line x1="50" x2="640" y1="40.0" y2="40.0" stroke="#888" stroke-opacity="0.25"/><text x="44" y="44.0" text-anchor="end" fill="#888">+8%</text><line x1="50" x2="640" y1="77.8" y2="77.8" stroke="#888" stroke-opacity="0.25"/><text x="44" y="81.8" text-anchor="end" fill="#888">+4%</text><line x1="50" x2="640" y1="115.6" y2="115.6" stroke="#888" stroke-opacity="0.7"/><text x="44" y="119.6" text-anchor="end" fill="#888">0%</text><line x1="50" x2="640" y1="153.3" y2="153.3" stroke="#888" stroke-opacity="0.25"/><text x="44" y="157.3" text-anchor="end" fill="#888">-4%</text><line x1="50" x2="640" y1="191.1" y2="191.1" stroke="#888" stroke-opacity="0.25"/><text x="44" y="195.1" text-anchor="end" fill="#888">-8%</text><rect x="59.3" y="115.6" width="30.5" height="41.6" fill="#c8102e" fill-opacity="0.75"/><text x="74.6" y="171.1" text-anchor="middle" fill="#888" font-size="10.5">-4.4</text><text x="74.6" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/12</text><rect x="108.5" y="115.6" width="30.5" height="3.8" fill="#c8102e" fill-opacity="0.75"/><text x="123.8" y="133.3" text-anchor="middle" fill="#888" font-size="10.5">-0.4</text><text x="123.8" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/13</text><rect x="157.7" y="91.0" width="30.5" height="24.6" fill="#0a7d2c" fill-opacity="0.75"/><text x="172.9" y="86.0" text-anchor="middle" fill="#888" font-size="10.5">+2.6</text><text x="172.9" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/14</text><rect x="206.8" y="108.9" width="30.5" height="6.6" fill="#0a7d2c" fill-opacity="0.75"/><text x="222.1" y="103.9" text-anchor="middle" fill="#888" font-size="10.5">+0.7</text><text x="222.1" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/15</text><rect x="256.0" y="115.6" width="30.5" height="82.2" fill="#c8102e" fill-opacity="0.75"/><text x="271.2" y="211.7" text-anchor="middle" fill="#888" font-size="10.5">-8.7</text><text x="271.2" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/16</text><rect x="305.2" y="95.7" width="30.5" height="19.8" fill="#0a7d2c" fill-opacity="0.75"/><text x="320.4" y="90.7" text-anchor="middle" fill="#888" font-size="10.5">+2.1</text><text x="320.4" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/17</text><rect x="354.3" y="115.6" width="30.5" height="29.3" fill="#c8102e" fill-opacity="0.75"/><text x="369.6" y="158.8" text-anchor="middle" fill="#888" font-size="10.5">-3.1</text><text x="369.6" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/18</text><rect x="403.5" y="87.2" width="30.5" height="28.3" fill="#0a7d2c" fill-opacity="0.75"/><text x="418.8" y="82.2" text-anchor="middle" fill="#888" font-size="10.5">+3.0</text><text x="418.8" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/19</text><rect x="452.7" y="102.8" width="30.5" height="12.8" fill="#0a7d2c" fill-opacity="0.75"/><text x="467.9" y="97.8" text-anchor="middle" fill="#888" font-size="10.5">+1.4</text><text x="467.9" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/20</text><rect x="501.8" y="57.0" width="30.5" height="58.6" fill="#0a7d2c" fill-opacity="0.75"/><text x="517.1" y="52.0" text-anchor="middle" fill="#888" font-size="10.5">+6.2</text><text x="517.1" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/21</text><rect x="551.0" y="115.6" width="30.5" height="32.1" fill="#c8102e" fill-opacity="0.75"/><text x="566.2" y="161.7" text-anchor="middle" fill="#888" font-size="10.5">-3.4</text><text x="566.2" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/22</text><rect x="600.2" y="115.6" width="30.5" height="45.0" fill="#c8102e" fill-opacity="1"/><text x="615.4" y="174.6" text-anchor="middle" fill="#888" font-size="10.5">-4.8</text><text x="615.4" y="242" text-anchor="middle" fill="#888" font-size="10.5">12/23</text><text x="50" y="18" fill="#888">Nearest Deribit dated BTC future, annualized basis vs spot (morning snapshot)</text></svg>
+<div class="chart-cap"><b>Basis tells you who's buying. Today it says the +4.6% rally is not leveraged demand.</b> The nearest Deribit dated future has swung from +6.2% annualized on Monday to -4.8% this morning, its deepest backwardation since the Dec 16 flush (-8.7%). In a demand-driven rally, futures run <i>ahead</i> of spot, basis goes positive and the cash-and-carry trade feeds ETF creations. Instead, spot squeezed while futures sold off further against it. That's shorts covering into the $9.9B Christmas expiry, with no new longs paying up. Through the expiry, treat strength as a selling or rebalancing window, not a breakout, until basis turns positive again. For BOF's futures-held exposure, the roll currently earns carry. Source: morningtext prefetch (Deribit dated futures vs spot), first morning snapshot each day, Dec 12-23. The front contract rolls from 25-Dec to 1-Jan on Dec 20.</div>
+</div>
+</section>
+
+<footer>
+  Generated Wednesday, December 23, 2026, ~8:20am ET &middot; morningtext for Bitcoin Opportunity Fund &amp; Equity Management Associates &middot; <a href="../index.html" style="color:inherit">Archive</a>
+</footer>
+</body>
+</html>
