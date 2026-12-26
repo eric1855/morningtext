@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOF + EMA Morning Brief — Saturday, December 26, 2026</title>
+<style>
+  :root{color-scheme:light dark}
+  *{box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;max-width:640px;margin:0 auto;padding:0 16px 40px;line-height:1.5;color:#111;background:#fff}
+  header{padding:18px 0 12px;border-bottom:2px solid #111}
+  header h1{font-size:1.35rem;margin:0 0 2px}
+  header .date{color:#555;font-size:.9rem}
+  header .funds{font-size:.8rem;color:#888;margin-top:4px}
+  .scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:16px 0}
+  .tile{border:1px solid #ddd;border-radius:8px;padding:10px 12px;background:#fafafa}
+  .tile .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:2px}
+  .tile .value{font-size:1.05rem;font-weight:700}
+  .tile .chg{font-size:.85rem;font-weight:600}
+  .up{color:#0a7d2c}
+  .down{color:#c8102e}
+  .neutral{color:#a67c00}
+  .note{font-size:.78rem;color:#888;margin:4px 0 0}
+  section{margin:26px 0}
+  h2{font-size:1.05rem;border-left:4px solid #111;padding-left:8px;margin-bottom:12px}
+  h2.gold{border-left-color:#b8860b}
+  .section-sub{font-size:.8rem;color:#888;margin:-8px 0 14px 12px}
+  .headline{margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid #eee}
+  .headline:last-child{border-bottom:none}
+  .headline .top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.03em;color:#888;font-weight:600}
+  .sentiment{font-size:.95rem}
+  .headline a.title{font-weight:700;color:#0b3d91;text-decoration:none;font-size:1rem}
+  .headline a.title:visited{color:#0b3d91}
+  .must a.title{font-size:1.06rem}
+  .why{font-size:.9rem;color:#444;margin-top:4px}
+  .when{font-size:.75rem;color:#999;margin-top:3px;font-style:italic}
+  .chart-box{border:1px solid #ddd;border-radius:8px;padding:16px;background:#fafafa}
+  .chart-box svg{width:100%;height:auto;display:block}
+  .chart-cap{font-size:.82rem;color:#444;margin-top:10px}
+  .datawarn{font-size:.78rem;color:#a67c00;background:#fff8e6;border:1px solid #f0d999;border-radius:8px;padding:8px 12px;margin:10px 0}
+  footer{margin-top:30px;padding-top:14px;border-top:1px solid #ddd;font-size:.78rem;color:#888;text-align:center}
+  @media (prefers-color-scheme: dark){
+    body{background:#0f1115;color:#e8e8e8}
+    header{border-bottom-color:#e8e8e8}
+    header .date{color:#9aa0a6}
+    header .funds{color:#777}
+    .tile{background:#181b20;border-color:#2a2e35}
+    .tile .label{color:#9aa0a6}
+    .up{color:#3ddc73}
+    .down{color:#ff6b6b}
+    .neutral{color:#e0b84c}
+    .note{color:#777}
+    h2{border-left-color:#e8e8e8}
+    h2.gold{border-left-color:#d4af37}
+    .section-sub{color:#777}
+    .headline{border-bottom-color:#2a2e35}
+    .tag{color:#9aa0a6}
+    .headline a.title{color:#7aa7ff}
+    .headline a.title:visited{color:#7aa7ff}
+    .why{color:#c2c6cc}
+    .when{color:#777}
+    .chart-box{background:#181b20;border-color:#2a2e35}
+    .chart-cap{color:#c2c6cc}
+    .datawarn{background:#2a2410;border-color:#5a4a1a;color:#e0b84c}
+    footer{border-top-color:#2a2e35;color:#777}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Morning Brief</h1>
+  <div class="date">Saturday, December 26, 2026 &middot; news window Fri 8:00am ET to Sat ~8:30am ET &middot; <b>The Christmas push above $50K didn't hold: BTC is back at $49.2K (-2.0% 24h) after a $50,681 high. Deribit's discount to spot has turned back into a premium, so futures were never chasing the move. Coinbase confirmed a Christmas Day deposit-bug exploit (~$86M on-chain estimate; customer funds untouched). Gold holds $3,637 and silver $42.62 with no COMEX/LBMA session yesterday. BTIG says the dollar and real yields are losing momentum, a tactical call that includes GDX. Weekend: CME is closed and reopens Sun 6pm ET.</b></div>
+  <div class="funds">Bitcoin Opportunity Fund (BOF) &amp; Equity Management Associates (EMA) — sound-money desk</div>
+</header>
+
+<div class="datawarn"><b>Data note:</b> the prefetch landed at 8:01am ET Sat (session-dispatched). Spot, F&amp;G, metals, basis and hashrate are from 8:01am ET. The FRED 10Y fetch timed out again and the CoinDesk feed returned 429. The Farside ETF table came back as page script. US equity, bond, COMEX and ETF markets were all closed Fri for Christmas, so macro, GDX and ETF-flow figures are Thursday Dec 24 closes, as reported in yesterday's brief. LBMA and TSX/ASX/LSE are also closed today for Boxing Day, which means no miner-company news hit the window. Silver quotes disagree: the data file and Kitco base show $42.62, while one tracker printed $43.25 (+1.4%) at 3:42am ET in thin trade. We use the data file. Hashprice is our estimate (method in the miners item). Unavailable: SIL, aggregate funding rates, any Friday ETF flow (no session).<br><b>Freshness:</b> cut because they are pre-window or have no new development: China's NDRC mining-curb draft (Dec 22-23), Strategy's 1,500 BTC buy (Dec 21 8-K), Christmas Eve ETF inflows (covered yesterday), and the Christmas options expiry itself (covered yesterday). Year-end review pieces run only where they carry new data that matters to the book.<br><b>Watch items:</b> no in-window news on the CLARITY Act, the Strategic Bitcoin Reserve, the MSCI decision, Lion One, Lavras or SilverTiger. Lion One's Nebari Tranche 1 maturity is Dec 31, and the Majestic JV proceeds (closed Dec 23) were earmarked to repay it. We will flag a payoff confirmation when it prints.</div>
+
+<div class="scoreboard">
+  <div class="tile"><div class="label">BTC/USD</div><div class="value">$49,220</div><div class="chg down">-2.0% 24h &middot; +4.3% 7d</div><div class="note">CoinGecko, 8:01am ET. Christmas high $50,681 (Coinbase). Yesterday 8am: $50,253. Last Sat: $47,174. ~61% below the ~$126K ATH. Weekend: CME closed</div></div>
+  <div class="tile"><div class="label">ETH/USD &middot; Fear &amp; Greed</div><div class="value">$1,572 &middot; 15</div><div class="chg down">ETH -2.2% 24h &middot; F&amp;G 15 (unch.), Extreme Fear</div><div class="note">CoinGecko / alternative.me, 8:01am ET. Sentiment ignored the $50K tag entirely</div></div>
+  <div class="tile"><div class="label">Gold / Silver spot</div><div class="value">$3,637 / $42.62</div><div class="chg neutral">gold flat &middot; silver +0.3% vs Thu close</div><div class="note">Data file, 8:01am ET (PAXG $3,612). Versus Kitco Thu close of $3,635.80 / $42.50, with no COMEX/LBMA session Fri. Gold/silver ratio 85.3. Gold ~-15% YTD, silver ~-40%</div></div>
+  <div class="tile"><div class="label">GDX (EMA benchmark)</div><div class="value">$77.88</div><div class="chg up">+0.9% Thu (last session)</div><div class="note">No session Fri. GDXJ $94.89 (+0.7% Thu). GDX ~-9% YTD. Next print Mon Dec 28. SIL unavailable</div></div>
+  <div class="tile"><div class="label">Deribit basis (ann.)</div><div class="value">+13.6% (1-Jan) / +7.0% (8-Jan)</div><div class="chg neutral">Contango again (from -43.5% / -19.0%)</div><div class="note">Data file, 8:01am ET. Raw premium is ~0.2% on both contracts, versus a ~0.7% <i>discount</i> yesterday. The gap closed because spot fell, not because futures bid. Rolling futures-held exposure costs ~0.2% for 1-2 weeks: cheap, but no longer paid to roll</div></div>
+  <div class="tile"><div class="label">Spot ETF net flow</div><div class="value">No session Fri</div><div class="chg up">Last: Thu +$281.7M (FBTC +$140.8M, IBIT +$135.7M)</div><div class="note">SoSoValue. Calendar 2026 is still ~-$7.5B, the first losing year for the products (see FYI). Next print Mon. Liquidations were modest overnight; no large event found</div></div>
+  <div class="tile"><div class="label">Macro (Thu Dec 24 close)</div><div class="value">S&amp;P +0.71% &middot; Nasdaq +0.63%</div><div class="chg neutral">10Y 5.03% &middot; 2Y 4.86% &middot; DXY 106.07</div><div class="note">No futures or cash session since Thu; CME equity futures reopen Sun 6pm ET. S&amp;P 7,430.93. BTIG flags DXY 106-107 as resistance (see Gold &amp; Silver)</div></div>
+  <div class="tile"><div class="label">Network / miners</div><div class="value">853 EH/s &middot; diff 134.68T</div><div class="chg down">-14% from the Dec 15 peak (995)</div><div class="note">Data file. Difficulty implies ~964 EH/s, so blocks are coming ~11.3 min apart and a cut is due (Hashrate Index projected ~-3% as of Thu). Our hashprice estimate is ~$23/PH/day, near record lows</div></div>
+</div>
+
+<section>
+<h2>MUST-READ</h2>
+<div class="headline must">
+  <div class="top"><span class="tag">Market &amp; flows</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/"><b>BTC's Christmas climb above $50K fades: it's back near $49K after a $50,681 high. Deribit futures flip from a 0.7% discount back to a small premium</b></a>
+  <div class="why"><b>Why it matters to BOF:</b> FinanceFeeds had Coinbase spot at ~$48,900 at 1:55am ET. Coinglass shows a 24h range of ~$49.1K-$50.7K, and Glassnode puts resistance at ~$48.7K-$51K. Coinpedia's overnight read is that the recovery came on weak spot demand. Yesterday we argued the move was spot-led because futures sat below spot. That premise has now unwound: the discount closed because spot gave back ~2%, not because futures traders added longs. With F&amp;G stuck at 15 and no ETF session until Monday, $50K is a sell zone in thin holiday books, not a breakout. Positioning read: keep it tactical. Buyers of miner debt or treasury-company paper shouldn't price in a sustained $50K yet. The first real test is the CME reopen Sunday 6pm ET, with Friday's CME settlement as the gap reference.</div>
+  <div class="when">FinanceFeeds 1:55am ET Sat; Coinpedia 7:25am ET Sat; Cryptonomist/Coinglass Sat AM; basis from morningtext prefetch 8:01am ET</div>
+</div>
+<div class="headline must">
+  <div class="top"><span class="tag">Ecosystem / custody incident</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://sg.finance.yahoo.com/news/coinbase-confirms-exploit-173839114.html"><b>Coinbase confirms a Christmas Day exploit: a deposit-processing bug was used to take "a small amount" of corporate cash. Lookonchain estimates ~$85.6M; Coinbase says customer funds were untouched</b></a>
+  <div class="why"><b>Why it matters to BOF:</b> Coinbase's security chief said the bug was found Christmas morning, has been patched, and recovery efforts are under way. No incident report has been published, and Coinbase hasn't confirmed the on-chain estimate of $80-86M (Yahoo Finance; GBHackers; Network Security Magazine). Coinbase is the custodian behind most US spot BTC ETFs, including IBIT, so allocators and ETF boards will ask about the line between corporate wallets and custody wallets. Expect diligence questions next week. For ecosystem deal flow, a second major exchange incident in a year that already had the $6.3B Binance hack (TheBlock's year-end list) strengthens the case for multi-custodian setups and insurance-backed custody. That supports custody-infrastructure deal flow. COIN trades Monday.</div>
+  <div class="when">Exploit Christmas morning; Coinbase confirmation Fri afternoon ET (Dec 25); follow-ups overnight</div>
+</div>
+<div class="headline must">
+  <div class="top"><span class="tag">On-chain supply</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://en.bloomingbit.io/feed/news/127409"><b>Long-term holders are moving BTC at a record pace: CryptoQuant's 30d/365d Coin Days Destroyed ratio hits ~0.40, above FTX-collapse and China-ban levels</b></a>
+  <div class="why"><b>Why it matters to BOF:</b> CryptoQuant contributor Darkfost argues these are mostly custody and wallet-security migrations, not sales. Quantum-security worries have pushed old coins to new address types, and Strategy has said such upgrades should stay voluntary. The flags are still red: earlier this month LTHs were a record ~9.6% of exchange inflows, and ~99K BTC hit exchanges Dec 3-5, the biggest three-day LTH deposit since 2011. The supply overhang explains why each push into $50K meets sellers. Watch exchange-inflow data in the first week of January. If the migration reading is right, the overhang clears and the $48.7K-$51K ceiling becomes a floor.</div>
+  <div class="when">Bloomingbit 7:37am ET Sat (Darkfost / CryptoQuant)</div>
+</div>
+</section>
+
+<section>
+<h2 class="gold">GOLD &amp; SILVER</h2>
+<div class="section-sub">Exactly 3 in-window items. Miner-company news is absent because TSX, ASX, LSE and NYSE were closed Fri and TSX/ASX/LSE are closed today (Boxing Day)</div>
+<div class="headline">
+  <div class="top"><span class="tag">Miner equities / price drivers</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://uk.advfn.com/market-news/article/28178/precious-metals-could-extend-recovery-as-dollar-and-real-yields-lose-momentum-btig-says"><b>BTIG's Krinsky: the precious-metals recovery can extend as the dollar nears 106-107 resistance and real-yield momentum stalls. He sees near-term upside in GLD, SLV and GDX</b></a>
+  <div class="why"><b>Why it matters to EMA:</b> this is a sell-side technician naming GDX as the expression, not just bullion. It fits the tape: GDX beat gold ~3:1 in the last two sessions (+0.9% Thu against gold +0.3%). Krinsky's framing is tactical inside a bearish primary trend: gold is ~-15% YTD, GDX ~-9%, GDXJ ~-17%, and the 10Y sits at 5.03%. The trigger to watch is DXY at 106.07. A rejection at 106-107 is the catalyst, and it would help the bitcoin book too, since the BTC-DXY correlation has recently been positive. Juniors and drill stories need the miners' bounce to carry before financing windows reopen.</div>
+  <div class="when">ADVFN / Yahoo Finance UK, 6:20am ET Sat</div>
+</div>
+<div class="headline">
+  <div class="top"><span class="tag">Metal price</span><span class="sentiment">🟢</span></div>
+  <a class="title" href="https://www.riotimesonline.com/global-economy-briefing-december-26-2026"><b>Gold holds $3,637 through the Christmas break; silver firms to $42.6-43.3 in thin overseas trade, with the gold/silver ratio near 85</b></a>
+  <div class="why"><b>Why it matters to EMA:</b> the Rio Times Saturday briefing has gold +0.01% in holiday-thinned trade. Silver quotes run from $42.62 (our data file) to $43.25 (SD Bullion tracker, 3:42am ET). Bullion held its level while BTC gave back 2% over the same hours, so in this window the sound-money complex split in metals' favour. At a ratio of 85, silver (-40% YTD) is priced for pain. Any ratio compression has outsized leverage for primary-silver producers and developers like SilverTiger. With no LBMA fix until Monday, treat weekend prints as indicative only.</div>
+  <div class="when">Rio Times Sat AM briefing; SD Bullion 3:42am ET Sat; morningtext prefetch 8:01am ET</div>
+</div>
+<div class="headline">
+  <div class="top"><span class="tag">Physical demand</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFRtSExuUUxnZVVIQ09ibm95TUtQVDVzMnV0TFBZNmJGaDhTNTVaelRqSHNxQmZFNnM"><b>Pakistan's gold rate falls Rs1,000 per tola to Rs386,136 on Saturday; India's markets are shut and rates flat</b></a>
+  <div class="why"><b>Why it matters to EMA:</b> international spot is flat, so the markdown in a major South Asian retail market points to softer local premiums and physical demand into year-end (The Nation). India's rates were unchanged with bullion markets shut for the weekend (IBTimes India). This is a minor signal, but it agrees with the theme of 2026: western price discovery and central-bank buying (675t through Q3, per the WGC) carry the price, not retail. For producers, that means the margin story rests on the futures and ETF tape, which is closed until Monday.</div>
+  <div class="when">The Nation (Pakistan) 7:49am ET Sat; IBTimes India Sat AM</div>
+</div>
+</section>
+
+<section>
+<h2>FYI</h2>
+<div class="headline">
+  <div class="top"><span class="tag">Institutional / treasury cos</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765"><b>TheBlock's year-end tally on digital-asset treasuries: MARA, Ionic Digital and Empery sold some or all of their BTC; GameStop, FG Nexus and Sequans exited or pivoted; survivors are moving to yield</b></a>
+  <div class="why"><b>Why it matters to BOF:</b> listed companies held ~1.24M BTC in mid-December, and Strategy was -63% YTD (TheBlock). The 2027 test is whether holdings and revenue cover preferred dividends and cash needs. That is BOF's distressed-buyer setup: sub-1x mNAV names with fixed preferred costs are candidates for forced BTC sales, take-unders or M&amp;A. The same review lists "Strategy's BTC sales" among the year's 12 biggest stories, so the mNAV-to-sale playbook has been tested.</div>
+  <div class="when">TheBlock 10:01am ET Fri (Dec 25); companion "12 biggest stories" list 2:01pm ET Fri</div>
+</div>
+<div class="headline">
+  <div class="top"><span class="tag">Market &amp; flows</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNSXdLYUhscVZ1dllkdUJZVWIwbFowT0hyR3d0ajhKYzZTZDBieURTd1djU3BEekRUUTd"><b>Spot bitcoin ETFs head for their first losing year: ~$7.5B of 2026 net outflows, with cumulative net inflows down to ~$49B</b></a>
+  <div class="why"><b>Why it matters to BOF:</b> November was the worst month on record (~$5.4-6.2B, depending on source), and May-June included a record 13-day outflow streak (Bitcoin News; Bloomberg Law; Cryptobriefing). Outflows still erase only ~12.5% of cumulative inflows, so the base is mostly intact. But flows have followed price instead of cushioning it, which removes the "structural bid" argument for 2027 sizing. Only three sessions remain to change the full-year number.</div>
+  <div class="when">Bitcoin News 6:59am ET Sat; totals through Dec 18-22</div>
+</div>
+<div class="headline">
+  <div class="top"><span class="tag">Miners &amp; infrastructure</span><span class="sentiment">🔴</span></div>
+  <a class="title" href="../articles/2026-12-26-difficulty-cut-due.html"><b>Hashrate stalls at 853 EH/s, ~11% below what difficulty assumes. A cut is due, but hashprice is still ~$23/PH/day</b></a>
+  <div class="why"><b>Why it matters to BOF:</b> hashrate is -14% from the Dec 15 peak. Difficulty (134.68T, unchanged since at least Dec 13) implies ~964 EH/s, so blocks are running ~11.3 min. Relief from the cut is small: our estimate puts hashprice at ~$23 at a $49.2K BTC, near record lows. Rigs shut in at this level are the high-cost fleets, so expect more covenant waivers and asset sales in Q1. That is the miner-debt pipeline.</div>
+  <div class="when">morningtext prefetch data 8:01am ET Sat; Hashrate Index projection as of Thu</div>
+</div>
+</section>
+
+<section>
+<h2>Chart of the day</h2>
+<div class="chart-box">
+<svg viewBox="0 0 670 260" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" role="img" aria-label="Bitcoin network hashrate, EH/s, morning snapshots Dec 13 to Dec 26, versus the hashrate implied by current difficulty">
+<line x1="50" x2="650" y1="186.7" y2="186.7" stroke="#888" stroke-opacity=".25"/><text x="44" y="190.7" text-anchor="end" fill="#888">850</text>
+<line x1="50" x2="650" y1="131.1" y2="131.1" stroke="#888" stroke-opacity=".25"/><text x="44" y="135.1" text-anchor="end" fill="#888">900</text>
+<line x1="50" x2="650" y1="75.6" y2="75.6" stroke="#888" stroke-opacity=".25"/><text x="44" y="79.6" text-anchor="end" fill="#888">950</text>
+<line x1="50" x2="650" y1="20.0" y2="20.0" stroke="#888" stroke-opacity=".25"/><text x="44" y="24.0" text-anchor="end" fill="#888">1000</text>
+<line x1="50" x2="650" y1="60.0" y2="60.0" stroke="#b8860b" stroke-dasharray="5 4" stroke-width="1.5"/><text x="650" y="54.0" text-anchor="end" fill="#b8860b" font-weight="600">Difficulty-implied ~964 EH/s (134.68T)</text>
+<path d="M50.0,60.2 L96.2,36.0 L142.3,25.7 L188.5,31.2 L234.6,56.7 L280.8,77.2 L326.9,90.0 L373.1,107.6 L419.2,139.0 L465.4,169.6 L511.5,171.8 L557.7,183.7 L603.8,191.2 L650.0,183.2" fill="none" stroke="#2f6fdf" stroke-width="2.5"/>
+<circle cx="50.0" cy="60.2" r="3" fill="#2f6fdf"/>
+<text x="50.0" y="236" text-anchor="middle" fill="#888">12/13</text>
+<circle cx="96.2" cy="36.0" r="3" fill="#2f6fdf"/>
+<circle cx="142.3" cy="25.7" r="3" fill="#2f6fdf"/>
+<text x="142.3" y="236" text-anchor="middle" fill="#888">12/15</text>
+<circle cx="188.5" cy="31.2" r="3" fill="#2f6fdf"/>
+<circle cx="234.6" cy="56.7" r="3" fill="#2f6fdf"/>
+<text x="234.6" y="236" text-anchor="middle" fill="#888">12/17</text>
+<circle cx="280.8" cy="77.2" r="3" fill="#2f6fdf"/>
+<circle cx="326.9" cy="90.0" r="3" fill="#2f6fdf"/>
+<text x="326.9" y="236" text-anchor="middle" fill="#888">12/19</text>
+<circle cx="373.1" cy="107.6" r="3" fill="#2f6fdf"/>
+<circle cx="419.2" cy="139.0" r="3" fill="#2f6fdf"/>
+<text x="419.2" y="236" text-anchor="middle" fill="#888">12/21</text>
+<circle cx="465.4" cy="169.6" r="3" fill="#2f6fdf"/>
+<circle cx="511.5" cy="171.8" r="3" fill="#2f6fdf"/>
+<text x="511.5" y="236" text-anchor="middle" fill="#888">12/23</text>
+<circle cx="557.7" cy="183.7" r="3" fill="#2f6fdf"/>
+<circle cx="603.8" cy="191.2" r="3" fill="#2f6fdf"/>
+<text x="603.8" y="236" text-anchor="middle" fill="#888">12/25</text>
+<circle cx="650.0" cy="183.2" r="3" fill="#2f6fdf"/>
+<text x="650.0" y="236" text-anchor="middle" fill="#888">12/26</text>
+<text x="142.3" y="17.7" text-anchor="middle" fill="#2f6fdf" font-weight="700">995</text>
+<text x="650.0" y="201.2" text-anchor="end" fill="#2f6fdf" font-weight="700">853</text>
+</svg>
+<div class="chart-cap"><b>Hashrate is ~11% below difficulty.</b> Network hashrate, EH/s, from morningtext's morning prefetch snapshots (Dec 13-26), against the ~964 EH/s that the current 134.68T difficulty implies (D &times; 2<sup>32</sup> / 600s). Hashrate fell from 995 to 853 as BTC fell from ~$48K to $44K and hashprice dropped to record lows. Hashrate has stopped falling over the last three days even as BTC recovered to ~$49-50K. The coming difficulty cut is the first relief miners get, and the size of the gap is a measure of how much of the fleet is uneconomic.</div>
+</div>
+</section>
+
+<footer>
+  Generated Saturday, December 26, 2026, ~8:35am ET &middot; morningtext for Bitcoin Opportunity Fund &amp; Equity Management Associates &middot; <a href="../index.html" style="color:inherit">Archive</a>
+</footer>
+</body>
+</html>
