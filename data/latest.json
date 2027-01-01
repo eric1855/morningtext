@@ -1,14 +1,14 @@
 {
- "fetched_at_utc": "2027-01-01T18:50:27+00:00",
+ "fetched_at_utc": "2027-01-01T19:51:27+00:00",
  "errors": [
   "fred_dgs10: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=30)",
   "feed:CoinDesk: HTTPError: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/"
  ],
  "spot": {
-  "btc": 49036,
-  "btc_24h_pct": -0.03,
-  "eth": 1614.77,
-  "eth_24h_pct": 2.29,
+  "btc": 49091,
+  "btc_24h_pct": -0.37,
+  "eth": 1611.94,
+  "eth_24h_pct": 1.58,
   "source": "coingecko"
  },
  "fear_greed": {
@@ -17,13 +17,13 @@
   "yesterday": 19
  },
  "network": {
-  "hashrate_ehs": 971.4,
+  "hashrate_ehs": 970.9,
   "difficulty": 126670117964737.3
  },
  "metals": {
   "gold": {
    "usd": 3577.63,
-   "paxg_crosscheck": 3552.78
+   "paxg_crosscheck": 3552.08
   },
   "silver": {
    "usd": 42.26
@@ -33,16 +33,16 @@
   {
    "instrument": "BTC-8JAN27",
    "days": 6,
-   "ann_basis_pct": 1.88
+   "ann_basis_pct": -0.87
   },
   {
    "instrument": "BTC-15JAN27",
    "days": 13,
-   "ann_basis_pct": 3.74
+   "ann_basis_pct": 2.78
   }
  ],
  "us10y": null,
- "etf_flows_raw": "; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"8051f1e149\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a733b675cc1dd6a8',t:'MTc5ODgyOTQ1OA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a733b675cc1dd6a8',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
+ "etf_flows_raw": "; //# sourceURL=um_common-js-extra var um_frontend_common_variables = []; //# sourceURL=um_frontend_common-js-extra var um_scripts = {\"max_upload_size\":\"2097152\",\"nonce\":\"8051f1e149\"}; //# sourceURL=um_scripts-js-extra {\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://farside.co.uk/wp-includes/js/wp-emoji-release.min.js?ver=7.2\"}} /*! This file is auto-generated */ var e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const o=JSON.parse(t.text),s=(window._wpemojiSettings=o,\"wpEmojiSettingsSupports\"),i=[\"flag\",\"emoji\"];function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function f(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e {o[e]=t(a,e,n,r)}),o}function g(e){var t=document.createElement(\"script\");t.src=e,t.defer=!0,document.head.appendChild(t)}o.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{var e=function(){try{var e=sessionStorage.getItem(s);if(null===e)return null;var t=JSON.parse(e);if(\"object\"==typeof t&&\"number\"==typeof t.timestamp&&(new Date).valueOf() {c(e.data),a.terminate(),t(e.data)})}catch(e){}e=l(i,u,p,f);c(e),t(e)}}).then(e=>{for(const a in e){var t=a,n=e[t];o.supports[t]=n,o.supports.everything=o.supports.everything&&n,\"flag\"!==t&&(o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&n)}var r;o.supports.everythingExceptFlag=o.supports.everythingExceptFlag&&!o.supports.flag,o.supports.everything||((r=o.source||{}).concatemoji?g(r.concatemoji):r.wpemoji&&r.twemoji&&(g(r.twemoji),g(r.wpemoji)))}); //# sourceURL=https://farside.co.uk/wp-includes/js/wp-emoji-loader.min.js window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-9L3JQ1VM0Y'); window.onscroll = function() {scrollFunction()}; function scrollFunction() { if (document.body.scrollTop > 50 || document.documentElement.scrollTop > 50) { document.getElementById(\"logosize\").style.width = \"100px\"; document.getElementById(\"logosize\").style.height = \"48px\"; document.getElementById(\"headercss\").style.opacity = \"0.8\"; } else { document.getElementById(\"logosize\").style.width = \"240px\"; document.getElementById(\"logosize\").style.height = \"115px\"; document.getElementById(\"headercss\").style.opacity = \"1\"; } } (function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML=\"window.__CF$cv$params={r:'a7340fd31bf2102a',t:'MTc5ODgzMzExOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a7340fd31bf2102a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);\";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})(); ",
  "news_window_start_et": "2026-12-31T08:00-05:00",
  "headlines": [
   {
@@ -251,6 +251,24 @@
   },
   {
    "source": "GoogleNews-BTC",
+   "title": "Bitcoin Price Prediction: Bullish Pattern Sets Stage for Breakout Above $50K - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHF2VjZudEk2bzQwZnRTX0QyTThGbG9nSV9TUHZDTVFtbTlrRlBlOUR6a1ZrNDVYVGpuYWR3OGVCeTY5Rmk1MnBJTGd0eTBpd2E1REdzWlY4OURCTGh3WjlJZXNsMGlheVNMMURibGlrM19YNy1Gb2xIaDJDUGZTRmhjZ2RRdEN0cnVxU2pwLUhSMkc0cnQ3NXBHakxKc21pWElvVFJmT0VZc3JvTFZVNGNkVWNJS1hUdVF4RURQbWx5TE0?oc=5",
+   "published": "2027-01-01T19:28+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Satoshi-era Bitcoin miner moves $714 million, including coins tied to a Craig Wright rebuttal - PrimeXBT",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWGNCY19PakpIeEhacWJ1Y3lPSENYNW1PVGxkUzJtVDRERDdiRXBIeFdKM1kzZ3RucjBMNFFnakJPbk5MQUhjM212b0c0RXpqeXF4dDBBeldUa2ZVY3RiMjJwSXNjT1RIN0R5b2lVSVNWZ1gtQTJmUXNIT2gyV25vcUd5anpuQ2c0NGo1eXU3U1cwZ1pZbmFZT19aUUZ4S0pVVlBsdXd6cHlVTnBCTmsyR2l2b3FHeHFC?oc=5",
+   "published": "2027-01-01T19:01+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
+   "title": "Satoshi-era Bitcoin miner moves $714M, revealing a curious link to Craig Wright - Crypto News",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHa01ldzk4cWNNZi1WZHBlYjY4UzdMbU5uY0c4cTgtSmpjX3MxN2xIQ0pCWG5Qajg5SG42UXZ5eVdTdHk5UEgxbHNTQTZqczlIb29SMFA4N1AyWHlrTVItdV9tREg5VXlWanBUVmdaYTlDQQ?oc=5",
+   "published": "2027-01-01T18:59+00:00"
+  },
+  {
+   "source": "GoogleNews-BTC",
    "title": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
    "published": "2027-01-01T18:33+00:00"
@@ -275,27 +293,9 @@
   },
   {
    "source": "GoogleNews-BTC",
-   "title": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMHA2c1l4R0tQQXZaWU81bXFtRnloNnQtLTdMemRTdmN6SnhrcDRNaEp5a3Ayb19XY3JHOUFDbGVCMmRKanR4Ymg2NHZULUtKQ3ByRnJVOFdZUmZjT2QwdlFPN2xodkUwamtQSWh0dXQ4a0taZEFZbG9FMUw5OXktMTFUbE4wZlhJaU1XT0tQRnFZQmE2dFc1QW5Ld2NkQms1SGN4V3huM3c0Z2FfZEFMMGlZa3VNeHdsQWZrZHlaTk9qd0pJV0xWV0xldnVmNkVvcktuSUU4ZGxxdw?oc=5",
-   "published": "2027-01-01T17:53+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
    "title": "Wall Street got Bitcoin wrong in 2026 and is already making predictions for 2027 - Cryptonews.net",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNTk3SE85enZ5N0t0SXdGYzEtUmFrUVBOY2VGbmIzS1lDSkgtYlhGSFBpSmhTbjhqR3JSZWtzRHVCM1RaQm9rTkpSS2N1Ukd5MWZycEdGdTc?oc=5",
    "published": "2027-01-01T17:33+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Has Buying Bitcoin on New Year\u2019s Day Historically Paid Off? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOGRLVGlXOU9wWUZldVB2bXN0S0tYdXRadDlzYWJ4QTVZZzFvcFdfRnBkOE9EZVNXdHQxVUFSSVBlV1AtMnNwU1FiVFBSVUFNRmtUZVNiRXNFdDRnRlhZSWJUQmJTaUhJRGFmOUIxNTZWbGNXRFVFcXNPYW0wa1p4R0xpWlRkdmpNMzBxdmtodTE2UEs4YTJ4WmRSZ1VoWjluTW5r?oc=5",
-   "published": "2027-01-01T17:29+00:00"
-  },
-  {
-   "source": "GoogleNews-BTC",
-   "title": "Has Buying Bitcoin on New Year\u2019s Day Historically Paid Off? - 24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmJxOU9tUkVzQXg4dWk5dzZBZW0wRmFLMkVKR3NTa3R1U2dINXFiU2JxbHRhc090cEZTV3cyTk9DY0Q3c0V3NFRSNUUtdVlCaEk3Nzd3ZlllZS1idTY4Zm9LUTBQcDNaOURQMDB2ck56S2ZtRlVKZUpuREx5QXpSS0tINmFnVmtDb1ZaZXRYZ3JTbWtBUWF1Vkh5WjBwdjJHV0ZWclZ0NXY3azVqeWlBaHl5dzJ3aE0?oc=5",
-   "published": "2027-01-01T17:29+00:00"
   },
   {
    "source": "GoogleNews-Metals",
